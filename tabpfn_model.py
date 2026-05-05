@@ -1,6 +1,7 @@
 import os
 import site
 import sys
+import tempfile
 from importlib import import_module
 from pathlib import Path
 
@@ -48,7 +49,9 @@ def _load_tabpfn_client():
     interpreter than the one used for package installation.
     """
     try:
-        return import_module("tabpfn_client")
+        tabpfn_client = import_module("tabpfn_client")
+        _configure_tabpfn_client_cache()
+        return tabpfn_client
     except ModuleNotFoundError:
         candidate_paths = []
 
@@ -66,7 +69,27 @@ def _load_tabpfn_client():
             if candidate and candidate not in sys.path:
                 sys.path.append(candidate)
 
-        return import_module("tabpfn_client")
+        tabpfn_client = import_module("tabpfn_client")
+        _configure_tabpfn_client_cache()
+        return tabpfn_client
+
+
+def _configure_tabpfn_client_cache() -> None:
+    """Redirect TabPFN client token cache to a writable runtime directory."""
+    cache_dir = Path(tempfile.gettempdir()) / "tabpfn_client"
+
+    try:
+        constants = import_module("tabpfn_client.constants")
+        constants.CACHE_DIR = cache_dir
+
+        service_wrapper = import_module("tabpfn_client.service_wrapper")
+        service_wrapper.CACHE_DIR = cache_dir
+        service_wrapper.UserAuthenticationClient.CACHED_TOKEN_FILE = cache_dir / "config"
+
+        config = import_module("tabpfn_client.config")
+        config.CACHE_DIR = cache_dir
+    except Exception:
+        pass
 
 
 def _get_tabpfn_token() -> str:
