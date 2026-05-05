@@ -1,0 +1,32 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.streamlit/secrets.toml
+
+# macOS and editor metadata
+.DS_Store
+.cursor/
+
+# App/runtime caches
+.hf_cache/
+.app_home/
+.pycache_local/
+.tmp/
+
+# Test, coverage, and build output
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,2939 @@
+rent,Let type,Furnish Type,PROPERTY TYPE,BEDROOMS,BATHROOMS,avg_distance_to_nearest_station,nearest_station_count,location_code
+1200,Long term,Unfurnished,Apartment,1.0,1.0,2.1,3,UB9
+1983,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,SW1V
+1800,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,N7
+1650,Long term,Unfurnished,Apartment,2.0,1.0,1.6,3,Unknown
+2700,Long term,Unfurnished,End of Terrace,3.0,2.0,0.4,3,HA3
+3500,Long term,Furnished,Flat,2.0,1.0,0.2,3,W1T
+4000,Long term,Furnished,Flat,2.0,2.0,0.6,3,SW6
+2253,,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+2990,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.5,3,SE11
+2700,Long term,Furnished,Maisonette,2.0,1.0,0.3,3,W11
+3467,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SE11
+4333,Long term,Unfurnished,Flat,4.0,2.0,0.3,3,NW6
+3500,Long term,Furnished,Apartment,2.0,2.0,0.6,3,Unknown
+2817,Long term,Furnished,Flat,2.0,1.0,0.3,3,W1H
+3000,Long term,Unfurnished,Maisonette,4.0,2.0,0.8,3,N22
+6067,Short term,Ask agent,Flat,2.0,2.0,0.2,3,WC2E
+4984,Long term,Furnished,Flat,2.0,2.0,0.2,3,WC2E
+1250,Long term,Furnished,Studio,0.0,1.0,0.2,3,W12
+6500,Short term,Ask agent,Flat,2.0,2.0,0.3,3,W1F
+6067,Short term,Ask agent,Flat,2.0,1.0,0.2,3,WC2E
+2088,Long term,Furnished,Apartment,,1.0,0.5,3,SW1V
+8233,Short term,Ask agent,Flat,2.0,2.0,0.6,3,SW10
+1746,Long term,Ask agent,Apartment,1.0,,0.6,3,NW10
+4312,Long term,Furnished,Flat,2.0,2.0,0.6,3,SW10
+2150,,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,N7
+3294,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW3
+2579,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW3
+2578,Long term,Ask agent,Apartment,2.0,1.0,0.3,3,NW6
+2708,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,W2
+4225,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,W8
+3497,Long term,Ask agent,Apartment,3.0,1.0,0.7,3,SW10
+3100,Short term,Furnished,Flat,1.0,1.0,0.5,3,N1
+2150,Long term,Furnished,Flat,1.0,1.0,0.2,3,W6
+1750,Long term,Unfurnished,Flat,1.0,1.0,0.8,3,NW9
+2950,Long term,Part furnished,Flat,2.0,2.0,0.3,3,SW15
+4680,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW11
+3142,Long term,Furnished,Apartment,1.0,1.0,0.6,3,SW8
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,W2
+3879,Short term,Ask agent,Flat,1.0,1.0,0.4,3,W14
+2175,Long term,Part furnished,Flat,2.0,1.0,0.9,3,N2
+3900,Short term,Ask agent,Flat,2.0,1.0,0.9,3,N2
+6873,Long term,Furnished,Flat,3.0,2.0,0.4,3,SW11
+4290,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW11
+3250,Long term,Furnished,Apartment,2.0,2.0,0.3,3,NW3
+2535,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W1G
+2297,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,W1H
+2427,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,W1H
+2492,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,NW8
+1668,Long term,Furnished,Flat,1.0,1.0,0.5,3,N7
+7150,Long term,Furnished,Apartment,3.0,2.0,0.4,3,SW1W
+3463,Long term,Part furnished,Flat,2.0,2.0,0.3,3,SE1
+2700,Short term,Ask agent,Flat,1.0,1.0,0.6,3,EN5
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,EN5
+5200,Long term,Unfurnished,Flat,3.0,3.0,0.3,3,W1H
+3502,Long term,Part furnished,Flat,3.0,1.0,0.3,3,W1H
+1950,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW1Y
+3640,Long term,Furnished,Flat,2.0,2.0,0.3,3,SE1
+1550,Long term,Furnished,Apartment,1.0,1.0,1.2,3,UB2
+3033,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W9
+4117,Long term,Furnished,Flat,2.0,2.0,0.5,3,SW10
+3250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W9
+3700,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.6,3,W7
+2300,Short term,Ask agent,Flat,2.0,1.0,0.5,3,NW10
+2300,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,NW10
+2197,Long term,Ask agent,Flat,2.0,1.0,0.5,3,Unknown
+2403,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW1
+8502,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,3.0,0.5,3,W4
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3597,Long term,Furnished,Flat,2.0,2.0,0.5,3,Unknown
+3135,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW1
+1523,Long term,Furnished,Studio,0.0,1.0,0.5,3,NW2
+1472,Long term,Furnished,Studio,0.0,1.0,0.5,3,NW2
+1460,Long term,Furnished,Studio,0.0,1.0,0.5,3,NW2
+2557,Long term,Unfurnished,Flat,,1.0,0.4,3,SW1W
+3135,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SW1
+2200,Long term,Part furnished,Flat,1.0,1.0,0.2,3,SW11
+2595,Long term,Unfurnished,Flat,3.0,2.0,0.5,3,Unknown
+2350,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+3500,Long term,Part furnished,Semi-Detached,6.0,3.0,0.5,3,HA9
+3358,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,Unknown
+1900,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,1.2,3,UB2
+2000,Long term,Part furnished,Flat,1.0,1.0,0.4,3,W9
+5308,Long term,Furnished,Apartment,3.0,2.0,0.4,3,SW1V
+4312,Long term,Furnished,Flat,2.0,2.0,0.6,3,Unknown
+3497,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3380,Long term,Furnished,Flat,2.0,,0.4,3,N4
+5200,Long term,Ask agent,Flat,5.0,3.0,0.3,3,Unknown
+2200,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SE1
+2200,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,N8
+2025,Long term,Furnished,Apartment,1.0,1.0,0.3,3,EC21
+1950,Long term,Furnished,Apartment,2.0,1.0,0.2,3,SE1
+4000,Long term,Part furnished,House,4.0,1.0,0.2,3,Unknown
+2850,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,NW8
+2200,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,EC2A
+10833,Long term,Ask agent,House,5.0,4.0,0.4,3,Unknown
+1900,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,N17
+4225,Long term,Furnished,Flat,2.0,2.0,0.2,3,SW11
+2700,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW6
+2950,Long term,Unfurnished,House,3.0,2.0,0.6,3,TW1
+2499,,Furnished,Ground Flat,2.0,1.0,0.3,3,Unknown
+2899,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+5300,Long term,Unfurnished,Maisonette,3.0,2.0,0.5,3,SW6
+2200,Long term,Furnished,Apartment,1.0,1.0,0.6,3,NW8
+2300,,Furnished,Apartment,3.0,1.0,0.4,3,Unknown
+1700,,Unfurnished,Flat,1.0,1.0,0.6,3,Unknown
+2900,Long term,Ask agent,House,3.0,2.0,0.5,3,Unknown
+1900,Long term,Furnished,Semi-Detached,4.0,1.0,1.5,3,Unknown
+4996,Short term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+4000,Long term,Furnished,Flat,2.0,2.0,0.1,3,Unknown
+1149,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,1.2,3,AL1
+1378,Long term,Furnished,Flat,1.0,1.0,0.7,3,N14
+1400,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+1350,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.9,3,N18
+2200,Long term,Unfurnished,Maisonette,3.0,2.0,0.4,3,N11
+1400,Long term,Furnished,Studio,0.0,1.0,0.6,3,TW3
+1712,,Ask agent,Flat,1.0,,0.6,3,N5
+3467,Long term,Furnished,Flat,1.0,1.0,0.2,3,SW1A
+2700,Long term,Unfurnished,Bungalow,4.0,2.0,1.0,3,WD19
+1600,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,E8
+1500,Long term,Unfurnished,Flat,1.0,1.0,1.3,3,SL3
+4140,,Furnished,Apartment,1.0,1.0,0.3,3,WC2A
+1395,Long term,Furnished,Flat,1.0,1.0,0.9,3,NW2
+1475,Long term,Unfurnished,Studio,0.0,1.0,0.5,3,N8
+1750,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,Unknown
+3500,Long term,Unfurnished,Flat,3.0,2.0,0.4,3,NW2
+4750,Long term,Part furnished,House,4.0,2.0,0.6,3,SW11
+2500,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,,0.5,3,W4
+1972,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2700,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+2999,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,Unknown
+2450,Long term,Furnished,Flat,1.0,1.0,0.8,3,SW3
+3033,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,SW6
+1185,Long term,Furnished,Apartment,1.0,1.0,1.4,3,Unknown
+2300,Long term,Part furnished,Flat,2.0,1.0,1.1,3,N10
+1200,Long term,Furnished,Flat,1.0,1.0,1.8,3,Unknown
+3150,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.2,3,Unknown
+8000,Long term,Furnished,Apartment,3.0,3.0,0.3,3,WC1B
+2200,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.6,3,Unknown
+2799,Long term,Unfurnished,Terraced,2.0,2.0,0.7,3,N6
+1675,Long term,Unfurnished,Apartment,2.0,2.0,0.7,3,Unknown
+1650,,Unfurnished,Apartment,1.0,1.0,0.5,3,E5
+1450,Long term,Furnished,Apartment,1.0,1.0,1.4,3,UB7
+8880,,"Furnished or unfurnished, landlord is flexible",Flat,3.0,3.0,0.2,3,SW11
+2201,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,EC2A
+2500,Long term,Part furnished,Apartment,2.0,1.0,0.4,3,NW1
+5499,Long term,Unfurnished,Flat,3.0,2.0,0.4,3,SW7
+7000,Long term,Unfurnished,Terraced,5.0,4.0,0.4,3,SW6
+1450,Long term,Furnished,Apartment,1.0,1.0,1.3,3,UB1
+4465,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.7,3,N1
+2350,Long term,Unfurnished,Apartment,3.0,2.0,1.5,3,AL9
+1400,Long term,Unfurnished,,,1.0,0.7,3,Unknown
+4500,Long term,Unfurnished,Flat,2.0,2.0,0.2,3,EC3N
+2500,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.6,3,HA0
+4990,Long term,Unfurnished,Detached,5.0,3.0,1.8,3,SL9
+4247,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW11
+3500,Long term,Unfurnished,Apartment,3.0,3.0,0.9,3,EN4
+2500,Short term,Unfurnished,Semi-Detached,3.0,2.0,1.1,3,WD3
+2000,Long term,Furnished,Flat,2.0,1.0,0.5,3,Unknown
+2652,,Furnished,Flat,1.0,1.0,0.4,3,SW5
+3000,Long term,Part furnished,Apartment,2.0,1.0,0.4,3,SW12
+2300,Long term,Furnished,Apartment,1.0,1.0,0.5,3,NW8
+2535,Long term,Unfurnished,Semi-Detached,4.0,1.0,0.8,3,Unknown
+4117,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE1
+3790,Long term,Unfurnished,Detached,3.0,2.0,0.7,3,KT2
+2650,Long term,Part furnished,Flat,1.0,1.0,0.4,3,W11
+3000,Long term,Part furnished,Flat,1.0,1.0,0.4,3,SW7
+3683,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW11
+4000,Long term,Ask agent,Flat,2.0,2.0,0.3,3,Unknown
+3878,Long term,Ask agent,Flat,3.0,2.0,0.4,3,NW3
+1350,Long term,Unfurnished,Apartment,2.0,1.0,0.7,3,Unknown
+2015,Long term,Furnished,Apartment,1.0,1.0,0.2,3,W6
+4500,Long term,"Furnished or unfurnished, landlord is flexible",Detached,5.0,3.0,3.0,3,SL2
+4745,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW1P
+1195,Long term,Ask agent,Apartment,,1.0,1.2,3,Unknown
+7000,Long term,Furnished,Flat,3.0,2.0,0.2,3,NW1
+2950,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,1.0,0.5,3,N7
+6500,Long term,Furnished,Apartment,3.0,2.0,0.3,3,SW8
+1798,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W4
+2000,Long term,Ask agent,Apartment,2.0,2.0,0.7,3,Unknown
+4500,Long term,Furnished,Flat,2.0,,0.3,3,Unknown
+1176,Long term,Furnished,Studio,0.0,1.0,1.1,3,Unknown
+1800,Long term,Unfurnished,Ground Flat,2.0,1.0,0.6,3,Unknown
+4550,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW1P
+1230,Long term,Furnished,Studio,0.0,1.0,1.2,3,Unknown
+1842,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SE17
+2999,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+2300,Long term,Ask agent,Terraced,2.0,1.0,0.6,3,EN4
+2817,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW6
+3800,Long term,Furnished,Apartment,2.0,2.0,0.2,3,W12
+2300,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,N8
+1900,Long term,Furnished,Apartment,2.0,1.0,0.9,3,N12
+2800,Long term,Ask agent,Detached,3.0,1.0,1.1,3,Unknown
+1220,Long term,Furnished,Studio,0.0,1.0,1.2,3,Unknown
+2851,Long term,Part furnished,Apartment,2.0,1.0,0.3,3,Unknown
+2920,Long term,Part furnished,Flat,1.0,1.0,0.3,3,E1
+1650,Long term,Ask agent,End of Terrace,2.0,,1.4,3,TW18
+4199,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,SW1W
+2600,Long term,Unfurnished,Apartment,2.0,2.0,0.6,3,W10
+1495,,Furnished,Cottage,2.0,,2.0,3,EN6
+1782,Long term,Furnished,Apartment,1.0,1.0,0.6,3,UB6
+3250,Long term,Unfurnished,Apartment,3.0,3.0,0.6,3,TW8
+1950,Long term,Part furnished,Flat,1.0,1.0,0.2,3,NW3
+1695,Long term,Unfurnished,Flat,2.0,1.0,1.7,3,UB5
+1750,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,KT1
+3235,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW8
+5499,Long term,Part furnished,Flat,2.0,2.0,0.3,3,EC2A
+2317,Long term,Unfurnished,Apartment,2.0,2.0,0.6,3,UB6
+875,Long term,Furnished,,1.0,,0.2,2,HA9
+3399,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW8
+1900,Long term,Unfurnished,Flat,2.0,1.0,0.6,3,N13
+3500,Long term,Unfurnished,Detached,4.0,2.0,1.6,3,Unknown
+2700,Long term,Furnished,Apartment,1.0,1.0,0.8,3,Unknown
+1176,Long term,Furnished,Studio,0.0,1.0,1.2,3,UB8
+1500,Long term,Furnished,Studio,0.0,,0.4,3,W5
+3300,Long term,Part furnished,Flat,2.0,2.0,0.3,3,E1
+2300,Long term,Furnished,Apartment,1.0,1.0,0.4,3,NW1
+9512,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW1X
+3445,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,SW3
+1925,Long term,Part furnished,Flat,2.0,2.0,0.6,3,NW10
+1850,Long term,Part furnished,Apartment,1.0,1.0,0.7,3,E5
+1600,Long term,Furnished,Flat,1.0,1.0,0.5,3,TW3
+1450,,Unfurnished,Apartment,1.0,1.0,1.5,3,SL1
+1750,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,1.4,3,UB3
+3499,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW8
+3500,Long term,Unfurnished,Semi-Detached,4.0,2.0,0.4,3,W3
+2250,Long term,Furnished,Flat,2.0,1.0,0.5,3,NW2
+2000,Long term,Ask agent,Apartment,1.0,1.0,0.6,3,N7
+1395,Long term,Ask agent,Studio,0.0,1.0,0.5,3,Unknown
+2400,Long term,Ask agent,Semi-Detached,3.0,2.0,1.6,3,UB4
+2817,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SW1P
+2500,Long term,Unfurnished,Detached Bungalow,3.0,1.0,1.3,3,TW15
+850,Long term,Unfurnished,Flat,1.0,1.0,0.8,3,Unknown
+4000,Long term,Furnished,Apartment,4.0,2.0,0.3,3,N7
+2700,Long term,Unfurnished,Flat,2.0,1.0,0.3,3,NW2
+2300,Long term,Unfurnished,Flat,3.0,2.0,0.7,3,HA8
+1100,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.8,3,NW4
+3650,Long term,Furnished,Flat,4.0,2.0,0.2,3,NW3
+2492,Long term,Furnished,Flat,1.0,,0.3,3,W2
+1582,Long term,Furnished,Ground Flat,1.0,1.0,0.4,3,NW2
+3649,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW8
+2250,Long term,Ask agent,End of Terrace,3.0,2.0,1.0,3,Unknown
+3012,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SW6
+1700,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W6
+2300,Long term,Part furnished,Semi-Detached,3.0,1.0,0.6,3,HA2
+1192,Long term,Furnished,Studio,0.0,1.0,0.5,3,N19
+2750,Long term,Furnished,Apartment,2.0,2.0,0.5,3,N7
+2000,Long term,Furnished,Flat,2.0,1.0,1.3,3,Unknown
+7367,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.3,3,W8
+1350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,N15
+3501,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.6,3,SW6
+2100,Long term,Furnished,Semi-Detached,3.0,1.0,0.7,3,Unknown
+5482,Long term,Furnished,Detached,2.0,2.0,0.5,3,Unknown
+2950,Long term,Furnished,Apartment,2.0,2.0,0.3,3,EC1M
+2500,Long term,Part furnished,Apartment,2.0,1.0,0.6,3,N7
+1825,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.5,3,N7
+2145,Long term,Part furnished,Maisonette,2.0,1.0,0.3,3,NW5
+3467,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE17
+3012,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,SW11
+2100,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+5090,Long term,Furnished,Apartment,2.0,1.0,0.3,3,W1K
+1845,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+1775,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,EC2A
+5599,Long term,Furnished,Flat,2.0,2.0,0.3,3,Unknown
+1950,Long term,Furnished,Terraced,4.0,2.0,1.4,3,SL3
+3800,Long term,Unfurnished,Flat,2.0,2.0,0.2,3,N1
+4550,Long term,Furnished,Flat,3.0,2.0,0.3,3,NW1
+2000,Long term,Unfurnished,Terraced,3.0,2.0,1.1,3,TW13
+2450,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.4,2,HA9
+5975,Long term,Furnished,Apartment,3.0,2.0,0.4,3,NW2
+3250,Short term,Furnished,Flat,2.0,1.0,0.3,3,SW4
+6050,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.5,3,Unknown
+4996,Long term,Ask agent,Terraced,4.0,2.0,0.5,3,NW10
+5480,Long term,Furnished,Apartment,2.0,2.0,0.5,3,Unknown
+4498,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.2,3,EC3N
+4000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW11
+1396,Long term,Furnished,Flat,,1.0,0.5,3,NW2
+3298,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+1700,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,Unknown
+1900,Long term,Part furnished,Apartment,2.0,1.0,0.5,3,N3
+1550,Long term,Part furnished,Flat,1.0,1.0,0.5,3,N7
+1195,Long term,Furnished,Studio,0.0,1.0,1.2,3,UB8
+1875,Long term,Furnished,Studio,0.0,1.0,0.4,3,W5
+3900,Long term,Furnished,Apartment,2.0,2.0,0.2,3,Unknown
+2600,Long term,Furnished,Apartment,2.0,2.0,0.1,3,SE1
+1900,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,1.0,1.5,3,UB8
+3650,Long term,Furnished,Semi-Detached,4.0,2.0,0.6,3,SW18
+1700,Long term,Unfurnished,Flat,2.0,,1.5,3,Unknown
+4000,Long term,Furnished,Flat,4.0,2.0,0.7,3,NW2
+3432,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.7,3,NW3
+8450,Long term,Unfurnished,Flat,3.0,2.0,0.4,3,SW7
+4500,Long term,Furnished,Flat,2.0,2.0,0.2,3,EC3N
+5633,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.3,3,NW1
+4500,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.2,3,Unknown
+1842,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.2,3,WC2N
+1700,Long term,"Furnished or unfurnished, landlord is flexible",Semi-Detached,4.0,2.0,1.8,3,UB4
+1650,Long term,Furnished,Studio,0.0,1.0,0.5,3,Unknown
+1050,Long term,Furnished,Studio,0.0,1.0,0.3,3,NW10
+2700,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,,1.5,3,UB3
+7410,,Furnished,Flat,5.0,3.0,0.5,3,NW8
+3467,Long term,Ask agent,Flat,3.0,1.0,0.3,3,NW1
+8558,Long term,Ask agent,Flat,4.0,4.0,0.5,3,Unknown
+4700,Long term,Ask agent,Apartment,3.0,2.0,0.6,3,W5
+1450,Long term,Furnished,Flat,1.0,1.0,0.8,3,Unknown
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,3.0,,1.9,3,UB3
+1625,Long term,Furnished,Studio,0.0,1.0,0.6,3,Unknown
+2470,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+3000,Long term,Part furnished,Apartment,2.0,1.0,0.4,3,NW3
+3750,Long term,Furnished,Flat,2.0,2.0,0.2,3,EC2Y
+2000,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E2
+1750,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,N7
+2300,Long term,Furnished,Detached,1.0,1.0,0.4,3,NW1
+2383,Long term,Furnished,Apartment,1.0,1.0,0.2,3,W2
+1700,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,,1.4,3,UB10
+1550,Long term,"Furnished or unfurnished, landlord is flexible",Maisonette,2.0,,1.5,3,UB8
+10010,,Furnished,Flat,4.0,3.0,0.5,3,NW8
+1600,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,,1.3,3,UB7
+3700,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE1
+1950,Long term,Unfurnished,House,3.0,,1.4,3,Unknown
+2500,Long term,Unfurnished,Apartment,2.0,1.0,0.3,3,N7
+3445,Long term,Furnished,Flat,3.0,2.0,0.3,3,N7
+1993,Long term,Furnished,Maisonette,2.0,1.0,0.7,3,SW4
+1750,Long term,Unfurnished,Apartment,1.0,,0.5,3,N7
+1175,Long term,Furnished,Flat,1.0,1.0,0.9,3,WD25
+1950,Long term,Unfurnished,Terraced,3.0,1.0,1.4,3,SL3
+2149,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SW11
+2650,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.8,3,TW10
+2297,Long term,Ask agent,Apartment,1.0,1.0,0.5,3,N7
+1200,Long term,"Furnished or unfurnished, landlord is flexible",Ground Flat,1.0,,1.6,3,UB3
+2578,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+3500,Long term,Part furnished,Apartment,2.0,2.0,0.3,3,EC2A
+1200,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,,1.8,3,UB8
+1400,Long term,Unfurnished,Apartment,1.0,1.0,0.9,3,N10
+2300,Long term,Furnished,Apartment,1.0,1.0,0.2,3,WC2B
+1100,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,,1.9,3,UB3
+2058,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.3,3,NW3
+2700,Long term,Part furnished,Flat,3.0,1.0,0.3,3,E8
+2300,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,W4
+850,Long term,Ask agent,Ground Flat,,,0.8,3,UB10
+1000,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,0.8,3,UB10
+4200,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,SW6
+1100,Long term,Part furnished,Apartment,,,0.4,3,N22
+4767,Long term,Part furnished,Flat,1.0,1.0,0.3,3,WC2R
+1300,Long term,Ask agent,Studio,0.0,,0.2,3,NW6
+1600,Long term,Unfurnished,Apartment,2.0,1.0,0.8,3,EN2
+1400,Short term,Furnished,Studio,0.0,,0.2,3,NW6
+7150,Long term,Furnished,Apartment,2.0,2.0,0.3,3,Unknown
+1500,Short term,Furnished,Studio,0.0,,0.2,3,NW6
+2700,,Part furnished,Apartment,1.0,1.0,0.1,3,WC2H
+3250,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SW11
+1650,Long term,Unfurnished,Flat,2.0,1.0,0.6,3,HA8
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+9997,Long term,Unfurnished,Semi-Detached,4.0,4.0,0.2,3,W1F
+3000,Long term,Part furnished,Detached,4.0,,1.0,3,Unknown
+3467,Long term,Furnished,Apartment,1.0,1.0,0.2,3,WC2H
+2100,Long term,Furnished,Flat,2.0,2.0,0.7,3,NW9
+750,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,1.9,3,UB3
+4498,,Ask agent,Flat,4.0,2.0,0.3,3,NW1
+4000,Long term,Furnished,Apartment,2.0,2.0,0.2,3,SW8
+2375,Long term,Ask agent,Flat,1.0,1.0,0.6,3,Unknown
+4498,Long term,Ask agent,Flat,4.0,2.0,0.3,3,NW1
+2750,Long term,Furnished,Apartment,3.0,1.0,0.7,3,SW11
+1200,Short term,Furnished,Studio,0.0,,0.2,3,NW6
+1895,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SW11
+4333,Long term,Ask agent,Flat,2.0,2.0,0.5,3,Unknown
+3999,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,3.0,0.2,3,Unknown
+3195,,Ask agent,House,4.0,2.0,0.7,3,Unknown
+3350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,3.0,0.9,3,Unknown
+3501,Long term,Furnished,Apartment,2.0,2.0,0.6,3,Unknown
+3298,Long term,Ask agent,Flat,2.0,2.0,0.3,3,Unknown
+2817,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,Unknown
+2747,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,SW1P
+2700,Long term,Unfurnished,Town House,4.0,2.0,3.2,3,SL2
+2496,Long term,Furnished,Flat,1.0,1.0,0.7,3,Unknown
+1350,Long term,Furnished,Apartment,,1.0,0.8,3,NW11
+3467,Long term,Part furnished,Flat,1.0,1.0,0.4,3,Unknown
+2200,Long term,Furnished,Semi-Detached,3.0,1.0,0.6,3,TW3
+2200,Long term,Furnished,Block of Apartments,1.0,1.0,0.3,3,NW3
+2750,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.9,3,Unknown
+7615,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,3.0,0.6,3,N1
+2350,Long term,Unfurnished,Apartment,2.0,1.0,0.7,3,NW11
+2400,,Unfurnished,Apartment,1.0,1.0,0.6,3,SE1
+1950,Long term,Furnished,Semi-Detached,3.0,2.0,1.1,3,Unknown
+3077,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SW6
+2492,Long term,Furnished,Flat,1.0,,0.3,3,W8
+1560,Long term,Furnished,Apartment,,1.0,0.3,3,W2
+4199,Long term,Furnished,Apartment,2.0,2.0,0.5,3,Unknown
+1196,Long term,Furnished,Studio,0.0,1.0,0.5,3,W13
+2097,,Furnished,Apartment,2.0,2.0,0.1,3,SE1
+1950,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.7,3,N14
+2200,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.9,3,N21
+1350,Long term,Unfurnished,Apartment,1.0,1.0,1.3,3,Unknown
+2977,Long term,Unfurnished,Apartment,3.0,2.0,0.6,3,UB6
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,,0.2,3,NW1
+3770,,Furnished,Flat,3.0,,0.8,3,NW1
+2800,Long term,Unfurnished,Detached,4.0,2.0,1.1,3,Iver
+2200,Long term,Part furnished,Flat,2.0,2.0,0.7,3,Unknown
+1668,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW4
+2100,Long term,Furnished,Apartment,1.0,1.0,0.4,3,NW3
+2800,,Unfurnished,Flat,4.0,2.0,0.8,3,Unknown
+2250,Long term,Furnished,Apartment,1.0,1.0,0.4,3,NW1
+2500,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,W2
+1798,Long term,Ask agent,Flat,1.0,1.0,0.5,3,N7
+2800,Long term,"Furnished or unfurnished, landlord is flexible",Semi-Detached,3.0,2.0,1.2,3,NW7
+4500,Long term,Furnished,Apartment,2.0,2.0,0.2,3,SE1
+3500,Long term,Part furnished,Semi-Detached,6.0,3.0,0.5,3,Unknown
+950,Long term,Part furnished,House of Multiple Occupation,1.0,,1.3,3,AL1
+1200,Long term,Furnished,Studio,0.0,1.0,0.3,3,W11
+3800,Long term,Furnished,Apartment,2.0,2.0,0.7,3,N11
+1850,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,NW9
+950,Long term,Furnished,Flat,,1.0,0.4,3,Unknown
+3500,Short term,Ask agent,Flat,2.0,1.0,0.5,3,W12
+3250,Long term,Furnished,Flat,2.0,1.0,0.4,3,NW1
+1820,Long term,Furnished,Apartment,1.0,,0.1,3,N1
+2500,Long term,Unfurnished,Flat,2.0,2.0,0.7,3,NW9
+1900,Long term,Unfurnished,Flat,1.0,,0.8,3,NW9
+5300,Long term,Furnished,Apartment,3.0,2.0,0.5,3,Unknown
+4009,Long term,Furnished,Flat,3.0,2.0,0.4,3,SW7
+3250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW1V
+2600,Long term,Furnished,Flat,2.0,2.0,0.5,3,HA9
+2340,Long term,Furnished,Flat,1.0,1.0,0.3,3,W14
+2600,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,N17
+1350,Long term,Part furnished,Studio,0.0,1.0,0.2,3,W12
+2300,Long term,Part furnished,Flat,2.0,1.0,0.4,3,W6
+1677,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.4,3,Unknown
+1600,Long term,Unfurnished,Apartment,1.0,1.0,0.6,3,HA8
+1650,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,EN2
+2800,Long term,Furnished,Terraced,3.0,2.0,0.8,3,Unknown
+6067,Long term,Unfurnished,House,4.0,2.0,0.3,3,W2
+1595,Long term,Ask agent,Flat,1.0,1.0,0.3,3,Unknown
+3095,Long term,Furnished,Flat,2.0,2.0,0.3,3,W14
+995,Long term,Furnished,Studio,0.0,1.0,1.4,3,Unknown
+4000,Long term,Unfurnished,Terraced,4.0,2.0,0.8,3,Unknown
+1647,Long term,Part furnished,Flat,2.0,1.0,0.5,3,TW8
+2100,Long term,Furnished,Flat,3.0,1.0,0.6,3,N19
+2210,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.2,3,W1G
+1450,Long term,Part furnished,Flat,1.0,1.0,0.8,3,Unknown
+1500,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW8
+2579,Long term,Furnished,Flat,1.0,1.0,0.3,3,W2
+4333,Long term,Furnished,Apartment,2.0,2.0,1.8,3,SE1
+2700,,Unfurnished,Apartment,3.0,1.0,0.4,3,SW6
+6500,Short term,Furnished,Apartment,2.0,2.0,0.5,3,SW1W
+6500,Long term,Furnished,Flat,2.0,2.0,0.4,3,NW8
+2000,Long term,Furnished,Flat,2.0,2.0,0.6,3,Unknown
+1495,Long term,Furnished,Apartment,1.0,1.0,0.7,3,WD18
+2665,Long term,Furnished,Flat,1.0,1.0,0.6,3,SW1W
+1600,Long term,Unfurnished,Apartment,2.0,2.0,2.0,3,Unknown
+1740,Long term,Furnished,Apartment,1.0,1.0,1.4,3,UB3
+1400,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW8
+4380,Long term,Furnished,Apartment,2.0,2.0,0.5,3,N1
+1733,Long term,"Furnished or unfurnished, landlord is flexible",End of Terrace,3.0,,0.6,3,NW9
+1500,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW6
+2449,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW6
+7421,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE1
+2400,Long term,Unfurnished,House,5.0,2.0,2.1,3,Unknown
+1290,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW8
+4000,Long term,Furnished,Apartment,2.0,2.0,0.5,3,EC1V
+2492,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW10
+3250,Long term,Unfurnished,Semi-Detached,2.0,1.0,0.6,3,W5
+2000,Long term,Furnished,Apartment,1.0,1.0,0.5,3,W3
+2450,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,W3
+2150,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+1100,Long term,Ask agent,Studio,0.0,1.0,0.4,3,W3
+2747,Long term,Furnished,Maisonette,2.0,1.0,0.3,3,Unknown
+10833,Short term,Furnished,Apartment,3.0,3.0,0.3,3,W9
+2275,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.5,3,NW6
+1060,Long term,Furnished,Studio,0.0,1.0,0.9,3,WD18
+2500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.6,3,W3
+2350,Long term,Furnished,Flat,2.0,1.0,0.6,3,Unknown
+1600,Long term,Furnished,Studio,0.0,1.0,0.3,3,N19
+10400,Long term,Furnished,Apartment,3.0,2.0,0.2,3,W1W
+1350,Long term,Furnished,Flat,1.0,1.0,0.8,3,NW4
+1995,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.9,3,NW4
+1850,Long term,Furnished,Flat,2.0,1.0,0.2,3,W12
+2550,Long term,Unfurnished,Maisonette,3.0,2.0,0.5,3,W13
+3350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.2,3,E8
+2492,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W2
+5499,Long term,Unfurnished,Apartment,3.0,2.0,0.4,3,SW7
+5200,Long term,Ask agent,Apartment,2.0,2.0,0.5,3,SE1
+3485,Long term,Furnished,Apartment,1.0,1.0,0.2,3,SE1
+1800,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,Unknown
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,NW6
+3958,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE1
+2000,Long term,Furnished,Flat,2.0,1.0,0.5,3,Unknown
+3098,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2500,Long term,Unfurnished,Apartment,2.0,1.0,0.6,3,SW4
+9500,Long term,"Furnished or unfurnished, landlord is flexible",End of Terrace,5.0,5.0,0.4,3,W4
+1400,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,1.2,3,SL1
+1900,Long term,Part furnished,Ground Flat,2.0,1.0,0.5,3,N3
+2500,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW8
+2500,Long term,Part furnished,Apartment,2.0,1.0,0.6,3,N5
+3100,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W2
+2500,Long term,Furnished,Flat,1.0,1.0,0.2,2,EC4
+1875,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,W6
+2700,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.5,3,Unknown
+1450,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,Unknown
+2500,Long term,Unfurnished,Semi-Detached,3.0,1.0,1.1,3,NW7
+1250,,Unfurnished,Flat,2.0,1.0,1.3,3,SL3
+4800,Long term,Unfurnished,Terraced,4.0,2.0,0.4,3,SW6
+3500,Long term,Unfurnished,Detached,4.0,1.0,0.8,3,HA6
+1230,Long term,Furnished,Studio,0.0,1.0,1.2,3,UB8
+1220,Long term,Furnished,Studio,0.0,1.0,1.2,3,UB8
+5200,Long term,Furnished,Flat,3.0,2.0,0.3,3,Unknown
+1895,Long term,Furnished,Apartment,2.0,2.0,0.6,3,Unknown
+5980,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,3.0,0.3,3,W2
+3250,Long term,Furnished,Flat,1.0,1.0,0.2,3,WC2R
+1000,Long term,Ask agent,Apartment,,,0.6,3,KT1
+1100,Long term,Unfurnished,Apartment,,,0.6,3,KT1
+1127,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.5,3,NW2
+1170,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.5,3,NW2
+2232,Long term,Furnished,Flat,,1.0,0.3,3,SE11
+10833,Long term,Unfurnished,Terraced,4.0,3.0,0.5,3,W10
+2250,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.6,3,Unknown
+3250,Long term,Furnished,Apartment,2.0,2.0,0.6,3,NW8
+5620,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,W2
+4500,Long term,Part furnished,House,6.0,3.0,2.0,3,Unknown
+1900,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.5,3,N3
+2492,Long term,Furnished,Flat,1.0,1.0,0.4,3,NW8
+4600,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.5,3,WC1X
+2688,Long term,Unfurnished,Studio,0.0,1.0,0.4,3,SW11
+4498,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,NW3
+2350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.6,3,Unknown
+5200,Short term,Furnished,Flat,1.0,1.0,0.2,3,WC2N
+1350,Long term,Furnished,Studio,0.0,1.0,0.4,3,W5
+2250,Long term,Furnished,Flat,1.0,1.0,0.3,3,NW3
+6500,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,W8
+1700,Long term,Unfurnished,Maisonette,2.0,1.0,1.4,3,HP6
+1850,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,HA2
+1750,Long term,Unfurnished,Flat,2.0,1.0,0.9,3,Unknown
+1500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.7,3,NW9
+2650,Long term,Furnished,Flat,1.0,1.0,0.2,3,SW11
+2500,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE1
+2300,Long term,Ask agent,,2.0,1.0,0.4,3,SW8
+2500,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E2
+5000,Long term,Unfurnished,Maisonette,4.0,2.0,0.4,3,N7
+1725,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,N16
+2100,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.6,3,W3
+2340,Long term,Furnished,Flat,1.0,1.0,0.4,3,W9
+3098,,Ask agent,Flat,3.0,,0.3,3,SE1
+3198,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+1595,Long term,Part furnished,Flat,1.0,1.0,0.4,3,Unknown
+3450,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW1H
+5503,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,W2
+2643,Long term,"Furnished or unfurnished, landlord is flexible",Flat,4.0,2.0,0.4,3,N22
+1387,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.2,3,NW6
+2925,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW8
+1595,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW15
+1500,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+5417,Long term,Furnished,Flat,3.0,2.0,0.2,3,W1H
+1175,Long term,Part furnished,Flat,,1.0,0.7,3,Unknown
+4000,Long term,Furnished,Penthouse,3.0,2.0,0.3,3,SW5
+1250,Long term,Ask agent,Apartment,1.0,1.0,0.7,3,NW11
+6197,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.6,3,SW1W
+2297,Long term,Furnished,Flat,2.0,1.0,0.5,3,SW12
+2350,Long term,Furnished,Flat,1.0,1.0,0.5,3,W3
+1150,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.6,3,W12
+2100,Long term,Furnished,Flat,2.0,1.0,0.3,3,SE1
+2700,Long term,Unfurnished,Terraced,3.0,3.0,1.1,3,TW12
+5000,Long term,Furnished,Apartment,2.0,2.0,0.3,3,Unknown
+2496,Long term,Ask agent,Apartment,2.0,1.0,0.5,3,Unknown
+8667,Long term,Furnished,Apartment,3.0,3.0,0.9,3,SW11
+1600,Long term,Furnished,Flat,1.0,1.0,0.4,3,NW6
+3354,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,W2
+2950,Long term,Furnished,Apartment,1.0,1.0,0.4,3,EC1V
+3250,Long term,Furnished,Apartment,3.0,2.0,0.2,3,SE1
+1583,Long term,Furnished,Studio,0.0,1.0,0.6,3,UB6
+3000,Long term,Unfurnished,Apartment,3.0,2.0,0.6,3,Unknown
+2750,Long term,"Furnished or unfurnished, landlord is flexible",Penthouse,2.0,2.0,0.7,3,HA2
+1650,Long term,Furnished,Flat,,1.0,0.1,3,N1
+1550,Long term,Furnished,Apartment,,1.0,0.5,3,W5
+1650,Long term,Unfurnished,Terraced,2.0,1.0,0.7,3,WD19
+3650,Long term,Unfurnished,Apartment,2.0,2.0,0.7,3,SW13
+4199,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.6,3,SW1W
+4732,,Furnished,Flat,4.0,1.0,0.4,3,Unknown
+2750,Long term,Part furnished,Apartment,2.0,,0.4,3,N1
+1998,Long term,Furnished,Flat,2.0,2.0,0.6,3,Unknown
+5200,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,N1
+2095,Long term,Furnished,Flat,1.0,,0.6,3,HA9
+3900,Long term,Ask agent,Flat,3.0,2.0,0.6,3,NW3
+2500,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW4
+1950,Long term,Furnished,,2.0,2.0,0.5,3,TW3
+2275,Long term,Ask agent,Flat,3.0,3.0,0.4,3,HA9
+3120,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW8
+4900,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,Unknown
+2250,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+9533,Long term,Ask agent,Apartment,3.0,2.0,0.3,3,Unknown
+2925,Long term,Unfurnished,Flat,1.0,,0.4,3,Unknown
+3033,Long term,Ask agent,Flat,4.0,4.0,0.4,3,HA9
+2850,Long term,Unfurnished,End of Terrace,2.0,1.0,0.5,3,NW3
+2925,Long term,Furnished,Flat,1.0,1.0,0.3,3,W1K
+1900,Long term,Unfurnished,Apartment,2.0,2.0,1.4,3,UB3
+2200,Long term,Furnished,Apartment,2.0,1.0,0.4,3,NW10
+3200,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW1P
+2817,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.6,3,W12
+900,Long term,Furnished,Apartment,,1.0,1.5,3,UB3
+1150,Long term,Unfurnished,Ground Maisonette,1.0,1.0,1.1,2,WD4
+1250,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,Unknown
+2995,Long term,Furnished,Apartment,2.0,2.0,0.6,3,KT1
+2850,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,NW3
+2799,Long term,Ask agent,House,3.0,1.0,0.8,3,Unknown
+1450,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+2150,Long term,Part furnished,Apartment,1.0,1.0,0.6,3,N6
+2750,Long term,Furnished,Apartment,2.0,1.0,0.3,3,N7
+3358,Long term,Furnished,Duplex,2.0,1.0,0.2,3,WC1X
+3550,,Furnished,,4.0,1.0,0.5,3,N1
+3000,Long term,Unfurnished,Flat,3.0,1.0,0.8,3,NW11
+1750,,Unfurnished,Apartment,2.0,1.0,1.5,3,SL3
+1894,Long term,Ask agent,Flat,2.0,1.0,0.5,3,NW10
+1300,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.3,3,WC1X
+850,Long term,Part furnished,,1.0,1.0,1.4,3,UB8
+5997,Long term,Furnished,Flat,3.0,3.0,0.6,3,SW6
+1000,Long term,Ask agent,Studio,0.0,1.0,0.8,3,Unknown
+5300,Long term,Furnished,Apartment,3.0,2.0,0.5,3,Unknown
+1275,Long term,Unfurnished,Apartment,1.0,1.0,0.6,3,Unknown
+5850,Long term,Part furnished,Apartment,3.0,3.0,0.4,3,SW1P
+1400,Long term,Furnished,Studio,0.0,1.0,0.4,3,NW2
+3683,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+2232,,Unfurnished,Apartment,1.0,1.0,0.3,3,WC2
+3850,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,2.0,0.7,3,Unknown
+1450,Long term,Furnished,Flat,2.0,2.0,1.3,3,Unknown
+1800,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,SW1P
+1300,Long term,Part furnished,Apartment,1.0,1.0,1.0,3,Unknown
+4000,Long term,Ask agent,Apartment,2.0,2.0,0.5,3,KT2
+4800,Long term,Furnished,Apartment,2.0,2.0,0.2,3,W2
+2600,Long term,Furnished,Duplex,2.0,2.0,0.3,3,N1
+2375,,Furnished,Apartment,2.0,1.0,0.4,3,Unknown
+2000,Long term,Furnished,Apartment,1.0,1.0,0.8,3,NW2
+4350,,Furnished,Apartment,4.0,1.0,0.3,3,NW1
+2773,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.2,3,W2
+2817,Long term,Furnished,Flat,2.0,2.0,0.5,3,N7
+1695,Long term,Furnished,Studio,0.0,,0.6,3,HA9
+5000,Long term,Ask agent,House,5.0,,1.9,3,Unknown
+4000,Short term,Furnished,House,3.0,2.0,1.7,3,SW15
+3250,,Furnished,Apartment,2.0,1.0,0.3,3,WC1N
+3750,Short term,Furnished,House,2.0,1.0,0.9,3,SW19
+2000,Long term,Unfurnished,Flat,3.0,1.0,1.1,3,NW11
+3000,Short term,Furnished,Flat,2.0,1.0,0.7,3,SW19
+1250,Long term,Furnished,Flat,1.0,1.0,1.0,3,WD3
+1300,Long term,Furnished,Apartment,1.0,1.0,0.6,3,Unknown
+2350,Long term,Furnished,Apartment,2.0,2.0,0.6,3,TW8
+3225,Long term,Furnished,Apartment,1.0,1.0,0.5,3,Unknown
+2800,Long term,Part furnished,Penthouse,2.0,2.0,0.4,3,W12
+2102,Long term,Part furnished,Flat,2.0,1.0,0.4,3,N1
+2747,Long term,Part furnished,Flat,2.0,2.0,0.6,3,NW8
+2999,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+2000,Long term,Part furnished,Apartment,1.0,1.0,0.3,3,N5
+2300,Long term,Furnished,Flat,2.0,1.0,0.6,3,TW9
+3467,Long term,Furnished,Flat,2.0,2.0,0.2,3,Unknown
+1995,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,Unknown
+1750,Long term,Furnished,Apartment,1.0,1.0,0.4,3,NW3
+1995,Long term,Furnished,Flat,1.0,1.0,0.6,3,HA9
+3000,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,E2
+2050,Long term,Unfurnished,Apartment,2.0,1.0,0.4,3,SW6
+6300,Long term,Furnished,Flat,3.0,3.0,0.3,3,W14
+2500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.6,3,W4
+3445,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+4500,Long term,Unfurnished,Flat,3.0,3.0,0.5,3,SW14
+5958,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW1W
+1800,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.6,3,SW11
+2492,Long term,Ask agent,Flat,2.0,2.0,0.5,3,N7
+2700,Long term,Furnished,Apartment,1.0,1.0,0.2,3,NW1
+2100,Long term,Unfurnished,Flat,2.0,1.0,0.3,3,W14
+3965,Long term,Part furnished,Flat,2.0,2.0,0.4,3,SW5
+3450,Long term,Furnished,Apartment,2.0,2.0,0.5,3,N1
+1625,Long term,Part furnished,Flat,1.0,1.0,0.5,3,NW2
+1560,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.4,3,N19
+1150,Long term,Ask agent,Flat,1.0,1.0,0.5,3,W3
+1895,Long term,Furnished,Flat,1.0,,0.6,3,HA9
+2799,Long term,Unfurnished,Flat,3.0,1.0,0.8,3,Unknown
+1500,Long term,Unfurnished,Flat,1.0,1.0,0.8,3,Unknown
+1445,Long term,Furnished,Studio,0.0,1.0,0.5,3,SW18
+2045,Long term,Furnished,Flat,1.0,,0.6,3,HA9
+4550,Long term,Furnished,Flat,2.0,1.0,2.1,3,SW3
+2600,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+5417,Long term,Ask agent,Flat,4.0,,0.4,3,SW1V
+2470,Long term,Furnished,Apartment,,1.0,0.2,3,NW1
+1995,Long term,Furnished,Flat,2.0,1.0,0.5,3,Unknown
+2045,Long term,Furnished,Flat,1.0,,0.6,3,HA9
+4117,Short term,Furnished,Flat,1.0,1.0,0.4,3,W2
+1500,Long term,Furnished,Apartment,1.0,1.0,0.5,3,TW3
+2300,Long term,Ask agent,Maisonette,3.0,2.0,0.6,3,N12
+1250,Long term,Furnished,Flat,,1.0,0.7,3,Unknown
+2200,Long term,Furnished,Apartment,2.0,2.0,1.3,3,UB1
+3000,Long term,Part furnished,Apartment,2.0,2.0,0.4,3,SW11
+1245,Long term,Furnished,Studio,0.0,1.0,0.3,3,W2
+2995,Long term,Unfurnished,Flat,2.0,1.0,0.3,3,WC1X
+1300,Long term,Furnished,Studio,0.0,1.0,0.5,3,NW2
+3300,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,3.0,1.0,0.4,3,N15
+3000,Long term,Unfurnished,Flat,3.0,2.0,0.7,3,Unknown
+3500,Long term,Furnished,Flat,2.0,1.0,0.6,3,N6
+2100,Long term,Furnished,End of Terrace,3.0,2.0,1.7,3,SL3
+2097,Long term,Furnished,Flat,2.0,1.0,0.3,3,W14
+1850,Long term,Unfurnished,Flat,2.0,2.0,1.6,3,Unknown
+2500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,W5
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,W1K
+2300,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,TW10
+1450,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.4,3,N7
+1500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.7,3,N21
+1845,Long term,Furnished,Flat,1.0,1.0,0.6,3,HA9
+4000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,KT2
+3800,Long term,Furnished,Flat,5.0,2.0,0.6,3,NW2
+2000,Long term,Furnished,Flat,1.0,1.0,0.5,3,WC1X
+2300,Long term,Furnished,Flat,3.0,1.0,0.7,3,N17
+6500,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SW10
+2200,Long term,Furnished,Flat,1.0,1.0,0.6,3,EC1V
+6500,Long term,Furnished,Apartment,2.0,2.0,0.3,3,WC2A
+2200,Long term,Ask agent,Semi-Detached,3.0,2.0,0.7,3,TW5
+3748,Long term,Furnished,Apartment,3.0,,0.4,3,Unknown
+2100,Long term,Furnished,Flat,2.0,1.0,0.7,3,Unknown
+5000,Long term,Furnished,Apartment,2.0,1.0,0.2,3,W1G
+1950,Long term,Ask agent,Flat,2.0,2.0,0.5,3,HA9
+3900,Long term,Furnished,Flat,2.0,2.0,0.5,3,EC1V
+2375,Long term,Unfurnished,Apartment,1.0,1.0,0.6,3,EC1V
+1984,,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,HA9
+4312,Long term,Furnished,Apartment,2.0,2.0,0.7,3,W6
+6153,Long term,Furnished,Apartment,2.0,2.0,0.7,3,W6
+8428,Long term,Furnished,Apartment,3.0,3.0,0.7,3,W6
+2200,Long term,Unfurnished,Apartment,1.0,,0.3,3,EC2A
+3200,Long term,Unfurnished,Detached,4.0,2.0,0.8,3,Unknown
+2100,,Furnished,House,4.0,1.0,1.7,3,Unknown
+2058,Long term,Part furnished,Flat,1.0,1.0,0.5,3,SW10
+2100,Long term,Furnished,Apartment,1.0,1.0,0.5,3,W5
+1950,Long term,Furnished,House,1.0,1.0,0.6,3,TW9
+3120,Long term,Furnished,Apartment,1.0,1.0,0.2,3,W2
+1150,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,Unknown
+1785,Long term,Furnished,Flat,1.0,1.0,0.4,3,W9
+2875,Long term,Furnished,Flat,3.0,2.0,0.6,3,Unknown
+3200,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W12
+1733,Long term,Unfurnished,Apartment,1.0,,0.3,3,Unknown
+3730,,Furnished,Apartment,1.0,1.0,0.3,3,W12
+6250,Short term,Furnished,House,4.0,2.0,1.2,3,SW15
+1295,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,WD17
+2400,Long term,Furnished,Flat,2.0,1.0,0.6,3,WD17
+3350,Long term,Furnished,Flat,1.0,1.0,0.4,3,N1C
+1750,Short term,Furnished,Flat,1.0,1.0,0.3,3,NW1
+2747,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.5,3,EC1V
+1200,Long term,Unfurnished,Flat,1.0,1.0,1.3,3,WD25
+1600,Long term,Part furnished,Semi-Detached,4.0,1.0,1.7,3,AL10
+1096,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.6,3,UB6
+5500,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,Unknown
+2643,,Furnished,Flat,3.0,1.0,0.5,3,Unknown
+4767,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+1600,Long term,Unfurnished,Apartment,2.0,1.0,0.5,3,Unknown
+2817,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W1T
+2492,Long term,Furnished,Flat,1.0,1.0,0.4,3,NW8
+3900,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW3
+3410,Long term,Furnished,Apartment,2.0,2.0,0.5,3,W9
+3033,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,W6
+2999,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+1582,Long term,Ask agent,Flat,,1.0,0.4,3,NW1
+4333,Long term,Furnished,Apartment,2.0,1.0,0.3,3,W11
+5200,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW11
+3000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,N1
+2771,,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.7,3,SW18
+2200,Long term,Furnished,Apartment,1.0,1.0,0.6,3,SW6
+6500,Long term,Furnished,Flat,2.0,2.0,0.5,3,SW3
+3150,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,Unknown
+1950,Long term,Furnished,Flat,1.0,1.0,0.7,3,Unknown
+5200,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SW8
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+1550,Long term,Ask agent,Apartment,,1.0,10.8,3,UB1
+3000,Long term,Unfurnished,Flat,3.0,2.0,0.3,3,Unknown
+1599,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,SW14
+1668,,Furnished,Flat,,1.0,0.2,3,Unknown
+2197,Long term,Ask agent,Flat,2.0,1.0,0.5,3,Unknown
+1195,Long term,Unfurnished,Apartment,2.0,1.0,3.1,3,Unknown
+1100,Long term,Unfurnished,Studio,0.0,1.0,1.3,3,WD25
+3500,,Furnished,Apartment,2.0,2.0,0.5,3,SW6
+1450,Long term,Furnished,Apartment,1.0,1.0,1.5,3,SL1
+1400,Long term,Part furnished,Flat,,1.0,0.8,3,TW10
+1625,Long term,Ask agent,Flat,,1.0,0.3,3,W9
+2150,Long term,Part furnished,Apartment,2.0,1.0,0.7,3,Unknown
+2817,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+4996,Long term,Furnished,Flat,3.0,3.0,0.4,3,Unknown
+2300,Long term,Unfurnished,Apartment,3.0,1.0,0.5,3,HA0
+4602,Long term,Ask agent,Apartment,2.0,2.0,0.5,3,Unknown
+1885,Long term,Furnished,Flat,1.0,1.0,0.2,3,N7
+2000,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,N1
+2300,Long term,Unfurnished,House,3.0,2.0,1.0,3,Unknown
+2496,Short term,Part furnished,Flat,,1.0,0.4,3,SW1V
+4330,Short term,Furnished,Flat,2.0,1.0,0.4,3,SW1W
+5417,Long term,Part furnished,Flat,2.0,1.0,0.7,3,SW3
+2600,Long term,Furnished,Detached,3.0,,0.5,3,HA1
+4225,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,SW7
+2249,Long term,Ask agent,Flat,2.0,1.0,0.3,3,Unknown
+5633,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,W8
+8667,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,W8
+3000,Long term,Part furnished,Flat,2.0,1.0,0.4,3,SW7
+3748,Long term,Furnished,Flat,3.0,2.0,0.6,3,SW10
+5500,Long term,Ask agent,Terraced,2.0,2.0,0.7,3,TW10
+1750,Long term,Ask agent,Apartment,2.0,1.0,0.3,3,N4
+3050,,Furnished,Apartment,2.0,2.0,0.5,3,TW9
+2600,Long term,Part furnished,Maisonette,3.0,1.0,0.5,3,HA1
+2000,Long term,Part furnished,Flat,2.0,1.0,0.6,3,SW19
+1600,,Unfurnished,Flat,2.0,1.0,0.8,3,NW4
+1595,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.6,3,N7
+1950,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,N22
+6500,Long term,Furnished,End of Terrace,2.0,1.0,0.4,3,W1H
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,W9
+1350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.6,3,W10
+2999,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+950,Long term,Ask agent,Studio,0.0,1.0,0.7,3,N17
+1842,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.2,3,WC2N
+4500,Long term,Unfurnished,Apartment,2.0,,0.3,3,WC1R
+3250,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+7778,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.2,3,Unknown
+2900,,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,1.0,0.4,3,Unknown
+1950,Long term,Furnished,Flat,2.0,1.0,0.7,3,Unknown
+2375,Long term,Furnished,Apartment,1.0,1.0,0.6,3,EC1V
+1998,Long term,Furnished,Flat,1.0,1.0,0.2,3,W1H
+2752,,Furnished,Studio,0.0,1.0,0.2,3,Unknown
+2210,Long term,Furnished,Flat,2.0,2.0,0.8,3,Unknown
+4990,Long term,Unfurnished,Detached,5.0,3.0,1.7,3,Unknown
+2167,Long term,Furnished,Studio,0.0,1.0,0.2,3,Unknown
+2643,Long term,"Furnished or unfurnished, landlord is flexible",Flat,4.0,2.0,0.4,3,N22
+2750,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.7,3,EN5
+9967,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,3.0,0.2,3,W12
+3600,Long term,Unfurnished,Flat,3.0,2.0,0.4,3,NW3
+2578,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW11
+3467,Long term,Furnished,Apartment,2.0,2.0,0.5,3,SW1
+2200,Long term,Ask agent,Semi-Detached,3.0,1.0,1.5,3,Unknown
+2000,Long term,Unfurnished,Apartment,2.0,1.0,0.5,3,N8
+3033,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW11
+4537,,Furnished,Apartment,2.0,1.0,0.2,3,W2
+1582,Long term,Ask agent,Studio,0.0,1.0,0.2,3,W1D
+6000,Short term,Furnished,House,1.0,2.0,0.4,3,W11
+5997,Long term,Furnished,Flat,3.0,3.0,0.2,3,W2.
+2200,Long term,Furnished,Apartment,1.0,1.0,0.4,3,N17
+3467,Long term,Part furnished,Apartment,2.0,1.0,0.3,3,NW3
+4500,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,Unknown
+2350,Long term,Furnished,Terraced,3.0,2.0,1.0,3,Unknown
+1450,Long term,Ask agent,Flat,1.0,1.0,0.8,3,Unknown
+2349,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW11
+1975,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,SW6
+1795,Long term,Part furnished,Apartment,2.0,1.0,0.5,3,TW7
+2600,,Furnished,Flat,1.0,1.0,0.3,3,EC2Y
+1600,Long term,Unfurnished,Maisonette,2.0,,1.2,3,Unknown
+3200,,Furnished,House,4.0,1.0,0.4,3,NW5
+1250,Long term,Unfurnished,Apartment,2.0,1.0,1.3,3,Unknown
+3250,Long term,Furnished,Penthouse,3.0,3.0,0.4,3,HA9
+2300,,Part furnished,Apartment,1.0,1.0,0.3,3,NW1
+2747,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW1P
+3683,Long term,Furnished,Ground Flat,2.0,2.0,0.5,3,SW10
+4984,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW1W
+3012,Long term,"Furnished or unfurnished, landlord is flexible",Flat,4.0,1.0,0.4,3,Unknown
+1700,Long term,Ask agent,Terraced,2.0,1.0,2.2,3,WD6
+1750,Long term,Part furnished,Apartment,2.0,1.0,0.9,3,NW4
+2362,Long term,Furnished,Flat,1.0,1.0,0.5,3,SW10
+4983,Long term,Part furnished,,3.0,3.0,0.6,3,Unknown
+2972,Long term,Furnished,Apartment,3.0,2.0,0.6,3,UB6
+1898,Long term,Furnished,Flat,2.0,2.0,0.6,3,Unknown
+1250,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+5000,Long term,Unfurnished,House,4.0,3.0,0.5,3,SW1V
+1625,Long term,Ask agent,Flat,2.0,1.0,0.8,3,HA9
+4500,Long term,"Furnished or unfurnished, landlord is flexible",Mews,2.0,2.0,0.4,3,SW12
+1600,Long term,Part furnished,Flat,1.0,1.0,0.6,3,N7
+3499,,Furnished,Terraced,5.0,2.0,0.7,3,Unknown
+5980,Long term,Furnished,Apartment,3.0,3.0,0.3,3,W2
+3683,Long term,Ask agent,Flat,2.0,2.0,0.5,3,SW10
+1400,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,N9
+1525,,Furnished,Apartment,1.0,1.0,0.3,3,NW1
+5490,Long term,Part furnished,Apartment,3.0,3.0,0.4,3,SW1P
+2250,Long term,Furnished,Detached Bungalow,2.0,1.0,0.5,3,Unknown
+1495,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW11
+3115,Long term,Furnished,Apartment,3.0,2.0,1.2,3,UB2
+3500,Long term,Furnished,Flat,3.0,1.0,0.3,3,W1H
+2495,Long term,Part furnished,Flat,2.0,,0.5,3,N1
+7995,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,3.0,0.2,3,W12
+2145,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,EC2A
+1740,Long term,Furnished,Apartment,1.0,1.0,1.2,3,UB2
+3590,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,SE1
+1600,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,N19
+1993,,Ask agent,Flat,1.0,1.0,0.3,3,Unknown
+2167,,Furnished,Flat,2.0,2.0,0.5,3,N1
+2300,Long term,Furnished,Apartment,2.0,2.0,1.2,3,UB2
+1450,Long term,Furnished,Apartment,,1.0,0.5,3,W5
+2400,Long term,Part furnished,Flat,2.0,1.0,0.4,3,Unknown
+2050,Long term,Unfurnished,Apartment,2.0,2.0,1.2,3,UB2
+4030,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW3
+1500,Long term,Furnished,Terraced,2.0,1.0,0.9,3,Unknown
+3200,Long term,Furnished,Flat,1.0,1.0,0.6,3,SW1P
+4333,Long term,Furnished,Apartment,2.0,2.0,0.7,3,SW3
+2150,Long term,Furnished,Apartment,1.0,1.0,0.4,3,NW8
+4600,,Ask agent,Apartment,4.0,2.0,0.3,3,NW1
+1695,Long term,Furnished,Flat,2.0,2.0,1.2,3,Unknown
+2500,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+2000,Long term,Furnished,Apartment,1.0,1.0,0.6,3,W3
+3500,Long term,Part furnished,Flat,2.0,1.0,0.4,3,E8
+5000,Short term,Ask agent,Flat,2.0,1.0,0.4,3,E8
+1582,Long term,Furnished,Apartment,,1.0,0.2,3,W1D
+2500,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E8
+2200,Long term,Furnished,Apartment,2.0,1.0,0.5,3,Unknown
+3358,Long term,Ask agent,Apartment,3.0,1.0,0.3,3,NW5
+2300,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SE1
+1300,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+6000,Long term,Unfurnished,Maisonette,4.0,3.0,0.5,3,SW6
+1585,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,NW5
+3700,Long term,Furnished,Flat,2.0,2.0,0.5,3,W6
+2232,,Unfurnished,Apartment,1.0,1.0,0.3,3,WC2B
+3250,Long term,Part furnished,Apartment,2.0,1.0,0.7,3,NW8
+3878,Long term,Unfurnished,Terraced,2.0,2.0,0.4,3,NW3
+900,Long term,Unfurnished,Studio,0.0,1.0,1.2,3,Unknown
+1450,Long term,Part furnished,Apartment,1.0,1.0,1.2,3,UB8
+5893,Long term,Unfurnished,Apartment,3.0,3.0,0.4,3,W8
+5893,Long term,Unfurnished,Apartment,3.0,4.0,0.4,3,W8
+1400,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+8212,Long term,Furnished,Flat,3.0,3.0,0.4,3,SW7
+1777,Long term,Furnished,Flat,1.0,1.0,0.4,3,WC1X
+4500,Short term,Unfurnished,House,3.0,2.0,0.6,3,SW6
+2500,Long term,Ask agent,Flat,2.0,2.0,0.3,3,Unknown
+1500,Long term,Furnished,Apartment,2.0,2.0,1.1,3,Unknown
+1650,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2684,Long term,Furnished,Apartment,2.0,2.0,0.5,3,HA1
+6000,Long term,Furnished,Apartment,3.0,3.0,0.5,3,SW6
+2100,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,1.5,3,SL1
+4750,Long term,Unfurnished,Flat,2.0,,0.8,3,TW1
+2999,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,SW10
+3142,Long term,Furnished,House,3.0,1.0,0.7,3,SW11
+3200,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+1775,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,Unknown
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+2250,Long term,Furnished,Apartment,2.0,1.0,0.5,3,SW19
+2400,Long term,Furnished,Flat,2.0,2.0,0.5,3,W3
+1600,Long term,Unfurnished,Maisonette,2.0,1.0,0.8,3,HA6
+1800,Long term,Furnished,Apartment,2.0,1.0,0.8,3,N3
+2297,Long term,Ask agent,Flat,2.0,2.0,0.4,3,Unknown
+4350,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3000,Long term,Furnished,Apartment,1.0,1.0,0.5,3,W8
+2795,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW1H
+2150,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,NW3
+2000,Long term,Ask agent,Flat,1.0,1.0,0.2,3,W12
+2201,Long term,Furnished,Apartment,1.0,1.0,0.6,3,SW11
+1680,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1100,Long term,Furnished,Studio,0.0,1.0,0.7,3,Unknown
+4015,Long term,Unfurnished,Apartment,3.0,2.0,0.9,3,TW11
+3358,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SW11
+1235,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,,1.0,0.4,3,SW7
+1990,Long term,Unfurnished,Flat,2.0,2.0,1.0,3,NW4
+4280,,Furnished,Apartment,1.0,1.0,0.3,3,WC1X
+2500,Long term,Furnished,Flat,2.0,,0.4,3,N1
+2700,,Furnished,Apartment,2.0,2.0,0.6,3,SW18
+3250,Long term,Unfurnished,Duplex,2.0,1.0,0.4,3,E8
+5980,Long term,Ask agent,Apartment,4.0,2.0,0.4,3,W8
+2680,Long term,Part furnished,Apartment,2.0,2.0,0.3,3,N7
+2450,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+1850,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,HA1
+1798,Long term,Furnished,Studio,0.0,1.0,0.5,3,KT2
+4324,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,Unknown
+1300,Long term,Unfurnished,End of Terrace,1.0,1.0,1.2,3,HA4
+2500,Long term,Furnished,Apartment,2.0,1.0,0.3,3,NW1
+4400,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,Unknown
+6500,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,W1H
+1700,Long term,Furnished,Apartment,1.0,1.0,0.6,3,W5
+1550,Long term,Furnished,Apartment,2.0,2.0,1.3,3,Unknown
+1975,Long term,Furnished,Apartment,2.0,2.0,0.9,3,HA8
+2232,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,WC2B
+1450,Long term,Furnished,Apartment,,1.0,0.1,3,SE1
+3000,Long term,Ask agent,Apartment,2.0,1.0,0.6,3,N1
+1650,Long term,Furnished,Flat,1.0,1.0,0.7,3,Unknown
+1400,Long term,Furnished,Flat,,1.0,0.5,3,Unknown
+2115,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,NW9
+1900,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SW6
+2800,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2197,Long term,Furnished,Flat,1.0,1.0,0.8,3,Unknown
+2999,Long term,Furnished,Flat,3.0,1.0,0.4,3,Unknown
+3400,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+3150,Long term,Furnished,Apartment,3.0,2.0,0.8,3,Unknown
+2300,Short term,Unfurnished,Flat,2.0,2.0,0.5,3,SE15
+1900,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1950,Long term,Furnished,Flat,2.0,1.0,0.9,3,SE22
+2249,Long term,Ask agent,Flat,1.0,1.0,0.3,3,E14
+4250,,Part furnished,Town House,4.0,2.0,0.2,3,SE8
+1950,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.7,3,SE16
+2000,Long term,Furnished,Semi-Detached,2.0,1.0,0.6,3,Unknown
+3500,,Furnished,Apartment,4.0,1.0,0.5,3,Unknown
+3000,Long term,Part furnished,Semi-Detached,5.0,2.0,0.8,3,SE23
+1746,Long term,Part furnished,Detached,2.0,,0.3,3,Unknown
+1900,Long term,Furnished,Apartment,,1.0,0.3,3,E14
+1850,Long term,Unfurnished,Apartment,2.0,1.0,1.3,3,BR7
+2300,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1500,Long term,Furnished,Flat,1.0,1.0,0.8,3,SE1
+2200,Long term,Ask agent,Apartment,1.0,1.0,0.2,3,E14
+1400,Long term,Part furnished,Flat,1.0,1.0,0.2,3,SE8
+2000,Long term,Unfurnished,Apartment,2.0,1.0,0.7,3,E9
+2500,Long term,Unfurnished,Flat,3.0,2.0,0.4,3,Unknown
+1777,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+2100,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E14
+2499,Long term,Furnished,Flat,2.0,,0.4,3,Unknown
+2934,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+1650,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.6,3,SE1
+1500,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.8,3,SE1
+1625,Long term,Part furnished,Apartment,1.0,1.0,0.5,3,E14
+4790,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E1
+4190,Long term,Furnished,Apartment,2.0,1.0,0.2,3,E1
+2750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+3450,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E1
+2450,Long term,Furnished,Apartment,,1.0,0.2,3,E1
+2850,Long term,Furnished,Apartment,3.0,1.0,0.3,3,E1
+3240,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E1
+2430,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+2040,Long term,Furnished,Apartment,,1.0,0.4,3,E3
+2540,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+2990,Long term,Furnished,Apartment,2.0,2.0,0.8,3,SE1
+4540,Long term,Furnished,Apartment,3.0,2.0,0.2,3,E1
+4390,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+4060,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2750,,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.5,3,E20
+4397,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.2,3,E14
+2903,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+3250,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+2800,Long term,Furnished,Terraced,4.0,2.0,0.9,3,IG11
+2860,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,E14
+4052,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.2,3,E14
+4000,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+3500,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+2492,,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.2,3,E14
+3300,,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.5,3,E20
+7390,,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.2,3,E14
+2200,Long term,Furnished,Flat,2.0,1.0,0.4,3,E14
+2000,Long term,Part furnished,Apartment,2.0,2.0,0.5,3,SE16
+2150,Long term,Unfurnished,Terraced,3.0,1.0,1.1,3,DA17
+2102,,Furnished,Studio,0.0,1.0,0.4,3,Unknown
+2700,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.9,3,SE22
+4182,Long term,Furnished,Apartment,2.0,2.0,0.3,3,Unknown
+4247,Long term,Furnished,Apartment,2.0,2.0,0.3,3,Unknown
+3140,Long term,Furnished,Apartment,2.0,2.0,0.1,3,E14
+2270,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E3
+3400,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+1200,Long term,Furnished,Studio,0.0,1.0,0.5,3,SE16
+1850,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE10
+3240,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SE1
+2500,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,E2
+4000,Long term,Furnished,Town House,4.0,2.0,0.6,3,SE16
+1725,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,2.0,1.0,0.4,3,SE28
+3200,Long term,Furnished,Flat,3.0,2.0,0.8,3,SE16
+1850,Long term,Unfurnished,Maisonette,2.0,1.0,0.6,3,SE12
+2200,Long term,Furnished,Flat,2.0,2.0,0.5,3,E14
+2500,Long term,Unfurnished,Terraced,4.0,1.0,0.5,3,E7
+1725,Long term,Unfurnished,Terraced,2.0,1.0,0.7,3,RM9
+2000,Long term,Ask agent,Apartment,2.0,2.0,0.2,3,SE13
+3400,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2260,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E3
+2150,Long term,Ask agent,Flat,2.0,1.0,0.6,3,SE3
+1950,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,IG3
+1800,Long term,Unfurnished,Flat,2.0,2.0,1.1,3,SE18
+2200,Long term,Unfurnished,Terraced,2.0,1.0,0.6,3,SE7
+4750,Long term,Unfurnished,Terraced,5.0,2.0,0.9,3,SE22
+2100,Long term,Furnished,Flat,1.0,1.0,0.5,3,E3
+2300,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+4000,Long term,Unfurnished,Terraced,5.0,3.0,0.4,3,SE13
+1500,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,SE13
+2250,Long term,Furnished,House,2.0,1.0,0.4,3,E15
+5700,Long term,Unfurnished,Terraced,6.0,3.0,0.4,3,E1
+2600,Long term,Furnished,Flat,2.0,2.0,0.5,3,E2
+2650,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,E1
+2900,Short term,Ask agent,Flat,2.0,1.0,0.8,3,SE1
+4030,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,E14
+2350,Long term,Furnished,Flat,2.0,2.0,0.6,3,SE8
+1200,Long term,Furnished,Flat,1.0,1.0,0.8,3,Unknown
+2995,Long term,Part furnished,Apartment,2.0,2.0,0.4,3,E14
+3500,Long term,Unfurnished,House,3.0,2.0,0.6,3,Unknown
+3987,Long term,Furnished,Flat,2.0,2.0,0.3,3,E14
+1500,Long term,Furnished,Flat,1.0,,0.2,3,SE13
+2700,Short term,Furnished,Flat,1.0,1.0,0.7,3,E9
+2300,Long term,Unfurnished,Terraced,3.0,1.0,0.5,3,SE10
+1600,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SE4
+1800,Short term,Unfurnished,Flat,2.0,1.0,0.5,3,E11
+1750,Long term,Unfurnished,Maisonette,2.0,1.0,0.8,3,E6
+2050,Long term,Furnished,Flat,1.0,1.0,0.8,3,SE8
+4333,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.2,3,EC3N
+2400,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SE4
+1798,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+3000,Long term,Furnished,Flat,2.0,2.0,0.3,3,E1
+1700,Long term,Ask agent,Apartment,2.0,1.0,0.8,3,IG1
+1350,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SE14
+1500,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE13
+2817,Long term,Furnished,Flat,3.0,1.0,0.4,3,E1
+2520,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2120,,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+2200,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+1452,Long term,Furnished,Studio,0.0,1.0,0.4,3,E2
+2820,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2930,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2440,,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+2150,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E15
+1450,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,Unknown
+1350,Long term,Unfurnished,Studio,0.0,1.0,0.5,3,E12
+2450,Long term,Furnished,Terraced,3.0,2.0,0.3,3,E14
+1950,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,SE26
+2250,,Unfurnished,Terraced,3.0,1.0,0.8,3,SE6
+1850,Long term,Furnished,Flat,1.0,1.0,0.4,3,E16
+2750,Long term,Unfurnished,Semi-Detached,4.0,2.0,0.9,3,Unknown
+1798,Long term,Part furnished,Flat,1.0,1.0,0.8,3,IG11
+1875,Long term,Furnished,Flat,1.0,1.0,0.4,3,E16
+2097,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+2899,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,3.0,1.0,0.6,3,E11
+2500,Long term,Unfurnished,Detached,4.0,2.0,1.2,3,SE18
+2450,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E16
+1400,Long term,Unfurnished,Maisonette,2.0,1.0,0.9,3,DA1
+2200,Long term,Ask agent,End of Terrace,3.0,1.0,1.0,3,DA15
+2200,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,BR2
+4250,Long term,Unfurnished,End of Terrace,4.0,2.0,0.5,3,SE10
+2000,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1733,Long term,Furnished,Flat,,1.0,0.4,3,E3
+3390,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E1
+1993,Long term,Furnished,Flat,1.0,1.0,0.4,3,E1W
+1800,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+2600,Long term,Furnished,Flat,2.0,1.0,0.3,3,E1
+2500,Long term,Furnished,Apartment,3.0,2.0,0.5,3,E14
+1850,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,E3
+1300,Long term,Unfurnished,Flat,1.0,1.0,0.8,3,SE12
+2370,,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+1650,Long term,Unfurnished,Bungalow,3.0,1.0,1.1,3,Unknown
+2450,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E16
+2100,Long term,Unfurnished,Flat,3.0,1.0,0.3,3,E15
+1250,Long term,Unfurnished,Studio,0.0,1.0,0.6,3,SE13
+1599,Long term,Furnished,Flat,1.0,,0.4,3,E14
+3850,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2050,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1700,Long term,Furnished,Flat,2.0,2.0,0.3,3,SE18
+2475,Long term,Furnished,Flat,2.0,2.0,0.3,3,Unknown
+1800,Long term,Furnished,Flat,1.0,,0.4,3,E3
+1500,Long term,Furnished,Flat,1.0,1.0,0.7,3,SE18
+2400,Long term,Unfurnished,Apartment,3.0,2.0,0.6,3,SE12
+2195,Long term,Furnished,Apartment,1.0,1.0,0.5,3,E16
+2920,Long term,Furnished,Flat,2.0,1.0,0.3,3,E1
+2050,Long term,Ask agent,Flat,2.0,2.0,0.4,3,E16
+1750,Long term,Furnished,Flat,2.0,1.0,0.6,3,E13
+1825,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E16
+2899,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+1535,Long term,Furnished,Apartment,1.0,1.0,1.0,3,IG11
+1950,Long term,Furnished,Apartment,1.0,,0.4,3,E16
+2100,Long term,Furnished,Flat,2.0,1.0,0.4,3,E15
+1750,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,SE10
+2375,Long term,Part furnished,Apartment,3.0,3.0,0.3,3,SE18
+2817,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1W
+2050,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE10
+2730,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+2800,Long term,Furnished,Apartment,3.0,2.0,0.4,3,E16
+1750,Long term,Ask agent,Semi-Detached,2.0,1.0,0.4,3,E7
+2275,Long term,Furnished,Flat,,1.0,0.3,3,E14
+2300,Long term,Furnished,Flat,2.0,2.0,0.5,3,E3
+2495,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,1.0,0.5,3,E7
+4498,Long term,Unfurnished,Flat,3.0,3.0,0.4,3,E1W.
+2350,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SE10
+3900,Long term,Furnished,Apartment,2.0,2.0,0.5,3,Unknown
+1750,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,E2
+2600,Long term,Ask agent,Flat,1.0,1.0,0.3,3,E1
+3350,Long term,Unfurnished,Semi-Detached,4.0,2.0,1.1,3,DA7
+2999,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,E16
+1898,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+3900,Long term,Furnished,Flat,2.0,2.0,0.3,3,E1W.
+4000,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E14
+1400,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,E11
+4000,Long term,Ask agent,,2.0,2.0,0.1,3,E14
+1950,Long term,Unfurnished,Terraced,3.0,1.0,1.0,3,RM8
+1885,Long term,Furnished,Studio,0.0,1.0,0.2,3,E14
+1850,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE18
+2500,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+3200,Long term,Furnished,Apartment,1.0,1.0,0.2,3,EC3N
+2250,Long term,Part furnished,Flat,2.0,2.0,0.3,3,SE18
+1500,Long term,Furnished,Apartment,1.0,,0.4,3,E14
+1500,Long term,Ask agent,Flat,1.0,1.0,0.4,3,E15
+2700,Long term,Ask agent,House,3.0,1.0,0.4,3,Unknown
+2249,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,Unknown
+1900,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,E3
+1950,Long term,Part furnished,Flat,1.0,,0.2,3,E2
+3500,Short term,Ask agent,Flat,1.0,1.0,0.3,3,E3
+3800,Long term,Furnished,Flat,3.0,2.0,0.2,3,E2
+5000,Short term,Ask agent,Flat,3.0,2.0,0.2,3,E2
+1500,Long term,Unfurnished,Maisonette,2.0,2.0,0.9,3,SE9
+1875,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,E15
+2400,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+4950,Short term,Ask agent,Flat,2.0,2.0,0.3,3,E1
+3500,Long term,Part furnished,Flat,2.0,2.0,0.3,3,E1
+2400,Long term,Part furnished,Flat,1.0,1.0,0.3,3,E1
+2700,Long term,Furnished,Terraced,3.0,3.0,0.7,3,SE3
+1750,,Furnished,Apartment,1.0,1.0,0.6,3,SE3
+1700,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+2650,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E16
+1900,Long term,Furnished,Flat,1.0,1.0,0.5,3,SE8
+2500,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2500,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+950,Long term,Unfurnished,Studio,0.0,1.0,0.6,3,SE13
+1950,Long term,Unfurnished,Flat,2.0,1.0,0.7,3,IG2
+950,Long term,Unfurnished,Studio,0.0,1.0,1.4,3,BR5
+1650,Long term,Furnished,Apartment,1.0,1.0,0.1,3,E16
+2200,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,E14
+3750,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+1250,Long term,Unfurnished,Flat,1.0,1.0,0.9,3,Unknown
+1650,Long term,Furnished,Flat,1.0,1.0,0.4,3,E3
+1550,Long term,Furnished,Flat,1.0,1.0,0.4,3,E3
+2500,Long term,Part furnished,Studio,0.0,1.0,0.2,3,E14
+2097,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,SE18
+1972,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+1835,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+1950,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,SE3
+1750,Long term,Unfurnished,Apartment,2.0,1.0,0.9,3,DA6
+2445,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,E3
+2652,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+3200,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.2,3,E14
+2300,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+3285,Long term,Furnished,Apartment,3.0,2.0,0.3,3,E16
+1200,Long term,Unfurnished,Flat,1.0,1.0,1.0,3,DA15
+2550,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+2865,Long term,Ask agent,Flat,3.0,1.0,0.4,3,Unknown
+3600,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+1846,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+2773,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E1
+880,,Ask agent,House,1.0,,0.4,3,Unknown
+1950,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E16
+2750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1800,Long term,Unfurnished,Apartment,1.0,1.0,0.7,3,SE22
+2250,Long term,Part furnished,Semi-Detached,3.0,2.0,0.9,3,Unknown
+2100,Long term,Furnished,Apartment,2.0,2.0,0.2,3,Unknown
+2650,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+1750,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,BR1
+3000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E1
+2815,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E3
+2250,Long term,Furnished,Apartment,2.0,1.0,1.8,3,E14
+2750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E1
+2250,Long term,Furnished,Flat,2.0,2.0,0.5,3,SE22
+2200,Long term,Unfurnished,Apartment,2.0,2.0,0.2,3,SE10
+2275,Long term,Furnished,Apartment,,1.0,0.3,3,Unknown
+1599,Long term,Furnished,Flat,1.0,,0.2,3,E3
+2000,Long term,Furnished,Apartment,1.0,1.0,0.2,3,SE13
+1450,Long term,Furnished,Maisonette,1.0,1.0,0.9,3,SE9
+2500,Long term,Furnished,Flat,2.0,2.0,0.4,3,E14
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,E1
+1740,Long term,Furnished,Studio,0.0,1.0,0.3,3,E16
+1400,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,SE14
+3650,,Ask agent,Apartment,2.0,2.0,0.3,3,E14
+1842,Long term,Furnished,Studio,0.0,1.0,0.2,3,E14
+2149,Long term,Part furnished,Flat,2.0,1.0,0.4,3,E14
+1700,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,SE13
+3100,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E1
+4983,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E1
+2400,Long term,Ask agent,Town House,4.0,3.0,1.2,3,SE28
+2830,Long term,Furnished,Flat,2.0,2.0,0.3,3,E3
+2270,Long term,Furnished,Flat,1.0,1.0,0.3,3,E3
+2900,Long term,Unfurnished,Apartment,2.0,2.0,0.6,3,E9
+4500,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E1
+2000,Long term,Furnished,Flat,1.0,1.0,0.6,3,Unknown
+2350,Long term,Unfurnished,Terraced,3.0,1.0,0.6,3,SE15
+1600,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.2,3,E14
+2200,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+3950,Long term,Furnished,Apartment,2.0,3.0,3.7,3,EC1V
+1700,Long term,Unfurnished,Apartment,2.0,1.0,0.6,3,SE15
+7000,Short term,Ask agent,Flat,2.0,1.0,0.2,3,E14
+2000,Long term,Furnished,Flat,2.0,1.0,0.3,3,SE14
+3120,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SE10
+2500,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SE18
+2383,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2300,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,E14
+4333,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.2,3,EC3N
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,Unknown
+3350,Long term,Unfurnished,End of Terrace,5.0,2.0,0.4,3,E7
+1695,Long term,Furnished,Apartment,1.0,1.0,0.1,3,E16
+2496,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E16
+1750,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.4,3,E15
+1500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,SE13
+3500,Long term,Furnished,Apartment,3.0,2.0,0.4,3,SE16
+1750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+3300,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.5,3,E16
+3500,Long term,Furnished,Apartment,3.0,2.0,0.5,3,E16
+2297,Long term,Furnished,Flat,2.0,1.0,0.6,3,SE1
+3500,Long term,Furnished,Apartment,3.0,2.0,0.5,3,E16
+2100,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E14
+1350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,SE18
+1898,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+2450,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE18
+1650,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,Unknown
+2500,Long term,Unfurnished,End of Terrace,3.0,2.0,0.6,3,Unknown
+1725,Long term,Furnished,Flat,1.0,1.0,0.3,3,E16
+1650,Long term,Unfurnished,Terraced,2.0,1.0,1.2,3,DA8
+2600,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,E14
+2200,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E15
+2500,Long term,Ask agent,Apartment,3.0,,0.5,3,E7
+2650,Long term,Ask agent,Apartment,1.0,1.0,0.2,3,E14
+2665,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+1950,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SE16
+1703,Long term,"Furnished or unfurnished, landlord is flexible",Duplex,2.0,1.0,0.9,3,SE1
+2200,Long term,Furnished,Apartment,2.0,1.0,0.5,3,E16
+1850,Long term,Furnished,Flat,2.0,1.0,0.5,3,E15
+7200,Long term,Furnished,Apartment,3.0,3.0,0.4,3,SE1
+1350,Long term,Furnished,Flat,1.0,1.0,0.5,3,E6
+2925,Long term,Furnished,Flat,2.0,2.0,0.3,3,E20
+3100,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.4,3,E1
+2600,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+1950,Long term,Furnished,Flat,1.0,1.0,0.5,3,E1
+2950,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.4,3,E1
+2400,,Furnished,Apartment,2.0,2.0,0.4,3,E1
+2400,Long term,Ask agent,Flat,2.0,1.0,0.5,3,Unknown
+2050,Long term,"Furnished or unfurnished, landlord is flexible",Ground Flat,1.0,1.0,0.4,3,E15
+2167,Long term,Ask agent,Apartment,1.0,1.0,0.5,3,SE16
+2708,Long term,Furnished,Maisonette,3.0,1.0,0.4,3,E1
+2350,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SE10
+1950,Long term,Furnished,Flat,2.0,1.0,0.4,3,E15
+4400,Long term,"Furnished or unfurnished, landlord is flexible",Flat,4.0,3.0,0.3,3,E1
+2700,Long term,Ask agent,Apartment,1.0,1.0,0.2,3,E14
+2700,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,SE10
+2100,Long term,Furnished,Flat,1.0,1.0,0.6,3,SE16
+5950,Long term,Unfurnished,Detached,4.0,3.0,0.5,3,BR7
+1800,Long term,Furnished,Flat,2.0,1.0,0.5,3,SE3
+2554,,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.2,3,E14
+1700,Long term,Ask agent,Flat,2.0,1.0,1.0,3,DA16
+2500,Long term,Part furnished,Flat,3.0,1.0,0.5,3,E7
+1750,Long term,Furnished,Flat,2.0,1.0,0.5,3,E3
+2687,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,E14
+2297,,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.2,3,E14
+3141,Long term,Furnished,Flat,1.0,1.0,0.2,3,E1
+1400,Long term,Unfurnished,Apartment,1.0,1.0,0.6,3,BR1
+3200,Long term,Furnished,Flat,3.0,2.0,0.4,3,E14
+1550,Long term,Furnished,Flat,1.0,1.0,0.5,3,E15
+2600,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E16
+1560,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE13
+2740,Long term,Furnished,Apartment,3.0,2.0,0.3,3,SE14
+2197,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,SE14
+2170,Long term,Unfurnished,Apartment,2.0,2.0,0.5,3,SE14
+4008,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,,0.3,3,E14
+1950,Long term,Furnished,Studio,0.0,1.0,0.4,3,E14
+1998,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,SE14
+2430,,"Furnished or unfurnished, landlord is flexible",Flat,,,0.4,3,E14
+1500,Long term,Furnished,Apartment,,1.0,0.7,3,SE13
+1865,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,SE14
+2150,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,E2
+2800,Long term,Furnished,Flat,1.0,1.0,0.3,3,E1
+2496,Short term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,SE10
+3003,,Furnished,Flat,4.0,1.0,0.4,3,E14
+6000,Long term,Furnished,Flat,3.0,3.0,0.3,3,E1
+2100,Long term,Ask agent,Apartment,2.0,,0.4,3,E3
+4680,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.2,3,E14
+3016,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+2275,Long term,Part furnished,House,3.0,2.0,0.8,3,E13
+4000,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.2,3,E14
+2300,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,SE13
+3792,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,,0.3,3,E14
+3618,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.2,3,E14
+2097,Long term,Part furnished,Flat,1.0,1.0,0.5,3,Unknown
+1850,Long term,Unfurnished,House,2.0,1.0,0.9,3,E6
+2350,,Part furnished,Apartment,2.0,1.0,0.4,3,E14
+3050,,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.2,3,E14
+2817,,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.2,3,E14
+3250,,Ask agent,House,3.0,,0.6,3,Unknown
+730,,Ask agent,House,1.0,,0.5,3,Unknown
+1750,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+2600,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+2492,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SE18
+4442,Long term,Unfurnished,Flat,2.0,2.0,0.5,3,Unknown
+4030,,Ask agent,House,2.0,,0.3,3,Unknown
+1950,Long term,Furnished,Ground Flat,1.0,1.0,0.5,3,E16
+4312,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,,0.3,3,E14
+3792,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.2,3,E14
+3495,Long term,Furnished,Maisonette,4.0,1.0,0.4,3,E3
+1798,,Ask agent,House,1.0,,0.4,3,Unknown
+1798,,Ask agent,House,1.0,,0.5,3,Unknown
+2500,,Ask agent,House,2.0,,1.0,3,Unknown
+6906,,"Furnished or unfurnished, landlord is flexible",Flat,3.0,1.0,0.2,3,E14
+2550,,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.5,3,E20
+2400,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E16
+4117,,Ask agent,House,2.0,,0.3,3,Unknown
+4073,,Ask agent,House,2.0,,0.3,3,Unknown
+1800,Long term,Furnished,Apartment,2.0,1.0,0.9,3,Unknown
+1907,Long term,Furnished,Flat,1.0,1.0,0.5,3,E14
+4312,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.2,3,E14
+3400,,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.5,3,E20
+4450,,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.2,3,E14
+1400,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SE15
+2800,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+1695,Long term,Furnished,Studio,0.0,1.0,0.2,3,E14
+1100,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.6,3,SE7
+2100,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2500,,Furnished,Flat,2.0,2.0,0.5,3,E16
+2450,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE16
+2500,Long term,Furnished,End of Terrace,3.0,1.0,0.6,3,Unknown
+2000,Long term,Unfurnished,Semi-Detached,3.0,1.0,1.0,3,SE18
+2575,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E16
+1400,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,SE23
+4300,Long term,Furnished,Detached,6.0,4.0,0.6,3,E6
+2100,Long term,Ask agent,Apartment,2.0,1.0,0.3,3,Unknown
+3600,Long term,Furnished,Duplex,1.0,2.0,0.2,3,E14
+2752,Long term,Furnished,Flat,2.0,2.0,0.4,3,E14
+4475,Long term,Furnished,Apartment,4.0,2.0,0.7,3,SE8
+3325,Long term,Furnished,Apartment,3.0,2.0,0.7,3,SE8
+2990,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2000,,Furnished,Apartment,2.0,2.0,0.3,3,E16
+2383,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+3683,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,SE1
+2210,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+4290,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+3500,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2250,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,SE16
+1600,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,E11
+1550,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,Unknown
+1575,,Unfurnished,Flat,1.0,1.0,0.3,3,E14
+2350,,Part furnished,Flat,2.0,2.0,0.4,3,E16
+1749,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.5,3,E3
+2099,Long term,Furnished,Flat,2.0,1.0,0.4,3,E16
+1300,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,SE23
+3595,Long term,Furnished,Apartment,2.0,,0.2,3,E20
+1650,Long term,Furnished,Flat,1.0,1.0,0.4,3,E3
+3645,Long term,Unfurnished,Apartment,3.0,2.0,0.2,3,E20
+2560,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E16
+1500,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,E6
+1900,Long term,Furnished,Flat,1.0,1.0,0.4,3,E14
+2785,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E20
+2688,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,E20
+2100,Long term,Unfurnished,Terraced,2.0,1.0,0.4,3,SE10
+2495,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E20
+1500,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,Unknown
+1375,Long term,Furnished,Flat,1.0,1.0,0.6,3,SE14
+1550,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,SE18
+1300,,Unfurnished,Flat,,1.0,0.2,3,SE13
+1850,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.5,3,BR2
+1899,Long term,Furnished,Flat,1.0,1.0,0.3,3,E3
+1998,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2500,,Unfurnished,Flat,3.0,2.0,0.4,3,SE15
+3000,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+1650,,Furnished,Flat,1.0,1.0,0.3,3,E14
+1798,Long term,Furnished,Flat,1.0,1.0,0.4,3,E14
+2800,Long term,Furnished,Studio,0.0,1.0,0.2,3,EC3N
+2250,Long term,Furnished,Apartment,2.0,2.0,0.5,3,SE1
+8697,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,3.0,0.4,3,SE1
+2648,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,Unknown
+2050,Long term,Furnished,Terraced,2.0,1.0,0.5,3,E14
+1800,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,E16
+2690,Long term,Furnished,Apartment,,1.0,0.2,3,E1
+1833,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,Unknown
+1800,Long term,Furnished,Apartment,1.0,,0.3,3,E14
+1550,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE18
+2000,Long term,Furnished,Apartment,2.0,1.0,0.8,3,SE12
+2097,Long term,Furnished,Flat,1.0,1.0,0.8,3,Unknown
+1450,Long term,Unfurnished,Flat,1.0,1.0,1.0,3,BR1
+3597,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2500,Long term,Ask agent,Terraced,3.0,1.0,0.4,3,E16
+2200,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+2500,Long term,Furnished,Terraced,2.0,2.0,0.2,3,E14
+4030,Long term,Furnished,Flat,2.0,2.0,0.3,3,E14
+3400,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+1750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE18
+1550,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,E1
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,SE13
+2600,Long term,Furnished,Apartment,2.0,3.0,0.3,3,E14
+2200,Long term,Unfurnished,Flat,2.0,,0.3,3,E15
+2350,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,E16
+2600,Long term,Part furnished,Flat,2.0,1.0,0.4,3,E1
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,SE5
+1998,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E16
+1600,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,E15
+1450,Long term,Ask agent,Studio,0.0,,0.8,3,IG11
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,SE5
+1300,Long term,Unfurnished,Flat,1.0,1.0,0.8,3,IG11
+2384,Long term,Part furnished,Studio,0.0,1.0,0.3,3,E1
+3250,Short term,Ask agent,Studio,0.0,1.0,0.3,3,E1
+1399,Long term,Furnished,Apartment,1.0,1.0,1.0,3,SE2
+2496,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+1900,Long term,Unfurnished,Flat,2.0,2.0,0.5,3,SE15
+1950,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,Unknown
+2903,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,E14
+2100,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2903,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+2450,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE8
+2600,Long term,Furnished,Apartment,3.0,1.0,0.4,3,E1W
+2000,Long term,Furnished,Flat,2.0,1.0,0.6,3,SE26
+2401,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+4500,Long term,Furnished,Terraced,6.0,5.0,0.4,3,E14
+2500,Long term,Furnished,Semi-Detached,3.0,1.0,0.8,3,SE12
+2700,Long term,Furnished,Flat,3.0,1.0,0.4,3,Unknown
+2600,Long term,Furnished,Flat,1.0,1.0,0.5,3,E1
+4117,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+6933,Long term,Furnished,Flat,3.0,3.0,0.2,3,E14
+3467,Long term,Furnished,Flat,2.0,2.0,0.3,3,E14
+1495,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,SE28
+3397,Long term,Unfurnished,Apartment,3.0,2.0,0.5,3,E16
+2500,Long term,Furnished,Duplex,2.0,1.0,0.5,3,Unknown
+3500,Long term,Ask agent,House,5.0,4.0,0.6,3,Unknown
+3000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E14
+2700,Short term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+3467,Long term,Furnished,Detached,4.0,2.0,0.9,3,SE1
+2197,Long term,Part furnished,Terraced,2.0,1.0,0.4,3,Unknown
+2400,Short term,Furnished,Terraced,2.0,2.0,2.1,3,SE13
+2350,Long term,Furnished,Apartment,2.0,1.0,0.8,3,SE1
+1825,Long term,Furnished,Flat,1.0,1.0,0.4,3,E16
+3600,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,1.1,3,SE3
+2800,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,1.1,3,SE3
+3000,Long term,"Furnished or unfurnished, landlord is flexible",Maisonette,2.0,1.0,1.1,3,SE3
+3990,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+2350,Long term,Unfurnished,Flat,3.0,2.0,0.7,3,SE9
+3250,Long term,Furnished,Flat,3.0,2.0,0.4,3,Unknown
+2492,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E15
+1950,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E14
+1800,,Unfurnished,Ground Maisonette,2.0,1.0,0.7,3,SE23
+1300,Long term,Unfurnished,Flat,1.0,1.0,1.1,3,DA18
+1750,Long term,Unfurnished,Apartment,2.0,1.0,1.1,3,IG11
+3000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.3,3,E14
+3250,Long term,Ask agent,Apartment,3.0,2.0,1.0,3,SE1
+2323,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+3250,Long term,Furnished,Flat,3.0,2.0,0.4,3,E1W.
+4299,Long term,Ask agent,Flat,3.0,2.0,0.8,3,Unknown
+1100,Long term,Unfurnished,Studio,0.0,1.0,0.6,3,SE18
+2847,Long term,Furnished,Flat,3.0,1.0,0.9,3,Unknown
+3900,Long term,Furnished,Apartment,2.0,2.0,0.2,3,Unknown
+2400,Long term,Furnished,Flat,2.0,1.0,0.2,3,E1
+3250,Long term,Furnished,Apartment,3.0,2.0,0.4,3,E1W
+1800,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E2
+3250,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,3.0,2.0,0.4,3,E1W
+2000,Long term,Unfurnished,Terraced,2.0,1.0,0.4,3,SE10
+2995,Long term,Furnished,Apartment,3.0,1.0,0.6,3,Unknown
+2999,,Furnished,Flat,3.0,1.0,0.5,3,Unknown
+4700,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E1W
+2100,Long term,Unfurnished,Apartment,2.0,1.0,0.6,3,SE3
+2100,Long term,Ask agent,Flat,2.0,2.0,0.3,3,E14
+1900,Long term,Furnished,Apartment,,1.0,0.2,3,E14
+1895,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+1798,Long term,Furnished,Maisonette,2.0,1.0,0.7,3,SE16
+4117,Long term,Furnished,Flat,2.0,2.0,0.3,3,E14
+2650,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2370,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E3
+1900,Long term,Furnished,Apartment,2.0,1.0,0.8,3,IG11
+4500,Long term,Unfurnished,Semi-Detached,6.0,3.0,0.5,3,SE13
+1750,Long term,Unfurnished,Terraced,2.0,1.0,0.6,3,SE28
+3597,Long term,Furnished,Flat,2.0,1.0,0.2,3,Unknown
+1600,Long term,Ask agent,Apartment,1.0,1.0,0.5,3,Unknown
+2000,Long term,Unfurnished,Flat,2.0,1.0,0.2,3,Unknown
+2600,,Furnished,Flat,3.0,2.0,0.4,3,Unknown
+1500,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,SE13
+1700,Long term,Furnished,Apartment,1.0,1.0,0.5,3,Unknown
+2492,Long term,Furnished,Apartment,,1.0,0.2,3,E14
+2375,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E15
+2450,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E16
+2850,Long term,Furnished,Flat,3.0,,1.8,3,E3
+2500,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E15
+1950,Long term,Unfurnished,Terraced,3.0,1.0,1.0,3,BR1
+1700,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E1
+1900,Long term,Furnished,Flat,2.0,,0.3,3,SE13
+2500,Long term,Unfurnished,Apartment,2.0,1.0,0.5,3,Unknown
+4095,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+1650,Long term,Furnished,Maisonette,1.0,1.0,0.9,3,SE1
+3300,Long term,Furnished,Flat,3.0,1.0,0.3,3,E1
+4073,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2250,Long term,Ask agent,Apartment,1.0,1.0,0.6,3,E9
+1700,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+2100,Long term,Furnished,Apartment,1.0,1.0,0.2,3,SE16
+2300,Long term,Unfurnished,End of Terrace,3.0,1.0,1.0,3,RM9
+2500,Long term,Furnished,Apartment,2.0,2.0,0.7,3,SE16
+1650,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,E1
+4000,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+2300,Long term,Furnished,Flat,2.0,1.0,0.5,3,E15
+2500,Long term,Furnished,Flat,2.0,2.0,0.4,3,E1
+1800,Long term,Furnished,Flat,2.0,1.0,0.5,3,SE4
+3500,Long term,Furnished,Flat,3.0,2.0,0.4,3,E15
+1650,Long term,Furnished,Flat,2.0,1.0,0.3,3,E3
+2999,Long term,Furnished,Flat,3.0,2.0,0.3,3,Unknown
+1650,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE13
+1900,Long term,Furnished,Apartment,2.0,2.0,1.7,3,IG11
+4333,Long term,Unfurnished,Flat,3.0,2.0,0.8,3,SE1
+2300,Long term,Unfurnished,Semi-Detached,3.0,1.0,1.0,3,RM9
+1900,Long term,Unfurnished,Flat,2.0,1.0,0.8,3,SE3
+1250,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,IG2
+2000,Long term,Furnished,Flat,1.0,1.0,0.6,3,SE8
+1250,Long term,Part furnished,Flat,1.0,1.0,0.5,3,SE6
+1900,Long term,Furnished,Flat,2.0,,0.3,3,SE13
+2097,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E14
+1500,,Unfurnished,Flat,1.0,1.0,0.2,3,SE13
+2600,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,5.0,2.0,0.9,3,E6
+2800,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SE10
+3000,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE10
+1750,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+2700,Long term,Furnished,Flat,2.0,2.0,0.7,3,Unknown
+1898,Long term,Furnished,Flat,2.0,1.0,0.3,3,Unknown
+1795,Long term,Unfurnished,Apartment,2.0,2.0,1.1,3,Unknown
+1700,Long term,Part furnished,Apartment,,1.0,0.5,3,SE10
+4073,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2200,Long term,Furnished,Apartment,2.0,1.0,0.5,3,E16
+2800,Long term,Furnished,Flat,3.0,2.0,0.5,3,Unknown
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,E14
+2350,Long term,Furnished,Apartment,1.0,1.0,0.8,3,SE1
+1400,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SE15
+2280,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E14
+1754,Long term,Furnished,Studio,0.0,,0.3,3,E14
+1750,Long term,Part furnished,Flat,2.0,1.0,0.6,3,SE18
+1550,Long term,Unfurnished,Flat,1.0,1.0,0.2,3,SE8
+1950,Long term,Ask agent,Terraced,2.0,1.0,0.4,3,SE16
+2500,Long term,Part furnished,Apartment,2.0,1.0,0.5,3,SE14
+1647,Long term,Furnished,Studio,0.0,1.0,0.4,3,Unknown
+1400,,Furnished,Flat,1.0,1.0,0.7,3,IG1
+2000,Long term,Ask agent,Apartment,2.0,,0.4,3,E3
+1890,Long term,Ask agent,Flat,1.0,1.0,0.5,3,E14
+2150,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E14
+1500,Long term,Furnished,Flat,1.0,1.0,0.5,3,E15
+2400,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+1898,Long term,Furnished,Apartment,,1.0,0.4,3,E14
+1600,Long term,Furnished,Flat,1.0,1.0,0.5,3,SE18
+4983,,Furnished,Town House,5.0,5.0,0.3,3,E14
+2800,Long term,Ask agent,Apartment,2.0,2.0,0.5,3,SE1
+2249,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1096,Long term,Furnished,Flat,,1.0,0.4,3,Unknown
+1450,Long term,Ask agent,Apartment,1.0,,0.7,3,SE3
+1700,Long term,Furnished,Apartment,,1.0,0.3,3,E2
+2970,Long term,Furnished,Apartment,3.0,2.0,0.4,3,E16
+1800,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SE8
+1720,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+2700,Short term,Ask agent,Flat,1.0,1.0,0.7,3,E9
+2000,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE18
+1650,,Part furnished,Apartment,1.0,1.0,0.6,3,SE10
+2995,Long term,Part furnished,Semi-Detached,4.0,2.0,0.4,3,E7
+2495,Long term,Unfurnished,Apartment,2.0,2.0,0.1,3,E14
+3200,Long term,Furnished,Apartment,3.0,2.0,0.5,3,E14
+1800,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E16
+2167,Long term,Part furnished,Flat,1.0,1.0,0.4,3,E16
+2800,Long term,Furnished,Flat,3.0,2.0,0.5,3,Unknown
+2400,Long term,Furnished,Apartment,,1.0,0.3,3,E14
+3400,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.2,3,E14
+4300,Long term,Furnished,Apartment,3.0,2.0,0.3,3,E14
+2400,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+2648,Long term,Part furnished,Maisonette,4.0,2.0,0.5,3,E1
+1733,Long term,Furnished,Flat,1.0,1.0,0.4,3,E3
+1733,Long term,Furnished,Studio,0.0,1.0,0.2,3,E14
+1850,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,E14
+3000,Long term,Ask agent,Flat,1.0,1.0,0.2,3,E14
+2250,Long term,Part furnished,Apartment,2.0,1.0,0.9,3,SE22
+1800,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SE23
+1850,Long term,Furnished,Apartment,2.0,1.0,0.6,3,SE10
+3302,Long term,Furnished,Apartment,2.0,,0.2,3,E20
+2708,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+4030,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+3500,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,4.0,2.0,0.3,3,E14
+2000,Long term,Ask agent,Flat,2.0,2.0,0.5,3,E16
+1650,Long term,Unfurnished,Apartment,2.0,,0.4,3,SE15
+1850,Long term,Unfurnished,House,2.0,1.0,0.8,3,Unknown
+1995,Long term,Unfurnished,Apartment,2.0,1.0,0.5,3,SE15
+2500,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E16
+2500,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+1800,Long term,Part furnished,Apartment,2.0,1.0,0.6,3,E13
+2700,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,E15
+2600,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SE18
+3467,Long term,Furnished,Apartment,4.0,2.0,0.4,3,E1
+1800,Long term,Furnished,Flat,2.0,1.0,0.4,3,E2
+1550,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.7,3,E13
+3300,Long term,Unfurnished,Town House,4.0,2.0,0.9,3,IG11
+2300,Long term,Furnished,Apartment,2.0,1.0,0.7,3,SE3
+1861,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE13
+2500,Long term,Furnished,Apartment,3.0,1.0,0.4,3,E1W
+1500,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,SE10
+2650,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2817,Long term,Ask agent,Flat,2.0,2.0,0.6,3,Unknown
+2300,Long term,Furnished,Flat,2.0,1.0,0.6,3,Unknown
+1800,Long term,Unfurnished,Flat,2.0,1.0,0.3,3,Unknown
+1998,Long term,Furnished,Flat,1.0,1.0,0.6,3,Unknown
+2500,Long term,Ask agent,Flat,1.0,1.0,0.4,3,E1
+2800,Long term,Furnished,Apartment,,1.0,0.2,3,E14
+1746,Long term,Furnished,Flat,1.0,1.0,0.5,3,Bow
+2700,Long term,Furnished,Flat,2.0,2.0,0.4,3,E14
+1950,Long term,Furnished,Flat,1.0,1.0,0.6,3,SE16
+2000,Long term,Furnished,Flat,2.0,1.0,0.9,3,SE22
+3080,Long term,Furnished,Apartment,,1.0,0.3,3,E1
+4030,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2490,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E14
+1647,Long term,Furnished,Flat,1.0,1.0,0.5,3,E14
+1750,Long term,Furnished,Flat,1.0,,0.2,3,SE13
+1800,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E16
+2800,,Unfurnished,Chalet,5.0,2.0,0.8,3,DA14
+2383,Long term,Furnished,Flat,,1.0,0.3,3,E1
+2500,Long term,Furnished,Flat,2.0,2.0,0.6,3,SE3
+4000,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2400,Long term,Furnished,Apartment,1.0,1.0,0.2,3,SE16
+3750,Long term,Part furnished,Terraced,4.0,2.0,0.6,3,Unknown
+2750,Long term,Furnished,Semi-Detached,2.0,2.0,0.5,3,SE16
+2800,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2905,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,E3
+2400,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2200,,Furnished,Apartment,2.0,2.0,0.6,3,SE10
+2000,Long term,Ask agent,Flat,1.0,1.0,0.6,3,Unknown
+2625,,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+1500,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,Unknown
+2200,Long term,Ask agent,Apartment,2.0,2.0,0.6,3,SE8
+1750,Long term,Furnished,Studio,0.0,1.0,0.3,3,E14
+2100,Long term,Unfurnished,End of Terrace,3.0,1.0,1.0,3,IG11
+1750,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+3350,Long term,Part furnished,Semi-Detached,4.0,2.0,1.0,3,DA7
+3000,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E1
+2500,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E16
+1600,Long term,Part furnished,Apartment,1.0,1.0,0.3,3,E15
+2050,Long term,Furnished,Apartment,2.0,2.0,0.7,3,IG1
+6150,Long term,Furnished,Penthouse,3.0,2.0,0.2,3,E1
+2400,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SE10
+2750,Long term,Furnished,Apartment,2.0,1.0,0.2,3,E14
+2100,Long term,Furnished,Apartment,2.0,2.0,0.7,3,IG1
+2050,Long term,Furnished,Apartment,2.0,2.0,0.7,3,IG1
+1899,Long term,Unfurnished,Apartment,2.0,2.0,0.7,3,IG1
+3650,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+1550,Long term,Unfurnished,Flat,1.0,1.0,0.6,3,Unknown
+2450,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E14
+3200,Long term,Ask agent,Flat,2.0,2.0,0.4,3,E1
+1950,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE10
+2990,,Furnished,Apartment,3.0,1.0,0.6,3,E14
+6110,,Furnished,Town House,6.0,8.0,0.3,3,E14
+2700,Long term,Furnished,Flat,3.0,2.0,0.3,3,E15
+2750,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E3
+2448,Long term,Furnished,Apartment,2.0,2.0,0.5,3,SE16
+4117,Long term,Furnished,Apartment,3.0,3.0,0.5,3,SE16
+3640,Long term,Part furnished,Apartment,3.0,2.0,0.2,3,E14
+3400,Long term,Part furnished,Apartment,3.0,2.0,0.2,3,E14
+3170,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E1
+1950,Long term,Furnished,Flat,2.0,1.0,0.4,3,E1
+1825,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,E14
+2691,Long term,Furnished,Apartment,2.0,1.0,0.2,3,E2
+2400,Long term,Ask agent,Studio,0.0,1.0,0.2,3,E14
+3349,Long term,Furnished,Flat,2.0,2.0,0.5,3,Unknown
+1550,Long term,Unfurnished,Apartment,2.0,2.0,0.9,3,SE28
+1895,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+1600,Long term,Furnished,Flat,2.0,1.0,0.4,3,SE4
+2800,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,3.0,2.0,0.6,3,SE3
+2200,Long term,Furnished,Apartment,2.0,2.0,0.7,3,SE8
+4983,,Furnished,Semi-Detached,5.0,4.0,0.4,3,E14
+2300,Long term,Furnished,House,3.0,1.0,1.0,3,Unknown
+2750,Long term,Furnished,Terraced,3.0,1.0,0.9,3,SE1
+4983,,Furnished,Terraced,5.0,4.0,0.2,3,E14
+2150,Long term,Furnished,Flat,2.0,2.0,0.4,3,E14
+2545,,Furnished,Apartment,1.0,1.0,0.4,3,E1W
+1600,Long term,Unfurnished,House,1.0,1.0,1.1,3,Unknown
+2095,Long term,Furnished,Flat,2.0,1.0,0.9,3,SE1
+2950,Long term,Unfurnished,Maisonette,3.0,1.0,0.4,3,E1
+2400,Long term,Ask agent,Town House,3.0,2.0,1.1,3,SE2
+2150,Long term,Part furnished,Terraced,2.0,1.0,0.4,3,E16
+2350,Long term,Unfurnished,Semi-Detached,3.0,1.0,1.2,3,SE18
+1842,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,E1
+3150,Long term,Part furnished,Flat,3.0,2.0,0.6,3,SE1
+1850,Long term,Unfurnished,Flat,2.0,1.0,0.1,3,SE10
+1842,Long term,Part furnished,Flat,1.0,1.0,0.5,3,E14
+2400,Long term,Furnished,Flat,1.0,,0.3,3,E16
+1750,Long term,Unfurnished,Studio,0.0,1.0,0.2,3,E16
+2300,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.8,3,SE12
+2500,Long term,Unfurnished,House,3.0,1.0,0.7,3,BR1
+2000,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,SE14
+1500,Long term,Furnished,Apartment,1.0,,1.3,3,SE18
+2500,Long term,Unfurnished,Apartment,2.0,1.0,0.7,3,SE10
+2195,Long term,Ask agent,End of Terrace,2.0,1.0,0.2,3,SE14
+1400,Long term,Part furnished,Studio,0.0,1.0,0.2,3,SE14
+1200,Long term,Ask agent,Studio,0.0,1.0,0.6,3,SE14
+2400,Long term,Furnished,Apartment,,1.0,0.2,3,E14
+1595,Long term,Unfurnished,House,2.0,1.0,0.5,3,SE6
+2496,Long term,Furnished,Studio,0.0,1.0,0.2,3,Unknown
+2903,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E14
+2968,Long term,Furnished,Flat,2.0,2.0,0.7,3,SE1
+2383,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E16
+1600,Long term,Unfurnished,Apartment,1.0,1.0,0.3,3,E3
+2300,Long term,Part furnished,Flat,2.0,2.0,0.5,3,E16
+1395,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,SE13
+2200,Long term,Furnished,Flat,3.0,1.0,0.3,3,SE16
+1675,Long term,Furnished,Flat,1.0,1.0,0.1,3,E14
+2550,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,E14
+1850,Long term,Ask agent,Apartment,3.0,1.0,1.0,3,SE9
+1550,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SE15
+2400,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,SE8
+1200,Long term,Furnished,,1.0,1.0,0.6,3,Unknown
+1505,Long term,Furnished,Apartment,1.0,1.0,0.6,3,Unknown
+6000,Long term,Ask agent,Apartment,2.0,2.0,0.2,3,EC3N
+2999,Long term,Unfurnished,Flat,3.0,2.0,0.7,3,Unknown
+3250,Long term,Furnished,Apartment,2.0,1.0,0.3,3,E14
+2000,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E15
+1850,Long term,Furnished,Flat,2.0,1.0,0.6,3,Unknown
+2850,Long term,Furnished,House,2.0,3.0,0.3,3,SE18
+1700,Long term,Furnished,Apartment,,1.0,1.0,3,IG11
+2817,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2249,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,Unknown
+1850,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,SE6
+1550,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SE15
+2200,Long term,"Furnished or unfurnished, landlord is flexible",Ground Flat,3.0,,1.1,3,RM13
+1750,Long term,Ask agent,Apartment,2.0,,1.1,3,RM13
+2150,Long term,"Furnished or unfurnished, landlord is flexible",Ground Flat,3.0,,1.1,3,RM13
+2100,Long term,Ask agent,Ground Flat,3.0,,1.1,3,RM13
+1750,Long term,Furnished,Flat,1.0,1.0,0.5,3,E14
+1950,Long term,Furnished,Flat,1.0,1.0,0.4,3,E16
+2200,Long term,Furnished,Apartment,3.0,1.0,0.5,3,SE4
+2450,Long term,Furnished,Apartment,2.0,2.0,0.2,3,E14
+2050,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SE18
+2149,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3000,Long term,Furnished,Flat,2.0,2.0,0.3,3,E14
+4225,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.5,3,SE16
+1750,Long term,Unfurnished,Flat,2.0,1.0,1.1,3,DA14
+2000,Long term,Ask agent,Flat,2.0,2.0,0.6,3,SE23
+2500,Long term,Unfurnished,House,2.0,1.0,0.5,3,SE15
+1450,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,SE15
+2500,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E16
+2650,Long term,Furnished,Apartment,2.0,2.0,0.5,3,E16
+3683,Long term,Furnished,Apartment,2.0,2.0,0.3,3,E14
+2100,Long term,Ask agent,Apartment,2.0,1.0,0.3,3,E16
+2100,Long term,Unfurnished,Apartment,1.0,1.0,0.5,3,SE15
+1650,Long term,Ask agent,Studio,0.0,1.0,0.5,3,SE16
+2600,Long term,Unfurnished,House,4.0,2.0,0.8,3,Kent
+3198,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E1
+1650,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,BR3
+2578,Long term,Unfurnished,Flat,2.0,2.0,0.2,3,E14
+1700,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.5,3,Unknown
+2250,Long term,Furnished,Flat,2.0,2.0,0.6,3,E6
+1900,Long term,Furnished,Terraced,2.0,1.0,0.2,3,E16
+3500,Long term,Unfurnished,Duplex,2.0,2.0,0.5,3,SE1
+2000,Long term,Ask agent,Flat,1.0,1.0,0.3,3,E14
+3200,Long term,Unfurnished,Semi-Detached,3.0,3.0,0.8,3,SE7
+1500,Long term,Unfurnished,Apartment,1.0,,0.5,3,Unknown
+1999,Long term,Ask agent,Bungalow,4.0,1.0,0.9,3,DA7
+2383,Long term,Furnished,Apartment,,1.0,0.2,3,E14
+1725,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+1650,Long term,Ask agent,Semi-Detached,2.0,1.0,1.0,3,DA16
+1800,Long term,Furnished,Semi-Detached,2.0,1.0,0.9,3,DA7
+2600,Long term,Furnished,Apartment,2.0,2.0,0.2,3,SE16
+3200,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+5500,,Part furnished,House,6.0,2.0,0.4,3,E1
+1795,Long term,Furnished,Flat,2.0,1.0,1.1,3,SE18
+3050,Long term,Furnished,Maisonette,3.0,1.0,0.4,3,E2
+1895,Long term,Furnished,Flat,1.0,1.0,0.3,3,E14
+1600,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,E11
+2490,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+2100,Long term,Unfurnished,Semi-Detached,3.0,,0.8,3,RM9
+1750,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SE10
+1733,Long term,Furnished,Apartment,1.0,1.0,0.3,3,E16
+2600,Long term,Furnished,Flat,2.0,2.0,0.6,3,SE10
+6800,Long term,Furnished,Flat,2.0,3.0,0.5,3,Unknown
+2800,Long term,Part furnished,Duplex,3.0,2.0,0.6,3,E3
+2600,Long term,Furnished,Flat,2.0,2.0,0.7,3,SE16
+1850,Long term,Unfurnished,Terraced,3.0,1.0,1.1,3,SE2
+1850,Long term,Furnished,Flat,2.0,2.0,0.4,3,E14
+2297,Long term,Part furnished,Apartment,3.0,1.0,0.4,3,E14
+2450,Long term,Ask agent,,3.0,1.0,0.5,3,E15
+3500,Long term,Furnished,Flat,2.0,2.0,0.2,3,E1
+2250,,Furnished,Apartment,1.0,1.0,0.3,3,E14
+1800,Long term,Ask agent,Apartment,1.0,,0.6,3,SE1
+2999,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+2100,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+1800,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SE8
+2000,Long term,Part furnished,Flat,1.0,1.0,0.3,3,SE18
+2197,Long term,Furnished,Flat,2.0,2.0,0.5,3,E14
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,1.0,0.7,3,SE23
+1850,Long term,Ask agent,Flat,2.0,1.0,0.3,3,Unknown
+1800,Long term,Ask agent,Flat,2.0,,0.9,3,IG11
+1850,Long term,Furnished,Flat,1.0,,0.3,3,E14
+1700,Long term,Unfurnished,Flat,1.0,1.0,0.7,3,SE3
+2300,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.2,3,SE16
+3000,Long term,Furnished,,1.0,1.0,0.1,3,E14
+3467,,Furnished,Flat,4.0,1.0,0.7,3,Unknown
+1625,,Unfurnished,Flat,2.0,2.0,0.9,3,IG11
+1650,Long term,Furnished,Apartment,1.0,1.0,0.7,3,SE1
+1600,Long term,Furnished,Flat,1.0,1.0,0.3,3,SE13
+2995,Long term,Furnished,Apartment,3.0,2.0,0.3,3,Unknown
+3250,Long term,Furnished,Apartment,3.0,2.0,0.3,3,Unknown
+2000,Long term,Furnished,Apartment,1.0,1.0,0.6,3,Unknown
+1550,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,E15
+3700,Long term,Furnished,Flat,2.0,2.0,0.3,3,E1
+2249,Long term,Furnished,Flat,2.0,2.0,0.3,3,Unknown
+1998,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,E16
+3850,Long term,Furnished,Apartment,2.0,,0.3,3,E1
+2000,Long term,Furnished,Maisonette,3.0,1.0,0.3,3,SE14
+1900,Long term,Unfurnished,Flat,2.0,2.0,0.6,3,BR3
+2050,Long term,Furnished,Apartment,1.0,1.0,0.5,3,E16
+3200,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+1875,Long term,Furnished,Apartment,2.0,1.0,0.8,3,IG11
+2200,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E3
+1998,Long term,Furnished,Flat,2.0,1.0,1.0,3,Unknown
+3000,Long term,Part furnished,Ground Flat,3.0,1.0,0.6,3,E7
+2708,Long term,Furnished,Apartment,2.0,2.0,0.8,3,E14
+2250,Long term,Furnished,Apartment,2.0,1.0,0.4,3,E14
+2000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E15
+2325,Long term,Furnished,Apartment,2.0,2.0,0.4,3,E15
+3350,Long term,Part furnished,Semi-Detached,4.0,3.0,1.1,3,DA7
+2037,Long term,Furnished,Flat,1.0,1.0,0.5,3,E14
+2100,Long term,Furnished,Apartment,1.0,1.0,0.6,3,SE16
+2999,Long term,Furnished,Flat,2.0,2.0,0.5,3,E14
+1690,Long term,Part furnished,Apartment,1.0,1.0,0.3,3,E14
+2600,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+2999,,Furnished,Apartment,2.0,2.0,0.1,3,Unknown
+5997,Long term,Furnished,Apartment,3.0,2.0,0.2,3,E1
+2250,Long term,Unfurnished,End of Terrace,3.0,1.0,0.6,3,BR1
+2200,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E3
+4350,Long term,Furnished,Flat,2.0,2.0,0.3,3,E1
+1650,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+1500,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,SE6
+2250,Long term,Furnished,Flat,2.0,2.0,0.4,3,E1
+1750,Long term,Unfurnished,Flat,1.0,1.0,1.0,3,SE17
+1500,Long term,Furnished,Flat,1.0,1.0,0.6,3,SE14
+2000,Long term,Furnished,Apartment,1.0,1.0,0.2,3,SE16
+2850,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+2850,Long term,Furnished,Apartment,1.0,1.0,0.5,3,Unknown
+1950,Long term,Part furnished,Flat,2.0,2.0,0.6,3,BR2
+2250,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SE15
+1850,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SE15
+3200,Long term,Furnished,Flat,2.0,2.0,0.6,3,SE1
+1600,Long term,Ask agent,Apartment,1.0,,0.7,3,SE3
+2200,Long term,Furnished,Flat,1.0,1.0,0.2,3,E14
+1650,Long term,Furnished,Apartment,1.0,1.0,0.5,3,E16
+2500,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SE16
+1600,Long term,Ask agent,Apartment,1.0,,0.3,3,E3
+3250,Long term,Furnished,Flat,3.0,3.0,0.4,3,Unknown
+2300,Long term,Unfurnished,House,3.0,1.0,0.9,3,SE6
+1600,Long term,Ask agent,Semi-Detached,,,1.1,3,Unknown
+2250,Long term,Ask agent,End of Terrace,3.0,2.0,0.9,3,E6
+1700,Long term,Part furnished,Apartment,1.0,1.0,0.2,3,Unknown
+2500,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,E14
+1975,Long term,Furnished,Apartment,1.0,1.0,0.2,3,E14
+2197,Long term,Furnished,Apartment,1.0,1.0,0.4,3,E14
+3700,,Ask agent,Apartment,4.0,1.0,0.3,3,Unknown
+2750,Long term,Furnished,Apartment,1.0,1.0,0.5,3,E14
+3649,Long term,Furnished,Flat,2.0,2.0,0.2,3,Unknown
+2500,Long term,Unfurnished,Semi-Detached,3.0,1.0,0.6,3,Unknown
+1850,Long term,Ask agent,House,2.0,1.0,0.8,3,E6
+1575,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,SE6
+2100,Long term,Furnished,Flat,2.0,1.0,1.2,3,Unknown
+2600,Long term,Furnished,Terraced,2.0,1.0,0.4,3,SE16
+3200,Long term,Furnished,Apartment,2.0,2.0,1.2,3,SE18
+2600,,Furnished,Apartment,1.0,1.0,0.3,3,E1
+3497,Long term,Furnished,Detached,4.0,2.0,0.9,3,SE1
+75,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,,0.2,3,E2
+80,Long term,Ask agent,,,,0.3,3,Unknown
+80,Long term,Ask agent,,,,0.3,3,CR0
+1599,Long term,"Furnished or unfurnished, landlord is flexible",Flat,,1.0,0.5,3,NW6
+2581,,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.5,3,HA9
+190,Long term,Ask agent,,,,0.3,3,E1
+191,Long term,Unfurnished,,,,0.4,3,Unknown
+195,Long term,Unfurnished,Studio,0.0,,1.0,3,Unknown
+6829,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+217,Long term,Ask agent,,,,0.5,3,EC1R
+217,Long term,Ask agent,,,,0.3,3,EC1R
+250,Long term,Ask agent,Flat,,,0.4,3,Unknown
+4736,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+395,Long term,Ask agent,Detached,,,0.6,3,HA5
+500,Long term,Unfurnished,Mobile Home,1.0,1.0,0.3,3,SM4
+567,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,SE20
+4290,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W1W
+600,,Furnished,Semi-Detached,5.0,1.0,0.9,3,NW4
+600,,Ask agent,House,1.0,,0.3,3,Unknown
+600,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+650,Long term,Furnished,House of Multiple Occupation,,1.0,1.9,3,UB4
+650,Long term,Ask agent,,1.0,1.0,0.9,3,Unknown
+2780,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.2,3,SE11
+675,,Ask agent,House,1.0,,0.3,3,Unknown
+675,Long term,Furnished,House of Multiple Occupation,,1.0,1.9,3,UB4
+693,,Furnished,Terraced,5.0,5.0,0.8,3,Unknown
+699,Long term,Furnished,Studio,0.0,1.0,0.9,3,TW5
+700,Long term,Furnished,House of Multiple Occupation,1.0,,0.4,3,E11
+700,Long term,Part furnished,Studio,0.0,,0.4,3,N16
+700,Short term,Unfurnished,Flat,1.0,1.0,0.7,3,NW9
+700,Long term,Furnished,Terraced,,,0.8,3,BR1
+2250,Long term,Unfurnished,Flat,2.0,2.0,0.7,3,SW15
+700,Long term,Unfurnished,Flat,,1.0,0.7,3,Unknown
+725,Long term,"Furnished or unfurnished, landlord is flexible",House of Multiple Occupation,1.0,,1.1,3,E4
+3790,Long term,Furnished,Apartment,2.0,2.0,0.5,3,N1
+730,Long term,Ask agent,Flat,,1.0,0.6,3,Unknown
+745,Long term,Ask agent,,,,0.6,3,SE16
+745,Long term,Furnished,,,,0.6,3,SE16
+750,Long term,Ask agent,Studio,0.0,,0.6,3,CR4
+1221,Long term,Furnished,Studio,0.0,1.0,0.4,3,W5
+750,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,1.0,3,SM5
+750,Long term,Furnished,,,,0.3,3,SE14
+750,Long term,Furnished,,1.0,,0.6,3,SE16
+750,Long term,Furnished,,1.0,1.0,0.3,3,CR0
+750,Long term,Furnished,House of Multiple Occupation,1.0,,0.7,3,TW10
+750,Long term,Part furnished,Apartment,,,0.5,3,SE23
+750,,Furnished,Flat,4.0,,1.1,3,NW4
+3300,Long term,Furnished,Apartment,3.0,2.0,0.3,3,N15
+750,,Furnished,Semi-Detached,7.0,4.0,1.0,3,NW4
+750,Short term,Part furnished,Semi-Detached,1.0,1.0,0.7,3,SE13
+1950,Long term,Unfurnished,Terraced,2.0,1.0,0.5,3,SW16
+775,Long term,Furnished,House,,1.0,0.6,3,SE13
+2200,Long term,Part furnished,Apartment,2.0,2.0,0.9,3,HA3
+800,Long term,Furnished,Terraced,,,0.4,3,SE6
+1300,Long term,Furnished,Apartment,,1.0,0.4,3,TW3
+800,Long term,Furnished,,,,0.3,3,SE14
+800,Long term,Ask agent,,1.0,2.0,0.3,3,N4
+800,Long term,Ask agent,Studio,0.0,,0.6,3,HA1
+800,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,1.4,3,HA7
+800,Short term,Unfurnished,Flat,2.0,1.0,0.7,3,HA2
+800,Long term,Furnished,,,,0.3,3,E14
+7500,Long term,"Furnished or unfurnished, landlord is flexible",Detached,5.0,4.0,1.9,3,SW15
+800,Long term,Furnished,Semi-Detached,1.0,1.0,1.6,3,Unknown
+800,,Ask agent,House,1.0,,0.7,3,Unknown
+800,Long term,Furnished,Studio,0.0,,0.6,3,N13
+800,Long term,Furnished,House of Multiple Occupation,1.0,,0.6,3,N13
+800,Long term,Unfurnished,Studio,0.0,2.0,0.4,3,Unknown
+800,Short term,Unfurnished,Terraced,2.0,,0.7,3,NW9
+801,,Ask agent,House,1.0,,0.4,3,Unknown
+801,,Ask agent,House,1.0,,0.4,3,Unknown
+808,,Ask agent,House,1.0,,0.4,3,Unknown
+820,,Ask agent,House,1.0,,0.8,3,Unknown
+3003,Long term,Furnished,Flat,2.0,2.0,0.2,3,E14
+825,Long term,Furnished,House of Multiple Occupation,1.0,1.0,0.2,3,W1T
+825,Long term,Furnished,House of Multiple Occupation,1.0,1.0,0.6,3,SE16
+825,Long term,Part furnished,Flat,1.0,3.0,0.9,3,Unknown
+825,Long term,Furnished,Terraced,,,0.4,3,SE6
+830,,Ask agent,House,1.0,,0.3,3,Unknown
+830,,Ask agent,House,1.0,,0.4,3,Unknown
+845,Long term,Furnished,,1.0,1.0,0.5,3,SE16
+1500,Long term,Furnished,Apartment,1.0,1.0,1.5,3,UB3
+850,Long term,Unfurnished,Flat,,1.0,0.6,3,Unknown
+850,Long term,Unfurnished,Terraced,1.0,3.0,0.7,3,CR0
+850,Long term,Ask agent,Studio,0.0,1.0,1.2,3,UB5
+850,,Furnished,Apartment,1.0,1.0,0.6,3,N11
+850,Long term,Furnished,,,,0.3,3,SE14
+850,Long term,Furnished,House of Multiple Occupation,1.0,2.0,0.5,3,NW10
+2500,Long term,Furnished,Apartment,2.0,2.0,0.4,3,N17
+850,Long term,Furnished,End of Terrace,4.0,,0.3,3,E1W
+850,,Furnished,Semi-Detached,7.0,4.0,1.0,3,NW4
+850,Long term,Furnished,,5.0,,0.4,3,E14
+850,,Ask agent,House,1.0,,0.5,3,Unknown
+850,Long term,Furnished,Flat,,,0.3,3,Unknown
+850,Long term,Furnished,,1.0,1.0,0.5,3,SE16
+850,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.8,3,NW4
+865,,Furnished,House of Multiple Occupation,1.0,1.0,0.2,3,W1T
+3100,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SW8
+867,Long term,Furnished,Studio,0.0,1.0,0.3,3,SE6
+870,Long term,Furnished,Apartment,,1.0,0.4,3,E1
+875,Long term,Furnished,,,,0.6,3,SE8
+875,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,0.4,3,N8
+875,Long term,Unfurnished,Studio,0.0,1.0,2.0,3,WD6
+875,Long term,Furnished,Studio,0.0,1.0,0.5,3,E11
+875,Long term,Furnished,Studio,0.0,,0.5,3,Unknown
+876,,Ask agent,House,1.0,,0.4,3,Unknown
+3465,,Furnished,Apartment,3.0,2.0,0.4,3,Unknown
+895,Long term,Furnished,Studio,0.0,1.0,0.8,3,Unknown
+895,Long term,Furnished,House of Multiple Occupation,1.0,1.0,0.4,3,TW3
+895,Long term,Furnished,,,,0.6,3,SE16
+895,Long term,Furnished,Terraced,1.0,1.0,0.4,3,N4
+900,Long term,"Furnished or unfurnished, landlord is flexible",House of Multiple Occupation,1.0,,0.7,3,E10
+900,,Unfurnished,Semi-Detached,1.0,1.0,0.7,3,SE13
+900,Long term,Unfurnished,Semi-Detached,1.0,1.0,0.7,3,SE13
+900,Long term,Unfurnished,Studio,0.0,1.0,0.4,3,BR3
+900,Long term,Unfurnished,Studio,0.0,1.0,0.9,3,Unknown
+10375,Long term,Furnished,Apartment,4.0,1.0,0.3,3,NW1
+900,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+900,Long term,Furnished,,,,0.7,3,SE15
+900,Long term,Part furnished,Flat,,1.0,0.5,3,Unknown
+900,Long term,Part furnished,House of Multiple Occupation,1.0,,0.4,3,N4
+900,Long term,Furnished,Semi-Detached,,1.0,0.4,3,TW3
+900,Long term,Furnished,Studio,0.0,1.0,0.9,3,Unknown
+900,Long term,Furnished,,,5.0,0.3,3,SW6
+900,,Unfurnished,Semi-Detached,6.0,6.0,0.7,3,SE13
+900,Long term,Furnished,Terraced,,2.0,0.4,3,W6
+900,,Part furnished,Semi-Detached,1.0,1.0,0.7,3,SE13
+900,Long term,Furnished,,1.0,1.0,0.7,2,Unknown
+900,Long term,Furnished,,5.0,3.0,0.6,3,SE16
+900,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,,0.4,3,Unknown
+6478,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SW7
+1105,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+1170,,Furnished,Studio,0.0,,0.4,3,SW5
+1235,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+1250,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1300,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1300,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1300,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+1300,,Ask agent,Studio,0.0,1.0,0.4,3,SW5
+1300,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1343,,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1343,Long term,Ask agent,Studio,0.0,1.0,0.4,3,Unknown
+1343,Long term,Furnished,Flat,,1.0,0.3,3,Unknown
+1387,Long term,Ask agent,Detached,1.0,1.0,0.4,3,Unknown
+1408,Long term,Furnished,Flat,,1.0,0.5,3,Unknown
+1408,Long term,Furnished,Apartment,,1.0,0.3,3,Unknown
+1408,Long term,Furnished,Flat,,1.0,0.5,3,W8
+1408,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,,1.0,0.4,3,SW7
+1409,Long term,Part furnished,Studio,0.0,1.0,0.5,3,W8
+1430,Long term,Ask agent,Detached,1.0,1.0,0.4,3,Unknown
+1430,Long term,Ask agent,Flat,,1.0,0.3,3,Unknown
+1430,Long term,Furnished,Studio,0.0,,0.3,3,W14
+1430,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1450,Long term,Furnished,Apartment,,1.0,0.3,3,W8
+1451,Long term,Furnished,Apartment,,1.0,0.3,3,W8
+1452,Long term,Furnished,Studio,0.0,1.0,0.3,3,W8
+1452,Long term,Ask agent,Apartment,,,0.3,3,W8
+1473,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1473,,Furnished,Studio,0.0,,0.4,3,W8
+1473,,Furnished,Studio,0.0,,0.4,3,SW7
+1473,Long term,Ask agent,Flat,,1.0,0.4,3,Unknown
+1473,Long term,Ask agent,Flat,,1.0,0.3,3,Unknown
+1500,Long term,Furnished,Apartment,,1.0,0.4,3,SW7
+3250,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+1516,,Ask agent,House,1.0,,0.4,3,Unknown
+1517,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1517,Long term,Furnished,Studio,0.0,1.0,0.3,3,W8
+1517,Long term,Ask agent,Studio,0.0,1.0,0.3,3,Unknown
+1517,Long term,Furnished,Studio,0.0,1.0,0.4,3,W14
+1517,Long term,Ask agent,Apartment,,,0.4,3,SW7
+1517,Long term,Part furnished,Studio,0.0,1.0,0.4,3,SW7
+1517,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1517,,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1525,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+1543,Long term,Furnished,Apartment,,1.0,0.3,3,SW10
+1547,Long term,Furnished,Studio,0.0,1.0,0.4,3,Unknown
+1551,Long term,Furnished,Apartment,,,0.4,3,Unknown
+1560,Long term,Ask agent,Apartment,,,0.4,3,SW7
+1560,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+1560,,Ask agent,House,1.0,,0.3,3,Unknown
+1560,Long term,Furnished,Apartment,,1.0,0.3,3,SW10
+1560,,Ask agent,House,1.0,,0.4,3,Unknown
+4250,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+1582,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+1582,Long term,Furnished,Studio,0.0,1.0,0.5,3,W8
+1582,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1582,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+1582,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1595,,Ask agent,Block of Apartments,1.0,1.0,0.3,3,Unknown
+1599,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+1600,,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1600,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1603,,Furnished,Studio,0.0,1.0,0.4,3,W8
+1625,,Ask agent,House,1.0,,0.4,3,Unknown
+1625,Long term,Furnished,Apartment,,1.0,0.4,3,SW5
+1625,Long term,Furnished,Apartment,,1.0,0.4,3,SW5
+1625,Long term,Ask agent,Flat,,1.0,0.3,3,Unknown
+1625,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1625,,Furnished,Studio,0.0,1.0,0.4,3,SW7
+1625,Long term,Furnished,Apartment,,1.0,0.4,3,W8
+1625,Long term,Furnished,Flat,,1.0,0.4,3,SW5
+1625,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+1625,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1625,Long term,Furnished,Studio,0.0,1.0,0.5,3,W8
+1625,Long term,Ask agent,Flat,,1.0,0.4,3,W8
+1647,Long term,Part furnished,Studio,0.0,1.0,0.5,3,W8
+1647,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1660,Long term,Part furnished,Studio,0.0,1.0,0.3,3,W8
+1668,,Ask agent,House,1.0,,0.4,3,Unknown
+1673,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1690,Long term,Furnished,Studio,0.0,1.0,0.4,3,W14
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1699,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1712,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1712,Long term,Ask agent,Apartment,,1.0,0.3,3,Unknown
+1712,,Ask agent,House,1.0,,0.3,3,Unknown
+1712,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+1712,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+10833,Long term,"Furnished or unfurnished, landlord is flexible",Terraced,4.0,3.0,0.5,3,SW7
+1712,,Ask agent,House,1.0,,0.4,3,Unknown
+1712,,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+1712,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+1712,,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1712,Long term,Furnished,Studio,0.0,1.0,0.4,3,Unknown
+1712,Long term,Furnished,Apartment,,1.0,0.3,3,Unknown
+1712,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1729,Long term,Furnished,Apartment,1.0,,0.3,3,Unknown
+1730,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+1733,,Ask agent,House,1.0,,0.4,3,Unknown
+1733,Long term,Furnished,,1.0,1.0,0.3,3,SW5
+1733,Long term,Furnished,Apartment,,1.0,0.4,3,W8
+1746,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1746,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1750,Long term,Furnished,Studio,0.0,,0.4,3,W14
+1750,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,Unknown
+1750,,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1777,Long term,Furnished,Studio,0.0,1.0,0.6,3,Unknown
+1798,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1798,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1798,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+8017,Long term,Unfurnished,Apartment,3.0,2.0,0.4,3,W8
+1798,Long term,Furnished,Apartment,,1.0,0.4,3,SW5
+1798,Long term,Ask agent,Apartment,,1.0,0.4,3,SW5
+1799,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1800,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+1820,Long term,Furnished,Apartment,,1.0,0.4,3,SW7
+1820,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1820,,Ask agent,House,1.0,,0.3,3,Unknown
+1820,,Furnished,Flat,1.0,1.0,0.4,3,SW7
+1820,,Furnished,Flat,1.0,1.0,0.4,3,W8
+1820,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1820,,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1820,Long term,Furnished,Apartment,,1.0,0.3,3,Unknown
+1820,Long term,Ask agent,Apartment,,1.0,0.3,3,Unknown
+1842,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1842,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+1842,Long term,Part furnished,Studio,0.0,1.0,0.4,3,SW7
+1850,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1863,,Furnished,Flat,,1.0,0.4,3,SW5
+1863,,Ask agent,House,1.0,,0.3,3,Unknown
+5521,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+1863,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1863,Long term,Ask agent,Apartment,,1.0,0.3,3,Unknown
+1863,,Furnished,Flat,1.0,1.0,0.4,3,SW7
+1885,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+1900,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+1950,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+1950,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Flat,,1.0,0.4,3,SW7
+1950,,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+1950,Long term,Part furnished,Flat,1.0,1.0,0.4,3,Unknown
+1950,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+1950,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+1950,Long term,Ask agent,Studio,0.0,1.0,0.3,3,Unknown
+1950,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1950,Long term,Part furnished,Flat,1.0,1.0,0.4,3,SW5
+1950,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW7
+1950,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+1950,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+4030,,Furnished,Apartment,2.0,1.0,0.4,3,W8
+1950,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1950,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+1950,,Furnished,Flat,,1.0,0.3,3,SW5
+1993,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+1993,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W14
+1993,Long term,Part furnished,Apartment,1.0,1.0,0.3,3,SW5
+1993,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+1993,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+1993,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,SW5
+1994,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+1994,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+1995,Long term,Ask agent,Flat,1.0,1.0,0.3,3,SW5
+1998,Long term,Furnished,Flat,,1.0,0.3,3,SW5
+1998,Long term,Ask agent,Flat,1.0,1.0,0.4,3,SW5
+1998,Long term,Furnished,Apartment,1.0,,0.3,3,SW5
+1998,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,Unknown
+1998,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W8
+2000,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2000,Long term,Furnished,Flat,,1.0,0.3,3,SW5
+2000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W14
+2000,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2000,,Furnished,Studio,0.0,1.0,0.4,3,W8
+9317,Long term,Furnished,Flat,2.0,2.0,0.5,3,SW3
+2000,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2002,,Furnished,Apartment,1.0,1.0,0.3,3,SW5
+2002,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+2050,Long term,Furnished,Flat,,1.0,0.2,3,W8
+2050,Long term,Furnished,Studio,0.0,1.0,0.3,3,W8
+2058,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+2058,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+2059,Long term,Furnished,Flat,1.0,1.0,0.5,3,W8
+2059,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2059,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+2059,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2059,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2059,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2059,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2059,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+2080,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2080,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W8
+2080,Short term,Furnished,Studio,0.0,,0.3,3,SW5
+2081,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2097,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2100,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2100,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2100,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+9945,Long term,Furnished,Flat,3.0,3.0,0.4,3,W8
+2102,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+2123,,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2123,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2123,,Ask agent,House,1.0,,0.3,3,Unknown
+2145,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2145,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW5
+2145,Long term,Furnished,Flat,,1.0,0.3,3,SW7
+2145,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+2145,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,,0.4,3,Unknown
+2145,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+2145,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+2145,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2145,Long term,Ask agent,Flat,1.0,1.0,0.3,3,Unknown
+2145,Long term,Part furnished,Apartment,1.0,1.0,0.3,3,W8
+2150,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2167,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2167,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2167,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+2167,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+2197,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2197,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+2197,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+3965,Long term,Part furnished,Flat,2.0,2.0,0.4,3,SW5
+2200,Long term,Furnished,Studio,0.0,,0.4,3,W14
+2200,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+2200,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2210,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+2210,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+2210,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+2249,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2249,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2250,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW5
+2250,Short term,Furnished,Flat,1.0,1.0,0.4,3,W14
+2250,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,W14
+2250,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+2253,Long term,Furnished,Flat,3.0,,0.4,3,W14
+2253,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+2275,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+2275,Long term,Ask agent,Apartment,,1.0,0.3,3,Unknown
+2275,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2275,,Ask agent,House,1.0,,0.4,3,Unknown
+2275,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2275,Long term,Part furnished,Flat,2.0,1.0,0.4,3,Unknown
+2275,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+2275,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+2275,,Ask agent,House,1.0,,0.3,3,Unknown
+2275,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,SW5
+2275,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,Unknown
+2275,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW5
+2275,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2275,Long term,Furnished,Studio,0.0,1.0,0.4,3,W8
+2297,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW7
+2297,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW7
+2297,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2297,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+2319,Long term,Part furnished,Flat,2.0,1.0,0.4,3,W14
+2340,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+2340,Short term,Ask agent,Studio,0.0,1.0,0.5,3,W8
+2349,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2362,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W8
+2383,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+2383,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,SW7
+2383,Long term,Unfurnished,Apartment,2.0,,0.4,3,Unknown
+2383,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+2383,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+2383,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+2383,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2383,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2383,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+2383,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+2384,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2384,Short term,Ask agent,Studio,0.0,1.0,0.4,3,SW7
+2384,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+2390,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+2400,Long term,Furnished,Apartment,2.0,1.0,0.3,3,W8
+2470,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2470,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2470,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+2470,Short term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2492,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2492,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+2492,Long term,Furnished,Flat,1.0,,0.3,3,SW7
+2492,Long term,Part furnished,Flat,1.0,1.0,0.4,3,SW7
+2492,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2492,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2492,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2492,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+3500,Long term,Furnished,Apartment,3.0,2.0,0.3,3,SW5
+2496,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,SW5
+2496,Long term,Furnished,Flat,1.0,2.0,0.3,3,Unknown
+2499,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+2500,Long term,Part furnished,Flat,1.0,1.0,0.3,3,SW5
+2500,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW10
+2500,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW10
+2500,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW5
+2500,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+2500,Long term,Ask agent,Flat,2.0,1.0,0.4,3,W14
+2500,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+2500,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+2500,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+2500,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+2500,Long term,Furnished,Apartment,2.0,,0.4,3,Unknown
+2578,Long term,Ask agent,Apartment,,1.0,0.4,3,W8
+2578,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+2578,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2578,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW5
+2578,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3720,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW7
+2578,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2578,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW7
+2579,Long term,Part furnished,Flat,1.0,1.0,0.4,3,SW5
+2600,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2600,Long term,Unfurnished,Apartment,2.0,1.0,0.4,3,W14
+2600,Short term,Ask agent,Studio,0.0,1.0,0.3,3,W8
+2600,Long term,"Furnished or unfurnished, landlord is flexible",Studio,0.0,1.0,0.4,3,W8
+2600,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW10
+2600,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2600,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2600,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2600,Long term,Furnished,Apartment,1.0,1.0,0.3,3,Unknown
+2600,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+2600,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2600,Long term,Furnished,Flat,1.0,1.0,0.5,3,SW7
+2600,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+2600,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+2600,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,W14
+2600,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2600,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+2600,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2600,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+2600,Short term,Ask agent,Studio,0.0,1.0,0.3,3,W8
+5590,Long term,Part furnished,Duplex,3.0,3.0,0.5,3,SW7
+2600,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,Unknown
+2600,Short term,Ask agent,Studio,0.0,1.0,0.3,3,W8
+2600,Short term,Ask agent,Studio,0.0,1.0,0.4,3,W8
+2600,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2600,Short term,Ask agent,Studio,0.0,1.0,0.4,3,SW5
+2600,Long term,Furnished,Flat,1.0,,0.4,3,SW7
+2600,Long term,Unfurnished,Apartment,2.0,1.0,0.4,3,W8
+2650,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW10
+2650,Long term,Part furnished,Flat,2.0,1.0,0.3,3,SW7
+2665,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2670,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+2700,,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2700,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+2700,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2700,Long term,Ask agent,Flat,2.0,2.0,0.4,3,Unknown
+2700,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2700,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+2700,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W14
+2700,Long term,Ask agent,Flat,2.0,2.0,0.4,3,Unknown
+2700,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+2700,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2708,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW7
+2708,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.3,3,SW5
+10400,Long term,Furnished,Flat,1.0,1.0,0.5,3,SW7
+2708,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+2708,Long term,Unfurnished,Maisonette,1.0,1.0,0.5,3,W8
+2708,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+2708,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2709,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+2709,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+2709,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2730,Short term,Furnished,Apartment,1.0,1.0,0.3,3,W2
+2730,Long term,Furnished,Flat,2.0,1.0,0.3,3,W8
+2747,Long term,Ask agent,Apartment,2.0,1.0,0.3,3,SW5
+2747,Long term,Unfurnished,Terraced,1.0,1.0,0.3,3,W8
+2747,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,W14
+2747,Long term,Ask agent,Flat,1.0,1.0,0.3,3,Unknown
+2750,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+2750,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2750,Long term,Unfurnished,Apartment,1.0,1.0,0.4,3,W14
+2750,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+2750,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,W14
+2752,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,,0.4,3,Unknown
+2752,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,W8
+2795,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+2795,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+2800,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2817,Long term,Ask agent,Flat,2.0,1.0,0.3,3,Unknown
+2817,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,SW10
+2817,Long term,Furnished,Studio,0.0,1.0,0.5,3,SW7
+2817,,Unfurnished,Flat,1.0,1.0,0.4,3,SW5
+2817,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,W14
+2817,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW10
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,Unknown
+2817,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2817,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,SW10
+2817,Long term,Furnished,House,2.0,1.0,0.3,3,SW5
+2817,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+2817,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.3,3,Unknown
+2817,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W8
+2817,Long term,Part furnished,,2.0,1.0,0.3,3,SW7
+2817,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+2817,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+2817,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+2817,Long term,Ask agent,Apartment,,1.0,0.3,3,W8
+2817,Long term,Unfurnished,Maisonette,2.0,1.0,0.4,3,W14
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+2817,Short term,Ask agent,Studio,0.0,1.0,0.3,3,W8
+2817,Long term,Unfurnished,Apartment,2.0,1.0,0.5,3,W8
+2817,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW7
+2817,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+2817,Long term,Part furnished,Flat,1.0,1.0,0.4,3,W8
+2817,Long term,Furnished,Flat,,1.0,0.3,3,W8
+2817,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+2817,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+2850,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2860,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW5
+2860,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW5
+2875,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2882,Long term,Furnished,Flat,1.0,1.0,0.5,3,SW7
+2882,Long term,Furnished,Apartment,1.0,1.0,0.6,3,Unknown
+2900,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+2900,Long term,Ask agent,,2.0,2.0,0.4,3,Unknown
+2900,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+2900,,Furnished,Apartment,2.0,1.0,0.4,3,W8
+2920,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+2920,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+2925,Long term,Unfurnished,Apartment,2.0,1.0,0.4,3,W14
+2925,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,SW7
+2925,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,Unknown
+2925,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+2925,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,SW7
+2925,Long term,Ask agent,Apartment,1.0,2.0,0.4,3,W8
+2925,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+2925,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW10
+2925,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,Unknown
+2925,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW5
+2925,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+2925,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,SW3
+2925,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+2925,Long term,Furnished,Ground Flat,1.0,1.0,0.4,3,W14
+2925,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SW5
+2925,Long term,Furnished,Flat,1.0,1.0,0.5,3,W8
+2925,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SW5
+2925,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,SW5
+2925,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,W8
+2947,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W8
+2947,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,Unknown
+2947,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.3,3,W8
+2950,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW7
+2968,Long term,Furnished,Flat,1.0,1.0,0.5,3,W8
+2969,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+2970,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+2990,Long term,Furnished,Flat,2.0,,0.3,3,SW5
+2990,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+2990,Long term,Furnished,Apartment,2.0,,0.4,3,Unknown
+2990,Long term,Furnished,Flat,2.0,,0.5,3,W8
+2990,,Furnished,Flat,1.0,,0.3,3,SW5
+2990,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+2990,Long term,Furnished,Terraced,1.0,1.0,0.3,3,SW10
+2999,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+2999,Long term,Part furnished,Flat,2.0,1.0,0.3,3,Unknown
+2999,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+2999,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SW7
+2999,Long term,Part furnished,Flat,2.0,1.0,0.3,3,Unknown
+3000,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3000,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3000,Long term,Furnished,Apartment,3.0,1.0,0.4,3,W14
+3000,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.4,3,SW5
+3000,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+3000,,Furnished,Flat,1.0,,0.4,3,SW5
+3000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+3000,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+3012,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+3012,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3012,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3012,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+3012,Long term,Furnished,Apartment,1.0,1.0,0.4,3,Unknown
+3012,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+3012,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3012,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3012,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW5
+3012,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3012,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+3012,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3029,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3033,Long term,Furnished,Penthouse,,1.0,0.5,3,SW3
+3033,Long term,Furnished,Flat,1.0,1.0,0.3,3,W14
+3033,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW7
+3033,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3033,Long term,Unfurnished,Apartment,2.0,1.0,0.4,3,W14
+3033,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.3,3,SW7
+3033,Long term,Unfurnished,,1.0,1.0,0.4,3,W8
+3033,Long term,Part furnished,Apartment,1.0,1.0,0.4,3,W8
+3034,Short term,Ask agent,Flat,1.0,2.0,0.4,3,SW7
+3250,Long term,Furnished,Apartment,2.0,1.0,0.5,3,W8
+3034,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+3034,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3034,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3034,Short term,Ask agent,Studio,0.0,1.0,0.3,3,SW7
+3034,Long term,Furnished,Flat,2.0,2.0,0.5,3,SW7
+3034,Long term,Part furnished,Flat,2.0,1.0,0.5,3,SW7
+3077,Long term,Part furnished,Flat,2.0,1.0,0.4,3,SW7
+3090,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+3090,,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+3090,Long term,Furnished,Apartment,,1.0,0.3,3,SW5
+3098,Long term,Ask agent,Apartment,2.0,1.0,0.5,3,W8
+3098,,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+3100,,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3100,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3100,Long term,Furnished,Flat,1.0,1.0,0.6,3,SW7
+3100,Long term,Part furnished,Flat,2.0,1.0,0.4,3,W8
+3100,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3120,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3120,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3142,Long term,Furnished,Flat,2.0,,0.4,3,W8
+3142,Long term,Furnished,Flat,2.0,2.0,0.3,3,Unknown
+3142,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,W8
+3142,Long term,Furnished,Apartment,2.0,1.0,0.4,3,Unknown
+3142,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3142,,Furnished,Flat,1.0,1.0,0.4,3,SW5
+3150,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.5,3,SW7
+3181,Long term,Furnished,Town House,2.0,1.0,0.3,3,SW5
+3185,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3185,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3185,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W8
+3198,Long term,Furnished,Flat,,1.0,0.5,3,W8
+3200,,Furnished,Flat,1.0,1.0,0.3,3,SW5
+3200,Long term,Furnished,Flat,2.0,1.0,0.2,3,W8
+3200,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3207,Long term,Ask agent,Apartment,1.0,1.0,0.4,3,W14
+3207,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3228,Long term,Furnished,Studio,0.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3250,Long term,Part furnished,Flat,2.0,1.0,0.4,3,SW7
+3250,Short term,Ask agent,Studio,0.0,1.0,0.3,3,SW5
+3250,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,W8
+3250,Long term,Part furnished,Flat,2.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+3250,Long term,Furnished,Apartment,1.0,1.0,0.3,3,W14
+3250,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,SW7
+3250,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+3250,Long term,Furnished,Flat,1.0,1.0,0.3,3,W8
+3250,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,W11
+3250,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+3250,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW10
+3250,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3250,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,Unknown
+3250,Short term,Ask agent,Flat,1.0,1.0,0.3,3,W8
+3250,Long term,Furnished,Flat,1.0,1.0,0.5,3,Unknown
+3250,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3250,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3250,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3250,Long term,Furnished,Maisonette,2.0,2.0,0.4,3,W8
+3250,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3250,Short term,Furnished,Flat,,1.0,0.4,3,W14
+3250,Long term,Furnished,Terraced,1.0,2.0,0.5,3,SW7
+3250,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+3250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+3250,Long term,Unfurnished,Apartment,2.0,2.0,0.3,3,W8
+3445,Long term,Furnished,Apartment,1.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+3250,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3250,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.3,3,SW5
+3250,Short term,Furnished,Flat,1.0,1.0,0.3,3,W8
+3250,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,W8
+3250,Long term,Unfurnished,Flat,1.0,1.0,0.4,3,SW7
+3250,Long term,Furnished,Flat,2.0,2.0,0.3,3,Unknown
+3272,Long term,Furnished,Apartment,2.0,1.0,0.4,3,SW5
+3290,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW5
+3293,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+3300,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+3300,Long term,Ask agent,House,2.0,2.0,0.4,3,Unknown
+3300,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+3315,Long term,Part furnished,Flat,1.0,1.0,0.6,3,W14
+3358,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W14
+3358,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,Unknown
+3358,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+3358,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+3358,Long term,Ask agent,Flat,2.0,1.0,0.4,3,Unknown
+3358,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+3358,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3358,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W14
+3402,,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3445,Short term,Ask agent,Flat,1.0,1.0,0.4,3,W14
+3445,Long term,Furnished,Flat,1.0,2.0,0.3,3,SW7
+3445,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3445,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3445,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,W14
+3445,Long term,Furnished,Flat,1.0,2.0,0.4,3,W14
+3445,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3445,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3445,Long term,Furnished,Apartment,1.0,2.0,0.4,3,W8
+3445,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+3449,Long term,Furnished,Studio,0.0,1.0,0.5,3,W8
+3450,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW7
+3450,Long term,Furnished,Flat,3.0,2.0,0.4,3,Unknown
+3467,Short term,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3467,Short term,Ask agent,Flat,1.0,1.0,0.3,3,SW5
+3467,Short term,Furnished,Flat,1.0,2.0,0.4,3,W14
+3467,Long term,Unfurnished,Flat,2.0,1.0,0.5,3,SW7
+3467,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,SW7
+3467,Short term,Ask agent,Flat,1.0,2.0,0.4,3,W14
+3467,Short term,Ask agent,Apartment,1.0,1.0,0.4,3,W14
+3467,Long term,Furnished,Mews,2.0,2.0,0.5,3,W8
+3467,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW7
+3467,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,SW7
+3467,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+3490,,Furnished,Apartment,1.0,1.0,0.4,3,SW5
+3497,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3497,Long term,Ask agent,Flat,1.0,1.0,0.4,3,Unknown
+3497,Long term,Unfurnished,Flat,3.0,2.0,0.3,3,Unknown
+3497,Long term,Furnished,Apartment,3.0,2.0,0.3,3,SW5
+3497,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W11
+3497,Long term,Unfurnished,Terraced,2.0,2.0,0.3,3,SW5
+3497,Long term,Ask agent,Flat,2.0,1.0,0.3,3,Unknown
+3500,,Furnished,Flat,1.0,,0.3,3,SW5
+3500,Long term,Unfurnished,Flat,1.0,1.0,0.5,3,W8
+3500,Short term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+3500,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+3500,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+3500,Long term,Ask agent,Flat,1.0,1.0,0.4,3,W14
+3500,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3500,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3500,Long term,Unfurnished,Flat,1.0,1.0,0.3,3,SW7
+6175,Long term,Part furnished,Flat,3.0,2.0,0.4,3,SW5
+3532,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+3553,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3574,Long term,Furnished,Apartment,2.0,1.0,0.4,3,Unknown
+3575,Long term,Furnished,Flat,2.0,2.0,0.3,3,W8
+3575,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,W8
+3575,Long term,Part furnished,Flat,2.0,2.0,0.3,3,SW5
+3575,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+3575,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,W8
+3575,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,Unknown
+3575,Long term,Furnished,Apartment,2.0,2.0,0.3,3,W8
+3575,Short term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+3597,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+3600,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+3600,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,SW5
+3600,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW5
+3600,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+3630,,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3650,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+3662,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3662,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3679,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3683,Short term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3683,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,SW5
+3683,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW7
+9945,Long term,Furnished,Apartment,3.0,3.0,0.4,3,W8
+3683,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3683,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3683,Long term,Furnished,Flat,2.0,2.0,0.5,3,W8
+3683,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3683,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,SW7
+3683,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.5,3,W8
+3683,Long term,Furnished,Flat,,1.0,0.4,3,W8
+3683,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3683,Long term,Part furnished,Apartment,2.0,2.0,0.3,3,SW5
+3683,Long term,Furnished,Apartment,2.0,1.0,0.3,3,SW7
+3683,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+3683,Long term,"Furnished or unfurnished, landlord is flexible",Flat,3.0,2.0,0.4,3,W8
+3683,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+3683,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,Unknown
+3683,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3683,Long term,Ask agent,Flat,2.0,1.0,0.4,3,SW7
+3683,Short term,Furnished,Flat,1.0,1.0,0.3,3,SW5
+3683,,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3683,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3683,Long term,Unfurnished,Flat,1.0,2.0,0.4,3,W8
+3683,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W8
+3683,Long term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+3684,Long term,Furnished,Flat,1.0,1.0,0.3,3,W14
+7800,Long term,Furnished,Penthouse,2.0,2.0,0.5,3,SW3
+3684,Long term,Unfurnished,Maisonette,2.0,1.0,0.4,3,SW7
+3684,Long term,Furnished,Flat,3.0,2.0,0.3,3,SW5
+3684,Long term,Furnished,Flat,2.0,2.0,0.4,3,W14
+3684,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+3684,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W14
+3693,,Furnished,Flat,1.0,1.0,0.3,3,W11
+3696,Long term,Furnished,Flat,1.0,1.0,0.5,3,W8
+3696,Long term,Furnished,Flat,1.0,1.0,0.5,3,W8
+3696,Long term,Furnished,Flat,2.0,1.0,0.5,3,W8
+3696,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+3696,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW5
+3700,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+3700,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+3720,,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3727,Long term,Part furnished,Flat,2.0,2.0,0.3,3,Unknown
+3727,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW7
+3750,Long term,Furnished,Apartment,2.0,2.0,1.3,3,W6
+3770,Long term,Furnished,Flat,1.0,1.0,0.4,3,W14
+3790,Long term,Furnished,Apartment,2.0,2.0,0.3,3,SW7
+3790,,Furnished,Apartment,1.0,1.0,0.4,3,W14
+3791,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3792,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+3792,Long term,Furnished,Flat,3.0,2.0,0.4,3,SW7
+3792,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.3,3,W8
+3792,Short term,Ask agent,Flat,1.0,1.0,0.4,3,SW7
+3792,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,Part furnished,Flat,2.0,2.0,0.3,3,SW7
+3792,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3792,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,Ask agent,Flat,2.0,2.0,0.4,3,Unknown
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,Unknown
+3792,Short term,Furnished,Flat,1.0,1.0,0.3,3,W8
+3792,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+3792,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,Unfurnished,House,2.0,1.0,0.4,3,W8
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3792,,Furnished,Apartment,3.0,2.0,0.4,3,SW5
+3792,,Furnished,Apartment,2.0,2.0,0.4,3,W8
+3792,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+3792,Long term,Furnished,Maisonette,2.0,1.0,0.5,3,W8
+3792,,Furnished,Apartment,2.0,2.0,0.4,3,W8
+3792,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W8
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3792,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,W8 6
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.3,3,W8
+3792,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,W8
+3792,Long term,Ask agent,Apartment,2.0,1.0,0.4,3,W8
+3792,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.3,3,Unknown
+3800,Short term,Furnished,Flat,,1.0,0.2,3,W8
+3835,Long term,Furnished,Flat,2.0,2.0,0.3,3,W8
+3848,Long term,Furnished,Flat,2.0,1.0,0.4,3,W14
+3861,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,W8
+3878,Long term,Ask agent,Terraced,2.0,1.0,0.4,3,W14
+3879,Long term,Furnished,Flat,2.0,1.0,0.4,3,SW7
+3900,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,SW7
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,SW7
+3900,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+3900,Long term,Furnished,Flat,3.0,1.0,0.3,3,SW5
+3900,Long term,Ask agent,Flat,2.0,,0.5,3,Unknown
+3900,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3900,Long term,Ask agent,Flat,2.0,1.0,0.5,3,Unknown
+3900,Long term,Furnished,Apartment,2.0,1.0,0.5,3,W14
+3900,Long term,Furnished,Apartment,2.0,,0.4,3,W8
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+3900,,Furnished,Flat,2.0,2.0,0.4,3,W8
+3900,Short term,Ask agent,Flat,2.0,1.0,0.4,3,W8
+3900,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,Unknown
+3900,Long term,Furnished,Flat,2.0,2.0,0.5,3,SW7
+3900,,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+3900,Long term,Furnished,Flat,1.0,1.0,0.4,3,Unknown
+3900,Long term,Part furnished,Apartment,2.0,1.0,0.4,3,W11
+3900,Long term,Furnished,Apartment,2.0,1.0,0.5,3,W8
+3900,Long term,Furnished,Flat,3.0,2.0,0.4,3,SW7
+3900,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3900,Long term,Ask agent,Flat,2.0,1.0,0.5,3,Unknown
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,Unknown
+3900,,Furnished,Flat,1.0,1.0,0.3,3,SW5
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+3900,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+3900,Short term,Ask agent,Flat,1.0,1.0,0.4,3,SW7
+3900,Short term,Ask agent,Flat,1.0,1.0,0.3,3,SW10
+3900,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3900,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+3900,Short term,Ask agent,Flat,2.0,1.0,0.3,3,SW5
+3900,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+3943,,Furnished,Studio,0.0,1.0,0.3,3,SW7
+3943,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+3944,Long term,Furnished,Studio,0.0,1.0,0.3,3,SW7
+3995,Short term,Furnished,Apartment,3.0,2.0,0.3,3,SW5
+3995,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,W14
+4000,Long term,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+4000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+4000,,Furnished,Flat,1.0,1.0,0.3,3,SW5
+4000,Long term,Furnished,Flat,1.0,1.0,0.4,3,W8
+4000,Long term,Unfurnished,Flat,2.0,3.0,0.5,3,SW7
+4000,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+4000,Long term,Furnished,Flat,3.0,2.0,0.4,3,Unknown
+4000,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,Unknown
+4000,Short term,Furnished,Apartment,2.0,1.0,0.4,3,W14
+4000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.3,3,SW5
+4000,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.3,3,W8
+4000,Short term,Furnished,Flat,2.0,1.0,0.4,3,W14
+4008,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+4008,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,1.0,1.0,0.4,3,W14
+4009,Long term,Unfurnished,Flat,2.0,1.0,0.4,3,W8
+4020,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW7
+4025,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,SW7
+4047,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+4047,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+4047,Long term,Ask agent,Apartment,1.0,1.0,0.3,3,SW7
+4047,Long term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+4048,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+4052,,Furnished,Apartment,2.0,2.0,0.3,3,SW7
+4095,Long term,Furnished,Flat,1.0,1.0,0.3,3,SW7
+4095,Long term,Furnished,Terraced,1.0,,0.3,3,SW7
+4095,Long term,Furnished,Apartment,,1.0,0.3,3,Unknown
+4095,Short term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+4095,Short term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+4095,Long term,Furnished,Apartment,,1.0,0.3,3,SW7
+4095,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+4095,Long term,Furnished,Studio,0.0,1.0,0.3,3,Unknown
+4095,Short term,Furnished,Apartment,1.0,1.0,0.3,3,SW7
+4095,Long term,Part furnished,Flat,1.0,1.0,0.3,3,SW7
+4116,Long term,Ask agent,Flat,2.0,2.0,0.5,3,Unknown
+4116,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+4117,Long term,Furnished,Apartment,1.0,2.0,0.4,3,SW7
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,Unknown
+4117,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+4117,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+4117,Short term,Furnished,Apartment,1.0,1.0,0.3,3,W8
+4117,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW1X
+4117,Long term,Furnished,Flat,3.0,3.0,0.4,3,SW5
+4117,Long term,Furnished,Apartment,2.0,1.0,0.4,3,Unknown
+4117,Short term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+4117,Short term,Furnished,Flat,1.0,1.0,0.4,3,W8
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+4117,Long term,Ask agent,Flat,2.0,1.0,0.4,3,W8
+4117,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW5
+4117,Long term,Furnished,Apartment,2.0,1.0,0.4,3,Unknown
+4117,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW7
+4117,Long term,Unfurnished,Flat,3.0,2.0,0.3,3,SW5
+4117,Short term,Furnished,Apartment,1.0,1.0,0.4,3,W8
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Maisonette,2.0,2.0,0.3,3,SW5
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.5,3,W8
+4117,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+4117,Long term,Ask agent,Flat,2.0,1.0,0.4,3,W8
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4117,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+4117,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4160,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+4160,Long term,Furnished,Apartment,2.0,2.0,0.4,3,Unknown
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+4160,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+4160,Long term,Furnished,Flat,2.0,1.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,1.0,0.4,3,W8
+4160,Long term,Furnished,Terraced,2.0,1.0,0.4,3,W8
+4160,Long term,Ask agent,Apartment,2.0,2.0,0.3,3,W8
+4160,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+4160,Long term,Ask agent,Flat,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W8
+4160,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,W8 6
+4160,Long term,Furnished,Flat,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W8
+4160,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,Unknown
+4160,Long term,Ask agent,Flat,2.0,1.0,0.4,3,W8
+4160,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4160,,Furnished,Flat,2.0,2.0,0.4,3,Unknown
+4160,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,Furnished,Apartment,2.0,1.0,0.4,3,W8
+4160,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+4160,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W8
+4199,Long term,Unfurnished,Apartment,2.0,2.0,0.4,3,SW7
+4200,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,SW7
+4225,Long term,Unfurnished,Flat,2.0,2.0,0.4,3,SW5
+4225,Long term,"Furnished or unfurnished, landlord is flexible",Flat,1.0,1.0,0.4,3,SW7
+4225,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+4225,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+4225,Long term,Furnished,Flat,1.0,1.0,0.4,3,SW7
+4225,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,1.0,0.4,3,W8
+4225,Long term,Furnished,Apartment,1.0,1.0,0.5,3,SW7
+4225,Long term,"Furnished or unfurnished, landlord is flexible",Flat,2.0,2.0,0.3,3,Unknown
+4247,Long term,Furnished,Flat,2.0,1.0,0.3,3,SW7
+8000,Long term,Part furnished,Apartment,2.0,2.0,0.5,3,SW7
+4250,Long term,Furnished,Apartment,2.0,2.0,0.4,3,SW7
+4250,Long term,Furnished,Flat,3.0,2.0,0.3,3,SW5
+4250,Long term,Part furnished,Apartment,2.0,1.0,0.3,3,SW7
+4250,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,SW7
+4250,Long term,Unfurnished,Apartment,3.0,1.0,0.4,3,SW7
+4251,Long term,Unfurnished,Flat,2.0,2.0,0.3,3,SW7
+4275,Long term,Furnished,Apartment,2.0,2.0,0.6,3,SW7
+4299,Long term,Furnished,Flat,3.0,2.0,0.4,3,SW7
+4299,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+4300,Long term,Ask agent,Apartment,2.0,2.0,0.4,3,W14
+4300,Long term,Furnished,Flat,3.0,3.0,0.4,3,SW7
+4312,Long term,Furnished,Apartment,2.0,2.0,0.4,3,W14
+4312,Long term,Furnished,Flat,2.0,2.0,0.5,3,W8
+4312,Long term,Furnished,Flat,1.0,1.0,0.5,3,SW7
+4312,,Furnished,Apartment,2.0,1.0,0.4,3,SW3
+4312,Long term,Furnished,Flat,2.0,2.0,0.4,3,SW7
+4312,Long term,Furnished,Flat,2.0,2.0,0.3,3,SW5
+4312,Long term,Furnished,Flat,2.0,2.0,0.5,3,W8
+4312,Short term,Ask agent,Flat,1.0,1.0,0.3,3,W8
+4333,Long term,Furnished,Apartment,2.0,1.0,0.3,3,W8
+4333,Long term,Ask agent,Flat,2.0,2.0,0.4,3,W14
+4333,Long term,Furnished,Flat,2.0,1.0,0.4,3,Unknown
+4333,Short term,Furnished,Flat,1.0,1.0,0.4,3,W14

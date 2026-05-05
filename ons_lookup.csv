@@ -1,0 +1,973 @@
+postcode_district,bedroom_category,ons_median_rent
+BR1,Studio,1050.0
+BR1,One Bedroom,1350.0
+BR1,Two Bedrooms,1650.0
+BR1,Three Bedrooms,1950.0
+BR1,Four or More Bedrooms,2500.0
+BR2,One Bedroom,1350.0
+BR2,Two Bedrooms,1675.0
+BR2,Three Bedrooms,2000.0
+BR2,Four or More Bedrooms,2450.0
+BR3,Studio,1025.0
+BR3,One Bedroom,1293.0
+BR3,Two Bedrooms,1638.0
+BR3,Three Bedrooms,2150.0
+BR3,Four or More Bedrooms,2500.0
+BR4,Studio,907.0
+BR4,One Bedroom,1252.0
+BR4,Two Bedrooms,1635.0
+BR4,Three Bedrooms,2000.0
+BR5,One Bedroom,1200.0
+BR5,Two Bedrooms,1500.0
+BR5,Three Bedrooms,1850.0
+BR5,Four or More Bedrooms,2288.0
+BR6,Studio,950.0
+BR6,One Bedroom,1300.0
+BR6,Two Bedrooms,1500.0
+BR6,Three Bedrooms,2000.0
+BR6,Four or More Bedrooms,2400.0
+BR7,One Bedroom,1200.0
+BR7,Two Bedrooms,1600.0
+BR7,Three Bedrooms,2250.0
+BR7,Four or More Bedrooms,3200.0
+CR0,Studio,1000.0
+CR0,One Bedroom,1240.0
+CR0,Two Bedrooms,1550.0
+CR0,Three Bedrooms,1947.0
+CR0,Four or More Bedrooms,2325.0
+CR2,Studio,1050.0
+CR2,One Bedroom,1200.0
+CR2,Two Bedrooms,1520.0
+CR2,Three Bedrooms,1988.0
+CR2,Four or More Bedrooms,2500.0
+CR4,One Bedroom,1300.0
+CR4,Two Bedrooms,1450.0
+CR4,Three Bedrooms,2000.0
+CR4,Four or More Bedrooms,2400.0
+CR5,One Bedroom,1050.0
+CR5,Two Bedrooms,1464.0
+CR5,Three Bedrooms,2000.0
+CR5,Four or More Bedrooms,2333.0
+CR7,One Bedroom,1250.0
+CR7,Two Bedrooms,1500.0
+CR7,Three Bedrooms,1900.0
+CR7,Four or More Bedrooms,2400.0
+CR8,Studio,1100.0
+CR8,One Bedroom,1225.0
+CR8,Two Bedrooms,1513.0
+CR8,Three Bedrooms,1765.0
+CR8,Four or More Bedrooms,2500.0
+DA1,One Bedroom,1200.0
+DA1,Two Bedrooms,1475.0
+DA1,Three Bedrooms,1763.0
+DA14,One Bedroom,1288.0
+DA14,Two Bedrooms,1600.0
+DA14,Three Bedrooms,1630.0
+DA14,Four or More Bedrooms,2600.0
+DA15,One Bedroom,1355.0
+DA15,Two Bedrooms,1750.0
+DA15,Three Bedrooms,1875.0
+DA15,Four or More Bedrooms,2200.0
+DA16,One Bedroom,1164.0
+DA16,Two Bedrooms,1500.0
+DA16,Three Bedrooms,2075.0
+DA16,Four or More Bedrooms,2095.0
+DA17,One Bedroom,1350.0
+DA17,Two Bedrooms,1550.0
+DA17,Three Bedrooms,1980.0
+DA5,One Bedroom,1300.0
+DA5,Two Bedrooms,1600.0
+DA5,Three Bedrooms,1825.0
+DA6,One Bedroom,1255.0
+DA6,Two Bedrooms,1650.0
+DA6,Three Bedrooms,2050.0
+DA7,Two Bedrooms,1550.0
+DA7,Three Bedrooms,2000.0
+DA7,Four or More Bedrooms,2350.0
+DA8,One Bedroom,1200.0
+DA8,Two Bedrooms,1600.0
+DA8,Three Bedrooms,1850.0
+E1,Studio,1700.0
+E1,One Bedroom,1950.0
+E1,Two Bedrooms,2425.0
+E1,Three Bedrooms,2955.0
+E1,Four or More Bedrooms,3600.0
+E10,Studio,900.0
+E10,One Bedroom,1450.0
+E10,Two Bedrooms,1725.0
+E10,Three Bedrooms,2150.0
+E10,Four or More Bedrooms,2500.0
+E11,Studio,1150.0
+E11,One Bedroom,1400.0
+E11,Two Bedrooms,1700.0
+E11,Three Bedrooms,2150.0
+E11,Four or More Bedrooms,2500.0
+E12,Studio,950.0
+E12,One Bedroom,1270.0
+E12,Two Bedrooms,1525.0
+E12,Three Bedrooms,1850.0
+E12,Four or More Bedrooms,2350.0
+E13,One Bedroom,1400.0
+E13,Two Bedrooms,1675.0
+E13,Three Bedrooms,1968.0
+E13,Four or More Bedrooms,2300.0
+E14,Studio,1850.0
+E14,One Bedroom,1850.0
+E14,Two Bedrooms,2300.0
+E14,Three Bedrooms,2500.0
+E14,Four or More Bedrooms,3375.0
+E15,Studio,1425.0
+E15,One Bedroom,1675.0
+E15,Two Bedrooms,1985.0
+E15,Three Bedrooms,2375.0
+E15,Four or More Bedrooms,2900.0
+E16,Studio,1628.0
+E16,One Bedroom,1675.0
+E16,Two Bedrooms,2100.0
+E16,Three Bedrooms,2434.0
+E16,Four or More Bedrooms,2500.0
+E17,Studio,1200.0
+E17,One Bedroom,1400.0
+E17,Two Bedrooms,1750.0
+E17,Three Bedrooms,2250.0
+E17,Four or More Bedrooms,2500.0
+E18,Studio,825.0
+E18,One Bedroom,1423.0
+E18,Two Bedrooms,1700.0
+E18,Three Bedrooms,2100.0
+E18,Four or More Bedrooms,2725.0
+E1W,Studio,1495.0
+E1W,One Bedroom,2000.0
+E1W,Two Bedrooms,2550.0
+E1W,Three Bedrooms,3000.0
+E2,Studio,1475.0
+E2,One Bedroom,1850.0
+E2,Two Bedrooms,2300.0
+E2,Three Bedrooms,2900.0
+E2,Four or More Bedrooms,3900.0
+E20,One Bedroom,2000.0
+E20,Two Bedrooms,2750.0
+E3,Studio,1500.0
+E3,One Bedroom,1700.0
+E3,Two Bedrooms,2100.0
+E3,Three Bedrooms,2750.0
+E3,Four or More Bedrooms,3800.0
+E4,One Bedroom,1338.0
+E4,Two Bedrooms,1630.0
+E4,Three Bedrooms,2025.0
+E4,Four or More Bedrooms,2600.0
+E5,Studio,1250.0
+E5,One Bedroom,1651.0
+E5,Two Bedrooms,2225.0
+E5,Three Bedrooms,2900.0
+E5,Four or More Bedrooms,3638.0
+E6,One Bedroom,1400.0
+E6,Two Bedrooms,1750.0
+E6,Three Bedrooms,2075.0
+E6,Four or More Bedrooms,2500.0
+E7,Studio,950.0
+E7,One Bedroom,1275.0
+E7,Two Bedrooms,1600.0
+E7,Three Bedrooms,2000.0
+E7,Four or More Bedrooms,2800.0
+E8,One Bedroom,2075.0
+E8,Two Bedrooms,2500.0
+E8,Three Bedrooms,3185.0
+E8,Four or More Bedrooms,5250.0
+E9,One Bedroom,1850.0
+E9,Two Bedrooms,2390.0
+E9,Three Bedrooms,2920.0
+E9,Four or More Bedrooms,3875.0
+EC1A,One Bedroom,2200.0
+EC1A,Two Bedrooms,3000.0
+EC1M,Two Bedrooms,2950.0
+EC1N,One Bedroom,2200.0
+EC1N,Two Bedrooms,3050.0
+EC1R,One Bedroom,2300.0
+EC1R,Two Bedrooms,3000.0
+EC1V,One Bedroom,2500.0
+EC1V,Two Bedrooms,3031.0
+EC1V,Three Bedrooms,3250.0
+EC1Y,One Bedroom,2100.0
+EC1Y,Two Bedrooms,3100.0
+EC2A,One Bedroom,2700.0
+EC2A,Two Bedrooms,3265.0
+EC2Y,One Bedroom,3000.0
+EC2Y,Two Bedrooms,3150.0
+EC4A,One Bedroom,2575.0
+EC4V,One Bedroom,2250.0
+EC4V,Two Bedrooms,2910.0
+EC4Y,Two Bedrooms,3300.0
+EN1,Studio,1163.0
+EN1,One Bedroom,1300.0
+EN1,Two Bedrooms,1500.0
+EN1,Three Bedrooms,1950.0
+EN1,Four or More Bedrooms,2498.0
+EN2,Studio,900.0
+EN2,One Bedroom,1349.0
+EN2,Two Bedrooms,1650.0
+EN2,Three Bedrooms,2063.0
+EN2,Four or More Bedrooms,3100.0
+EN3,One Bedroom,1300.0
+EN3,Two Bedrooms,1500.0
+EN3,Three Bedrooms,1850.0
+EN4,One Bedroom,1425.0
+EN4,Two Bedrooms,1700.0
+EN4,Three Bedrooms,2300.0
+EN4,Four or More Bedrooms,3700.0
+EN5,Studio,1050.0
+EN5,One Bedroom,1300.0
+EN5,Two Bedrooms,1600.0
+EN5,Three Bedrooms,2200.0
+EN5,Four or More Bedrooms,3000.0
+HA0,Studio,1150.0
+HA0,One Bedroom,1500.0
+HA0,Two Bedrooms,1950.0
+HA0,Three Bedrooms,2250.0
+HA0,Four or More Bedrooms,2650.0
+HA1,Studio,1350.0
+HA1,One Bedroom,1450.0
+HA1,Two Bedrooms,1800.0
+HA1,Three Bedrooms,2198.0
+HA1,Four or More Bedrooms,2600.0
+HA2,Studio,900.0
+HA2,One Bedroom,1381.0
+HA2,Two Bedrooms,1650.0
+HA2,Three Bedrooms,2150.0
+HA2,Four or More Bedrooms,2750.0
+HA3,Studio,996.0
+HA3,One Bedroom,1395.0
+HA3,Two Bedrooms,1700.0
+HA3,Three Bedrooms,2125.0
+HA3,Four or More Bedrooms,2913.0
+HA4,Studio,1125.0
+HA4,One Bedroom,1300.0
+HA4,Two Bedrooms,1600.0
+HA4,Three Bedrooms,2200.0
+HA4,Four or More Bedrooms,2600.0
+HA5,Studio,1088.0
+HA5,One Bedroom,1400.0
+HA5,Two Bedrooms,1650.0
+HA5,Three Bedrooms,2150.0
+HA5,Four or More Bedrooms,2900.0
+HA6,Studio,1037.0
+HA6,One Bedroom,1400.0
+HA6,Two Bedrooms,1700.0
+HA6,Three Bedrooms,2090.0
+HA6,Four or More Bedrooms,2850.0
+HA7,One Bedroom,1475.0
+HA7,Two Bedrooms,1795.0
+HA7,Three Bedrooms,2193.0
+HA7,Four or More Bedrooms,3200.0
+HA8,One Bedroom,1375.0
+HA8,Two Bedrooms,1700.0
+HA8,Three Bedrooms,2200.0
+HA8,Four or More Bedrooms,2825.0
+HA9,Studio,1445.0
+HA9,One Bedroom,1849.0
+HA9,Two Bedrooms,2250.0
+HA9,Three Bedrooms,2600.0
+HA9,Four or More Bedrooms,2600.0
+IG1,Studio,950.0
+IG1,One Bedroom,1363.0
+IG1,Two Bedrooms,1950.0
+IG1,Three Bedrooms,2138.0
+IG1,Four or More Bedrooms,2500.0
+IG11,One Bedroom,1400.0
+IG11,Two Bedrooms,1754.0
+IG11,Three Bedrooms,2100.0
+IG11,Four or More Bedrooms,2600.0
+IG2,One Bedroom,1350.0
+IG2,Two Bedrooms,1600.0
+IG2,Three Bedrooms,2070.0
+IG2,Four or More Bedrooms,2650.0
+IG3,One Bedroom,1313.0
+IG3,Two Bedrooms,1550.0
+IG3,Three Bedrooms,2100.0
+IG3,Four or More Bedrooms,2375.0
+IG4,Three Bedrooms,2250.0
+IG4,Four or More Bedrooms,2725.0
+IG5,One Bedroom,1150.0
+IG5,Two Bedrooms,1500.0
+IG5,Three Bedrooms,2150.0
+IG5,Four or More Bedrooms,2500.0
+IG6,One Bedroom,1325.0
+IG6,Two Bedrooms,1600.0
+IG6,Three Bedrooms,2100.0
+IG6,Four or More Bedrooms,2468.0
+IG7,Two Bedrooms,1640.0
+IG7,Three Bedrooms,1975.0
+IG7,Four or More Bedrooms,4250.0
+IG8,One Bedroom,1400.0
+IG8,Two Bedrooms,1688.0
+IG8,Three Bedrooms,2000.0
+IG8,Four or More Bedrooms,2575.0
+KT1,One Bedroom,1498.0
+KT1,Two Bedrooms,1713.0
+KT1,Three Bedrooms,2488.0
+KT1,Four or More Bedrooms,2369.0
+KT2,One Bedroom,1452.0
+KT2,Two Bedrooms,1800.0
+KT2,Three Bedrooms,2500.0
+KT2,Four or More Bedrooms,3400.0
+KT3,One Bedroom,1415.0
+KT3,Two Bedrooms,1800.0
+KT3,Three Bedrooms,2350.0
+KT3,Four or More Bedrooms,2675.0
+KT4,One Bedroom,1275.0
+KT4,Two Bedrooms,1700.0
+KT4,Three Bedrooms,2100.0
+KT4,Four or More Bedrooms,2900.0
+KT5,One Bedroom,1300.0
+KT5,Two Bedrooms,1600.0
+KT5,Three Bedrooms,2500.0
+KT5,Four or More Bedrooms,3025.0
+KT6,One Bedroom,1363.0
+KT6,Two Bedrooms,1750.0
+KT6,Three Bedrooms,2125.0
+KT6,Four or More Bedrooms,3000.0
+KT9,Two Bedrooms,1500.0
+KT9,Three Bedrooms,1900.0
+N1,Studio,1560.0
+N1,One Bedroom,2100.0
+N1,Two Bedrooms,2700.0
+N1,Three Bedrooms,3500.0
+N1,Four or More Bedrooms,5300.0
+N10,One Bedroom,1582.0
+N10,Two Bedrooms,1850.0
+N10,Three Bedrooms,2500.0
+N10,Four or More Bedrooms,3925.0
+N11,Studio,1100.0
+N11,One Bedroom,1450.0
+N11,Two Bedrooms,1700.0
+N11,Three Bedrooms,2200.0
+N11,Four or More Bedrooms,3000.0
+N12,Studio,1050.0
+N12,One Bedroom,1438.0
+N12,Two Bedrooms,1750.0
+N12,Three Bedrooms,2463.0
+N12,Four or More Bedrooms,2950.0
+N13,Studio,1100.0
+N13,One Bedroom,1490.0
+N13,Two Bedrooms,1676.0
+N13,Three Bedrooms,2025.0
+N14,One Bedroom,1400.0
+N14,Two Bedrooms,1750.0
+N14,Three Bedrooms,2700.0
+N14,Four or More Bedrooms,2950.0
+N15,Studio,1060.0
+N15,One Bedroom,1500.0
+N15,Two Bedrooms,1763.0
+N15,Three Bedrooms,2525.0
+N15,Four or More Bedrooms,3300.0
+N16,Studio,1280.0
+N16,One Bedroom,1750.0
+N16,Two Bedrooms,2050.0
+N16,Three Bedrooms,2500.0
+N16,Four or More Bedrooms,3500.0
+N17,Studio,1050.0
+N17,One Bedroom,1400.0
+N17,Two Bedrooms,1850.0
+N17,Three Bedrooms,2300.0
+N17,Four or More Bedrooms,2650.0
+N18,One Bedroom,1200.0
+N18,Two Bedrooms,1748.0
+N18,Three Bedrooms,2100.0
+N19,Studio,1350.0
+N19,One Bedroom,1750.0
+N19,Two Bedrooms,2155.0
+N19,Three Bedrooms,2750.0
+N19,Four or More Bedrooms,4200.0
+N1C,Three Bedrooms,4767.0
+N2,Studio,1200.0
+N2,One Bedroom,1450.0
+N2,Two Bedrooms,1850.0
+N2,Three Bedrooms,2385.0
+N2,Four or More Bedrooms,3800.0
+N20,Studio,1100.0
+N20,One Bedroom,1500.0
+N20,Two Bedrooms,1800.0
+N20,Three Bedrooms,2350.0
+N20,Four or More Bedrooms,3300.0
+N21,One Bedroom,1375.0
+N21,Two Bedrooms,1700.0
+N21,Three Bedrooms,2300.0
+N21,Four or More Bedrooms,3250.0
+N22,One Bedroom,1500.0
+N22,Two Bedrooms,1750.0
+N22,Three Bedrooms,2450.0
+N22,Four or More Bedrooms,2875.0
+N3,Studio,1100.0
+N3,One Bedroom,1488.0
+N3,Two Bedrooms,1800.0
+N3,Three Bedrooms,2400.0
+N3,Four or More Bedrooms,3400.0
+N4,Studio,1375.0
+N4,One Bedroom,1850.0
+N4,Two Bedrooms,2288.0
+N4,Three Bedrooms,3000.0
+N4,Four or More Bedrooms,3000.0
+N5,One Bedroom,2038.0
+N5,Two Bedrooms,2700.0
+N5,Three Bedrooms,3465.0
+N5,Four or More Bedrooms,4495.0
+N6,One Bedroom,1850.0
+N6,Two Bedrooms,2167.0
+N6,Three Bedrooms,2500.0
+N6,Four or More Bedrooms,4548.0
+N7,Studio,1300.0
+N7,One Bedroom,1750.0
+N7,Two Bedrooms,2200.0
+N7,Three Bedrooms,2358.0
+N7,Four or More Bedrooms,3700.0
+N8,One Bedroom,1675.0
+N8,Two Bedrooms,2100.0
+N8,Three Bedrooms,2825.0
+N8,Four or More Bedrooms,3750.0
+N9,Studio,1200.0
+N9,One Bedroom,1350.0
+N9,Two Bedrooms,1725.0
+N9,Three Bedrooms,2200.0
+N9,Four or More Bedrooms,2525.0
+NW1,Studio,1603.0
+NW1,One Bedroom,2145.0
+NW1,Two Bedrooms,2700.0
+NW1,Three Bedrooms,3600.0
+NW1,Four or More Bedrooms,3999.0
+NW10,Studio,1200.0
+NW10,One Bedroom,1500.0
+NW10,Two Bedrooms,2025.0
+NW10,Three Bedrooms,2500.0
+NW10,Four or More Bedrooms,4000.0
+NW11,One Bedroom,1475.0
+NW11,Two Bedrooms,1950.0
+NW11,Three Bedrooms,2425.0
+NW2,Studio,1160.0
+NW2,One Bedroom,1600.0
+NW2,Two Bedrooms,2000.0
+NW2,Three Bedrooms,2600.0
+NW2,Four or More Bedrooms,3450.0
+NW3,Studio,1600.0
+NW3,One Bedroom,1998.0
+NW3,Two Bedrooms,2500.0
+NW3,Three Bedrooms,3400.0
+NW3,Four or More Bedrooms,8017.0
+NW4,Studio,1150.0
+NW4,One Bedroom,1400.0
+NW4,Two Bedrooms,1775.0
+NW4,Three Bedrooms,2350.0
+NW4,Four or More Bedrooms,3275.0
+NW5,One Bedroom,1825.0
+NW5,Two Bedrooms,2300.0
+NW5,Three Bedrooms,3225.0
+NW6,Studio,1400.0
+NW6,One Bedroom,1875.0
+NW6,Two Bedrooms,2320.0
+NW6,Three Bedrooms,3250.0
+NW6,Four or More Bedrooms,4050.0
+NW7,One Bedroom,1600.0
+NW7,Two Bedrooms,1700.0
+NW7,Three Bedrooms,2375.0
+NW7,Four or More Bedrooms,3275.0
+NW8,One Bedroom,2161.0
+NW8,Two Bedrooms,3247.0
+NW9,Studio,1200.0
+NW9,One Bedroom,1500.0
+NW9,Two Bedrooms,1700.0
+NW9,Three Bedrooms,2300.0
+NW9,Four or More Bedrooms,2700.0
+RM1,Studio,995.0
+RM1,One Bedroom,1300.0
+RM1,Two Bedrooms,1550.0
+RM1,Three Bedrooms,1900.0
+RM1,Four or More Bedrooms,2500.0
+RM10,One Bedroom,1190.0
+RM10,Two Bedrooms,1500.0
+RM10,Three Bedrooms,1900.0
+RM11,One Bedroom,1300.0
+RM11,Two Bedrooms,1525.0
+RM11,Three Bedrooms,1950.0
+RM11,Four or More Bedrooms,2500.0
+RM12,One Bedroom,1150.0
+RM12,Two Bedrooms,1500.0
+RM12,Three Bedrooms,1900.0
+RM12,Four or More Bedrooms,2250.0
+RM13,One Bedroom,1150.0
+RM13,Two Bedrooms,1400.0
+RM13,Three Bedrooms,1820.0
+RM14,Two Bedrooms,1550.0
+RM14,Three Bedrooms,1750.0
+RM14,Four or More Bedrooms,2500.0
+RM2,One Bedroom,1300.0
+RM2,Two Bedrooms,1500.0
+RM2,Three Bedrooms,1900.0
+RM2,Four or More Bedrooms,2450.0
+RM3,One Bedroom,1200.0
+RM3,Two Bedrooms,1500.0
+RM3,Three Bedrooms,1850.0
+RM3,Four or More Bedrooms,2400.0
+RM5,Two Bedrooms,1550.0
+RM5,Three Bedrooms,1800.0
+RM5,Four or More Bedrooms,2250.0
+RM6,One Bedroom,1100.0
+RM6,Two Bedrooms,1400.0
+RM6,Three Bedrooms,1900.0
+RM6,Four or More Bedrooms,2490.0
+RM7,One Bedroom,1300.0
+RM7,Two Bedrooms,1600.0
+RM7,Three Bedrooms,1825.0
+RM7,Four or More Bedrooms,2500.0
+RM8,One Bedroom,1250.0
+RM8,Two Bedrooms,1650.0
+RM8,Three Bedrooms,1945.0
+RM8,Four or More Bedrooms,2400.0
+RM9,One Bedroom,1350.0
+RM9,Two Bedrooms,1650.0
+RM9,Three Bedrooms,1900.0
+SE1,Studio,1590.0
+SE1,One Bedroom,1925.0
+SE1,Two Bedrooms,2500.0
+SE1,Three Bedrooms,2970.0
+SE1,Four or More Bedrooms,3925.0
+SE10,Studio,1275.0
+SE10,One Bedroom,1750.0
+SE10,Two Bedrooms,2150.0
+SE10,Three Bedrooms,2725.0
+SE10,Four or More Bedrooms,3300.0
+SE11,Studio,1200.0
+SE11,One Bedroom,1800.0
+SE11,Two Bedrooms,2250.0
+SE11,Three Bedrooms,3000.0
+SE12,One Bedroom,1348.0
+SE12,Two Bedrooms,1650.0
+SE12,Three Bedrooms,2175.0
+SE12,Four or More Bedrooms,2425.0
+SE13,Studio,1295.0
+SE13,One Bedroom,1500.0
+SE13,Two Bedrooms,1750.0
+SE13,Three Bedrooms,2150.0
+SE13,Four or More Bedrooms,3000.0
+SE14,Studio,1200.0
+SE14,One Bedroom,1450.0
+SE14,Two Bedrooms,1800.0
+SE14,Three Bedrooms,2500.0
+SE14,Four or More Bedrooms,3550.0
+SE15,Studio,1300.0
+SE15,One Bedroom,1600.0
+SE15,Two Bedrooms,2000.0
+SE15,Three Bedrooms,2700.0
+SE15,Four or More Bedrooms,3300.0
+SE16,Studio,1280.0
+SE16,One Bedroom,1750.0
+SE16,Two Bedrooms,2100.0
+SE16,Three Bedrooms,2850.0
+SE16,Four or More Bedrooms,3523.0
+SE17,Studio,1500.0
+SE17,One Bedroom,1775.0
+SE17,Two Bedrooms,2201.0
+SE17,Three Bedrooms,2620.0
+SE17,Four or More Bedrooms,3342.0
+SE18,Studio,1150.0
+SE18,One Bedroom,1400.0
+SE18,Two Bedrooms,1700.0
+SE18,Three Bedrooms,1900.0
+SE18,Four or More Bedrooms,2500.0
+SE19,One Bedroom,1400.0
+SE19,Two Bedrooms,1680.0
+SE19,Three Bedrooms,2000.0
+SE19,Four or More Bedrooms,3000.0
+SE2,One Bedroom,1250.0
+SE2,Two Bedrooms,1550.0
+SE2,Three Bedrooms,1850.0
+SE2,Four or More Bedrooms,2400.0
+SE20,Studio,1050.0
+SE20,One Bedroom,1288.0
+SE20,Two Bedrooms,1600.0
+SE20,Three Bedrooms,1800.0
+SE21,One Bedroom,1700.0
+SE21,Two Bedrooms,1925.0
+SE21,Three Bedrooms,2550.0
+SE21,Four or More Bedrooms,4350.0
+SE22,Studio,1130.0
+SE22,One Bedroom,1600.0
+SE22,Two Bedrooms,2000.0
+SE22,Three Bedrooms,2700.0
+SE22,Four or More Bedrooms,3575.0
+SE23,Studio,985.0
+SE23,One Bedroom,1425.0
+SE23,Two Bedrooms,1725.0
+SE23,Three Bedrooms,2215.0
+SE23,Four or More Bedrooms,2570.0
+SE24,One Bedroom,1700.0
+SE24,Two Bedrooms,2050.0
+SE24,Three Bedrooms,2800.0
+SE24,Four or More Bedrooms,4050.0
+SE25,One Bedroom,1200.0
+SE25,Two Bedrooms,1500.0
+SE25,Three Bedrooms,1950.0
+SE26,Studio,1050.0
+SE26,One Bedroom,1300.0
+SE26,Two Bedrooms,1600.0
+SE26,Three Bedrooms,2000.0
+SE26,Four or More Bedrooms,2680.0
+SE27,Studio,1150.0
+SE27,One Bedroom,1450.0
+SE27,Two Bedrooms,1850.0
+SE27,Three Bedrooms,2450.0
+SE27,Four or More Bedrooms,3000.0
+SE28,One Bedroom,1300.0
+SE28,Two Bedrooms,1600.0
+SE28,Three Bedrooms,1900.0
+SE3,Studio,1280.0
+SE3,One Bedroom,1600.0
+SE3,Two Bedrooms,1995.0
+SE3,Three Bedrooms,2200.0
+SE3,Four or More Bedrooms,3500.0
+SE4,Studio,1225.0
+SE4,One Bedroom,1450.0
+SE4,Two Bedrooms,1850.0
+SE4,Three Bedrooms,2300.0
+SE4,Four or More Bedrooms,3125.0
+SE5,Studio,1400.0
+SE5,One Bedroom,1650.0
+SE5,Two Bedrooms,1950.0
+SE5,Three Bedrooms,2550.0
+SE5,Four or More Bedrooms,3350.0
+SE6,Studio,1100.0
+SE6,One Bedroom,1300.0
+SE6,Two Bedrooms,1650.0
+SE6,Three Bedrooms,2000.0
+SE6,Four or More Bedrooms,2900.0
+SE7,One Bedroom,1463.0
+SE7,Two Bedrooms,1800.0
+SE7,Three Bedrooms,2100.0
+SE7,Four or More Bedrooms,2800.0
+SE8,Studio,1138.0
+SE8,One Bedroom,1525.0
+SE8,Two Bedrooms,2000.0
+SE8,Three Bedrooms,2800.0
+SE8,Four or More Bedrooms,2900.0
+SE9,Studio,1000.0
+SE9,One Bedroom,1400.0
+SE9,Two Bedrooms,1600.0
+SE9,Three Bedrooms,2000.0
+SE9,Four or More Bedrooms,2550.0
+SM1,One Bedroom,1250.0
+SM1,Two Bedrooms,1575.0
+SM1,Three Bedrooms,1930.0
+SM1,Four or More Bedrooms,2500.0
+SM2,Studio,975.0
+SM2,One Bedroom,1250.0
+SM2,Two Bedrooms,1575.0
+SM2,Three Bedrooms,1900.0
+SM2,Four or More Bedrooms,2510.0
+SM3,One Bedroom,1240.0
+SM3,Two Bedrooms,1600.0
+SM3,Three Bedrooms,2275.0
+SM3,Four or More Bedrooms,2600.0
+SM4,One Bedroom,1375.0
+SM4,Two Bedrooms,1550.0
+SM4,Three Bedrooms,2075.0
+SM4,Four or More Bedrooms,2675.0
+SM5,Studio,873.0
+SM5,One Bedroom,1100.0
+SM5,Two Bedrooms,1515.0
+SM5,Three Bedrooms,2000.0
+SM5,Four or More Bedrooms,2775.0
+SM6,Studio,995.0
+SM6,One Bedroom,1200.0
+SM6,Two Bedrooms,1500.0
+SM6,Three Bedrooms,1890.0
+SM6,Four or More Bedrooms,2300.0
+SW10,Studio,1569.0
+SW10,One Bedroom,2201.0
+SW10,Two Bedrooms,2875.0
+SW10,Three Bedrooms,4500.0
+SW10,Four or More Bedrooms,6500.0
+SW11,Studio,1425.0
+SW11,One Bedroom,1800.0
+SW11,Two Bedrooms,2350.0
+SW11,Three Bedrooms,2950.0
+SW11,Four or More Bedrooms,4350.0
+SW12,One Bedroom,1863.0
+SW12,Two Bedrooms,2300.0
+SW12,Three Bedrooms,3040.0
+SW12,Four or More Bedrooms,4000.0
+SW13,One Bedroom,1750.0
+SW13,Two Bedrooms,2500.0
+SW13,Three Bedrooms,3500.0
+SW13,Four or More Bedrooms,5500.0
+SW14,One Bedroom,1650.0
+SW14,Two Bedrooms,2000.0
+SW14,Three Bedrooms,2850.0
+SW15,Studio,1350.0
+SW15,One Bedroom,1725.0
+SW15,Two Bedrooms,2200.0
+SW15,Three Bedrooms,3000.0
+SW15,Four or More Bedrooms,4000.0
+SW16,Studio,1000.0
+SW16,One Bedroom,1500.0
+SW16,Two Bedrooms,1700.0
+SW16,Three Bedrooms,2250.0
+SW16,Four or More Bedrooms,2650.0
+SW17,One Bedroom,1700.0
+SW17,Two Bedrooms,2100.0
+SW17,Three Bedrooms,2825.0
+SW17,Four or More Bedrooms,3600.0
+SW18,One Bedroom,1725.0
+SW18,Two Bedrooms,2150.0
+SW18,Three Bedrooms,3000.0
+SW18,Four or More Bedrooms,4250.0
+SW19,Studio,1400.0
+SW19,One Bedroom,1600.0
+SW19,Two Bedrooms,2000.0
+SW19,Three Bedrooms,2750.0
+SW19,Four or More Bedrooms,3800.0
+SW1H,One Bedroom,2412.0
+SW1P,Studio,2145.0
+SW1P,One Bedroom,2400.0
+SW1P,Two Bedrooms,3300.0
+SW1P,Three Bedrooms,4500.0
+SW1V,Studio,1898.0
+SW1V,One Bedroom,2470.0
+SW1V,Two Bedrooms,2856.0
+SW1V,Three Bedrooms,4123.0
+SW1W,One Bedroom,2665.0
+SW1W,Two Bedrooms,3727.0
+SW1W,Three Bedrooms,5425.0
+SW1X,One Bedroom,4117.0
+SW1X,Two Bedrooms,4875.0
+SW1X,Three Bedrooms,6500.0
+SW2,One Bedroom,1600.0
+SW2,Two Bedrooms,2000.0
+SW2,Three Bedrooms,2740.0
+SW2,Four or More Bedrooms,3750.0
+SW20,One Bedroom,1538.0
+SW20,Two Bedrooms,1850.0
+SW20,Three Bedrooms,2800.0
+SW20,Four or More Bedrooms,3500.0
+SW3,Studio,1637.0
+SW3,One Bedroom,2543.0
+SW3,Two Bedrooms,3640.0
+SW3,Three Bedrooms,5850.0
+SW3,Four or More Bedrooms,7958.0
+SW4,Studio,1650.0
+SW4,One Bedroom,1950.0
+SW4,Two Bedrooms,2400.0
+SW4,Three Bedrooms,3000.0
+SW4,Four or More Bedrooms,4400.0
+SW5,Studio,1511.0
+SW5,One Bedroom,2158.0
+SW5,Two Bedrooms,3146.0
+SW5,Three Bedrooms,5001.0
+SW5,Four or More Bedrooms,5101.0
+SW6,Studio,1625.0
+SW6,One Bedroom,1925.0
+SW6,Two Bedrooms,2600.0
+SW6,Three Bedrooms,3500.0
+SW6,Four or More Bedrooms,5000.0
+SW7,Studio,1846.0
+SW7,One Bedroom,2600.0
+SW7,Two Bedrooms,3791.0
+SW7,Three Bedrooms,5633.0
+SW7,Four or More Bedrooms,9750.0
+SW8,Studio,1900.0
+SW8,One Bedroom,2250.0
+SW8,Two Bedrooms,3200.0
+SW8,Three Bedrooms,3320.0
+SW8,Four or More Bedrooms,3100.0
+SW9,Studio,983.0
+SW9,One Bedroom,1750.0
+SW9,Two Bedrooms,2200.0
+SW9,Three Bedrooms,2900.0
+SW9,Four or More Bedrooms,4450.0
+TN16,Two Bedrooms,1450.0
+TN16,Three Bedrooms,1825.0
+TN16,Four or More Bedrooms,2000.0
+TW1,One Bedroom,1525.0
+TW1,Two Bedrooms,2000.0
+TW1,Three Bedrooms,3223.0
+TW1,Four or More Bedrooms,3900.0
+TW10,One Bedroom,1850.0
+TW10,Two Bedrooms,2175.0
+TW10,Three Bedrooms,2825.0
+TW10,Four or More Bedrooms,4050.0
+TW11,One Bedroom,1500.0
+TW11,Two Bedrooms,2125.0
+TW11,Three Bedrooms,2975.0
+TW11,Four or More Bedrooms,3850.0
+TW12,Studio,1150.0
+TW12,One Bedroom,1395.0
+TW12,Two Bedrooms,1995.0
+TW12,Three Bedrooms,2500.0
+TW12,Four or More Bedrooms,4350.0
+TW13,Studio,1100.0
+TW13,One Bedroom,1325.0
+TW13,Two Bedrooms,1600.0
+TW13,Three Bedrooms,2000.0
+TW13,Four or More Bedrooms,2375.0
+TW14,One Bedroom,1264.0
+TW14,Two Bedrooms,1600.0
+TW14,Three Bedrooms,2100.0
+TW2,One Bedroom,1475.0
+TW2,Two Bedrooms,1760.0
+TW2,Three Bedrooms,2400.0
+TW2,Four or More Bedrooms,3275.0
+TW3,Studio,1173.0
+TW3,One Bedroom,1325.0
+TW3,Two Bedrooms,1675.0
+TW3,Three Bedrooms,2300.0
+TW3,Four or More Bedrooms,2550.0
+TW4,One Bedroom,1388.0
+TW4,Two Bedrooms,1650.0
+TW4,Three Bedrooms,2275.0
+TW5,One Bedroom,1413.0
+TW5,Two Bedrooms,1750.0
+TW5,Three Bedrooms,2205.0
+TW5,Four or More Bedrooms,2995.0
+TW7,One Bedroom,1450.0
+TW7,Two Bedrooms,1750.0
+TW7,Three Bedrooms,2300.0
+TW7,Four or More Bedrooms,2925.0
+TW8,One Bedroom,1690.0
+TW8,Two Bedrooms,2021.0
+TW8,Three Bedrooms,2550.0
+TW8,Four or More Bedrooms,3000.0
+TW9,One Bedroom,1690.0
+TW9,Two Bedrooms,2300.0
+TW9,Three Bedrooms,3000.0
+TW9,Four or More Bedrooms,4000.0
+UB1,Studio,750.0
+UB1,One Bedroom,1500.0
+UB1,Two Bedrooms,1738.0
+UB1,Three Bedrooms,2500.0
+UB10,One Bedroom,1213.0
+UB10,Two Bedrooms,1633.0
+UB10,Three Bedrooms,2000.0
+UB10,Four or More Bedrooms,2600.0
+UB2,Studio,1250.0
+UB2,One Bedroom,1500.0
+UB2,Two Bedrooms,2000.0
+UB2,Three Bedrooms,2630.0
+UB2,Four or More Bedrooms,2775.0
+UB3,Studio,1100.0
+UB3,One Bedroom,1300.0
+UB3,Two Bedrooms,1700.0
+UB3,Three Bedrooms,2050.0
+UB4,One Bedroom,1300.0
+UB4,Two Bedrooms,1625.0
+UB4,Three Bedrooms,1750.0
+UB5,One Bedroom,1225.0
+UB5,Two Bedrooms,1550.0
+UB5,Three Bedrooms,2200.0
+UB5,Four or More Bedrooms,2700.0
+UB6,One Bedroom,1350.0
+UB6,Two Bedrooms,1625.0
+UB6,Three Bedrooms,2250.0
+UB6,Four or More Bedrooms,2700.0
+UB7,Studio,1000.0
+UB7,One Bedroom,1290.0
+UB7,Two Bedrooms,1600.0
+UB7,Three Bedrooms,1800.0
+UB7,Four or More Bedrooms,2400.0
+UB8,Studio,995.0
+UB8,One Bedroom,1300.0
+UB8,Two Bedrooms,1575.0
+UB8,Three Bedrooms,1946.0
+UB8,Four or More Bedrooms,2203.0
+UB9,One Bedroom,1236.0
+UB9,Two Bedrooms,1500.0
+UB9,Three Bedrooms,2100.0
+W10,Studio,1150.0
+W10,One Bedroom,2050.0
+W10,Two Bedrooms,2600.0
+W10,Three Bedrooms,3398.0
+W11,Studio,1712.0
+W11,One Bedroom,2403.0
+W11,Two Bedrooms,3120.0
+W11,Three Bedrooms,4117.0
+W12,Studio,1375.0
+W12,One Bedroom,1750.0
+W12,Two Bedrooms,2250.0
+W12,Three Bedrooms,2925.0
+W12,Four or More Bedrooms,3700.0
+W13,Studio,1338.0
+W13,One Bedroom,1500.0
+W13,Two Bedrooms,1850.0
+W13,Three Bedrooms,2500.0
+W13,Four or More Bedrooms,3500.0
+W14,Studio,1517.0
+W14,One Bedroom,1997.0
+W14,Two Bedrooms,2576.0
+W14,Three Bedrooms,3300.0
+W14,Four or More Bedrooms,6175.0
+W1F,One Bedroom,2362.0
+W1G,One Bedroom,2925.0
+W1G,Two Bedrooms,4009.0
+W1H,Studio,1649.0
+W1H,One Bedroom,2708.0
+W1H,Two Bedrooms,3532.0
+W1H,Three Bedrooms,5590.0
+W1J,One Bedroom,3185.0
+W1J,Two Bedrooms,4052.0
+W1J,Three Bedrooms,8450.0
+W1K,One Bedroom,2904.0
+W1K,Two Bedrooms,5417.0
+W1K,Three Bedrooms,7074.0
+W1S,One Bedroom,3521.0
+W1T,One Bedroom,2933.0
+W1T,Two Bedrooms,3575.0
+W1U,Studio,2037.0
+W1U,One Bedroom,2773.0
+W1U,Two Bedrooms,3748.0
+W1U,Four or More Bedrooms,10400.0
+W1W,One Bedroom,2652.0
+W1W,Two Bedrooms,3683.0
+W2,Studio,1517.0
+W2,One Bedroom,2325.0
+W2,Two Bedrooms,3445.0
+W2,Three Bedrooms,4467.0
+W2,Four or More Bedrooms,7800.0
+W3,Studio,1400.0
+W3,One Bedroom,1675.0
+W3,Two Bedrooms,2058.0
+W3,Three Bedrooms,2550.0
+W3,Four or More Bedrooms,3800.0
+W4,Studio,1275.0
+W4,One Bedroom,1750.0
+W4,Two Bedrooms,2200.0
+W4,Three Bedrooms,2925.0
+W4,Four or More Bedrooms,4250.0
+W5,Studio,1400.0
+W5,One Bedroom,1550.0
+W5,Two Bedrooms,1924.0
+W5,Three Bedrooms,2445.0
+W5,Four or More Bedrooms,2725.0
+W6,Studio,1560.0
+W6,One Bedroom,1900.0
+W6,Two Bedrooms,2500.0
+W6,Three Bedrooms,3288.0
+W6,Four or More Bedrooms,4475.0
+W7,One Bedroom,1412.0
+W7,Two Bedrooms,1725.0
+W7,Three Bedrooms,2382.0
+W8,Studio,1614.0
+W8,One Bedroom,2567.0
+W8,Two Bedrooms,3683.0
+W8,Three Bedrooms,6283.0
+W8,Four or More Bedrooms,8781.0
+W9,Studio,1387.0
+W9,One Bedroom,2102.0
+W9,Two Bedrooms,2652.0
+W9,Three Bedrooms,3501.0
+WC1A,One Bedroom,1925.0
+WC1H,Studio,1850.0
+WC1H,One Bedroom,2130.0
+WC1H,Two Bedrooms,2500.0
+WC1N,Studio,1376.0
+WC1N,One Bedroom,2050.0
+WC1N,Two Bedrooms,2875.0
+WC1X,One Bedroom,2329.0
+WC1X,Two Bedrooms,2800.0
+WC1X,Three Bedrooms,3650.0
+WC2H,One Bedroom,2850.0
