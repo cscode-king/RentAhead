@@ -56,8 +56,3 @@ Run the app:
 streamlit run app.py
 ```
 
-## Notes
-
-- `.env`, `.venv`, cache folders, and local runtime files are ignored by Git.
-- Supabase is used for authentication and saved predictions.
-- The app expects `data/cleaned_data.csv` and `ons_lookup.csv` to be present.
